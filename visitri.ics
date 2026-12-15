@@ -7,7 +7,7 @@ BEGIN:VEVENT
 SUMMARY:$15 Moonshine Flights & Moonshine Tasting
 DTSTART;VALUE=DATE:20250615
 DTEND;VALUE=DATE:20250616
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:b6432d870f2c0958f26453a40d59@visitri-calendar
 DESCRIPTION:Try a Moonshine Flight tasting at Moonshine Alley! Moonshine F
  lights are available daily for just $15! We have over 13 flavors to choose
@@ -23,7 +23,7 @@ BEGIN:VEVENT
 SUMMARY:Merry On Main
 DTSTART;VALUE=DATE:20260102
 DTEND;VALUE=DATE:20260103
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:8343f0a1c955edda551f07956c66@visitri-calendar
 DESCRIPTION:Merry on Main at Woonsocket Holiday Shopping Village For six f
  estive weeks\, vacant storefronts along Woonsocket’s Main Street become 
@@ -58,7 +58,7 @@ BEGIN:VEVENT
 SUMMARY:Après-Ski Holiday Pop-Up at Newport Vineyards
 DTSTART;VALUE=DATE:20260103
 DTEND;VALUE=DATE:20260104
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:e84f2496144095219c7b5cf7b601@visitri-calendar
 DESCRIPTION:Newport Vineyards Après-Ski Holiday Pop-Up When: November 20 
  &#8211\; January 3 | Farm &amp\; Barrel Bistro Lodge Dining &amp\; Holiday
@@ -110,7 +110,7 @@ BEGIN:VEVENT
 SUMMARY:Christmas at Blithewold
 DTSTART;VALUE=DATE:20260103
 DTEND;VALUE=DATE:20260104
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:bf60ff7d6a5137c2224f29f97985@visitri-calendar
 DESCRIPTION:Christmas at Blithewold is currently scheduled for November 24
  \, 2026 &#8211\; January 3\, 2027. Come and enjoy the elaborate holiday de
@@ -128,7 +128,7 @@ BEGIN:VEVENT
 SUMMARY:Holiday Lights Spectacular at Roger Williams Park Zoo
 DTSTART;VALUE=DATE:20260103
 DTEND;VALUE=DATE:20260104
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:9d954c5bfbb94ce967fa8807d18a@visitri-calendar
 DESCRIPTION:Bring family and friends to experience Holiday Lights Spectacu
  lar &#8211\; an annual walk-through experience just in time for the holida
@@ -155,7 +155,7 @@ BEGIN:VEVENT
 SUMMARY:RI Small Business Village
 DTSTART;VALUE=DATE:20260103
 DTEND;VALUE=DATE:20260104
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:de13dc49b453e4c2dbb6ff983683@visitri-calendar
 DESCRIPTION:Building on the success of our summer small business marketpla
  ce\, RI Small Business Village is back for the holiday season. Explore gif
@@ -189,7 +189,7 @@ BEGIN:VEVENT
 SUMMARY:Timeless Tea Room Presents Murder Mystery Dinner
 DTSTART;VALUE=DATE:20260116
 DTEND;VALUE=DATE:20260117
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:e487f5c68b9877ce218840aec985@visitri-calendar
 DESCRIPTION:Get ready for an unforgettable evening of elegance\, delicious
   food\, suspicious characters\, hidden secrets\, laughter\, and unexpected
@@ -217,26 +217,10 @@ URL:https://www.visitrhodeisland.com/event/timeless-tea-room-presents-murd
  er-mystery-dinner/112931/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Children's Weekly Storytime
-DTSTART;VALUE=DATE:20260330
-DTEND;VALUE=DATE:20260331
-DTSTAMP:20261214T020957Z
-UID:6a42c90422362e83701e98f899c2@visitri-calendar
-DESCRIPTION:Children's Storytime Join Elizabeth as she hosts storytime on 
- Monday mornings at 10:30 AM. Every Monday\, Elizabeth will chose a book co
- rrelating with the season or holiday. All children and their families are 
- welcome to join!\n\nSource: https://www.visitrhodeisland.com/event/childre
- ns-weekly-storytime/109524/
-LOCATION:Charter Books\, 8 Broadway\, Newport\, RI 02840 Time: 10:30 AM to
-  11:00 AM
-URL:https://www.visitrhodeisland.com/event/childrens-weekly-storytime/1095
- 24/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Beyond the Brewhouse Tour
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260516
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:acc9d8e1d1bdab34c6766b602473@visitri-calendar
 DESCRIPTION:Beyond the Brewhouse Where: Newport Craft Brewing and Distilli
  ng\, 293 JT Connell Road\, Newport 45 minutes: $20 per person Did you know
@@ -255,7 +239,7 @@ BEGIN:VEVENT
 SUMMARY:$15 Moonshine Flights & Moonshine Tasting
 DTSTART;VALUE=DATE:20260721
 DTEND;VALUE=DATE:20260722
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:6ac059c408c431eceb1c3c855c19@visitri-calendar
 DESCRIPTION:Try a Moonshine Flight tasting at Moonshine Alley! Moonshine F
  lights are available daily for just $15! We have over 13 flavors to choose
@@ -271,7 +255,7 @@ BEGIN:VEVENT
 SUMMARY:Coastal Cruisers - The Gilded Age
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:8b003be605f1c540263272a98ec4@visitri-calendar
 DESCRIPTION:Experience the Island in our Coastal Cruisers\, Newport’s pr
  ivate chauffeured luxury tour\, dedicated to providing a sophisticated way
@@ -302,7 +286,7 @@ BEGIN:VEVENT
 SUMMARY:A Christmas Carol
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:a214778016481db972ef3f095096@visitri-calendar
 DESCRIPTION:By Charles Dickens Original Music by Richard Cumming Directed 
  by Taavon Gamble November 5 &#8211\; December 31\, 2026 Dowling Theater Ce
@@ -324,7 +308,7 @@ BEGIN:VEVENT
 SUMMARY:RI Small Business Village
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:824aa84a98d92dcdf1a07686f974@visitri-calendar
 DESCRIPTION:Building on the success of our summer small business marketpla
  ce\, RI Small Business Village is back for the holiday season. Explore gif
@@ -358,7 +342,7 @@ BEGIN:VEVENT
 SUMMARY:Après-Ski Holiday Pop-Up at Newport Vineyards
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:6abc4263da955f9d8ac946d8e69d@visitri-calendar
 DESCRIPTION:Newport Vineyards Après-Ski Holiday Pop-Up When: November 20 
  &#8211\; January 3 | Farm &amp\; Barrel Bistro Lodge Dining &amp\; Holiday
@@ -410,7 +394,7 @@ BEGIN:VEVENT
 SUMMARY:Christmas at Blithewold
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:ae7c2f64948229997d8e54c8dfd5@visitri-calendar
 DESCRIPTION:Christmas at Blithewold is currently scheduled for November 24
  \, 2026 &#8211\; January 3\, 2027. Come and enjoy the elaborate holiday de
@@ -428,7 +412,7 @@ BEGIN:VEVENT
 SUMMARY:Holiday Lights Spectacular at Roger Williams Park Zoo
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:1a483302c1650a0748a651476fff@visitri-calendar
 DESCRIPTION:Bring family and friends to experience Holiday Lights Spectacu
  lar &#8211\; an annual walk-through experience just in time for the holida
@@ -455,7 +439,7 @@ BEGIN:VEVENT
 SUMMARY:Merry On Main
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:f1b06ccb29558584c0909d0ce95b@visitri-calendar
 DESCRIPTION:Merry on Main at Woonsocket Holiday Shopping Village For six f
  estive weeks\, vacant storefronts along Woonsocket’s Main Street become 
@@ -490,7 +474,7 @@ BEGIN:VEVENT
 SUMMARY:Coastal Cruisers - The Gilded Age
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:40409fc15dc9a65004d51b4676ba@visitri-calendar
 DESCRIPTION:Experience the Island in our Coastal Cruisers\, Newport’s pr
  ivate chauffeured luxury tour\, dedicated to providing a sophisticated way
@@ -521,7 +505,7 @@ BEGIN:VEVENT
 SUMMARY:13th Annual Re-Tree Exhibition
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:7879ddb5e4d91a96d9fc04692485@visitri-calendar
 DESCRIPTION:13th Annual Re-Tree: Community Art Contest and Exhibition When
  : December 4 - 18\, 2026 An Outdoor Showcase of Festive Trees Created with
@@ -562,57 +546,10 @@ URL:https://www.visitrhodeisland.com/event/13th-annual-re-tree-exhibition/
  112948/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Foundry Artists Holiday Show
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-DTSTAMP:20261214T020957Z
-UID:8d8fb77478bd7c30f3106c2716b8@visitri-calendar
-DESCRIPTION:2026 Foundry Artists Holiday Show PAWTUCKET\, RI: The Foundry 
- Artists Association Holiday Show\, one of Rhode Island's premier holiday a
- rt events\, features over 65 professional regional artists. The show is he
- ld at the historic Pawtucket Armory\, located at 172 Exchange Street\, Paw
- tucket\, RI\, and the 44th annual show kicks off with an Opening Night Rec
- eption on Thursday\, December 3 from 5&#8211\;9 p.m. The show will run for
-  two full weekends\, Friday through Sunday\, with dates and times as follo
- ws: December 4 from 12&#8211\;8 p.m.\; December 5 from 10 a.m.&#8211\;5 p.
- m.\; December 6 from 10 a.m.&#8211\;5 p.m.\; December 11 from 12&#8211\;8 
- p.m.\; December 12 from 10 a.m.&#8211\;5 p.m.\; and December 13 from 10 a.
- m.&#8211\;5 p.m. Admission and parking are free. There is a handicap-acces
- sible entrance at the rear of the building\, as well as handicap-accessibl
- e facilities in the Armory. Major credit cards are accepted on all purchas
- es. A silent auction showcasing items donated by Foundry artists is a high
- light of the first weekend. This year's auction proceeds will benefit Hope
- Health\, a nonprofit organization that has provided compassionate care to 
- patients and families for 50 years. HopeHealth provides hospice and pallia
- tive care\, caregiver support\, grief support\, and Alzheimer's and dement
- ia care\, helping individuals and families navigate serious illness\, care
- giving\, end-of-life care\, and loss. In addition to funds raised through 
- the silent auction for HopeHealth\, the Foundry Artists Association will c
- ontinue its longstanding tradition of helping those in need in the communi
- ty by collecting canned goods and other non-perishable food donations for 
- the Rhode Island Community Food Bank throughout the two weekends of the sh
- ow. During its long tenure\, this popular and much-anticipated New England
-  holiday tradition has offered patrons the opportunity to view and purchas
- e distinctive\, high-quality work from over 65 regional artists selected t
- o participate through a juried process. Categories of fine art and craft r
- ange from art glass to wood and include painting\, sculpture\, metal\, fib
- er\, mixed media\, jewelry\, ceramics\, and photography. With original wor
- k available across a wide range of price points\, visitors can find everyt
- hing from affordable\, one-of-a-kind gifts and small works to significant 
- fine art and statement pieces. The show offers an opportunity to give some
- thing distinctive and handmade while supporting regional artists.\n\nSourc
- e: https://www.visitrhodeisland.com/event/foundry-artists-holiday-show/112
- 709/
-LOCATION:Pawtucket Armory Arts Center\, 172 Exchange Street\, Pawtucket\, 
- 02860
-URL:https://www.visitrhodeisland.com/event/foundry-artists-holiday-show/11
- 2709/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Sparkling Lights at The Breakers
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:f1266d72481edfcb924f687a42f0@visitri-calendar
 DESCRIPTION:Sparkling Lights at The Breakers presented by BankNewport When
  : November 21 &#8211\; December 27\, 2026 from 4:00 - 8:00 PM November 21
@@ -640,7 +577,7 @@ BEGIN:VEVENT
 SUMMARY:Rhode Island Lights Festival
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:64fcbc94723e108499c2256308ad@visitri-calendar
 DESCRIPTION:This holiday season\, Centreville Bank Stadium will be transfo
  rmed into a spectacular winter wonderland as the Rhode Island Lights Festi
@@ -665,7 +602,7 @@ BEGIN:VEVENT
 SUMMARY:Sparkling Lights at The Breakers
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:b2668ced84621f351ee2e743ffd9@visitri-calendar
 DESCRIPTION:Sparkling Lights at The Breakers presented by BankNewport When
  : November 21 &#8211\; December 27\, 2026 from 4:00 - 8:00 PM November 21
@@ -693,7 +630,7 @@ BEGIN:VEVENT
 SUMMARY:Rhode Island Lights Festival
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:1a105cfeadeefb1a60902dd5d339@visitri-calendar
 DESCRIPTION:This holiday season\, Centreville Bank Stadium will be transfo
  rmed into a spectacular winter wonderland as the Rhode Island Lights Festi
@@ -718,7 +655,7 @@ BEGIN:VEVENT
 SUMMARY:Sparkling Lights at The Breakers
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:756ae7e966f3899cb85d7657b4e5@visitri-calendar
 DESCRIPTION:Sparkling Lights at The Breakers presented by BankNewport When
  : November 21 &#8211\; December 27\, 2026 from 4:00 - 8:00 PM November 21
@@ -743,94 +680,10 @@ URL:https://www.visitrhodeisland.com/event/sparkling-lights-at-the-breaker
  s/112249/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Foundry Artists Holiday Show
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-DTSTAMP:20261214T020957Z
-UID:9a045651c4c50599c09f13069aa2@visitri-calendar
-DESCRIPTION:2026 Foundry Artists Holiday Show PAWTUCKET\, RI: The Foundry 
- Artists Association Holiday Show\, one of Rhode Island's premier holiday a
- rt events\, features over 65 professional regional artists. The show is he
- ld at the historic Pawtucket Armory\, located at 172 Exchange Street\, Paw
- tucket\, RI\, and the 44th annual show kicks off with an Opening Night Rec
- eption on Thursday\, December 3 from 5&#8211\;9 p.m. The show will run for
-  two full weekends\, Friday through Sunday\, with dates and times as follo
- ws: December 4 from 12&#8211\;8 p.m.\; December 5 from 10 a.m.&#8211\;5 p.
- m.\; December 6 from 10 a.m.&#8211\;5 p.m.\; December 11 from 12&#8211\;8 
- p.m.\; December 12 from 10 a.m.&#8211\;5 p.m.\; and December 13 from 10 a.
- m.&#8211\;5 p.m. Admission and parking are free. There is a handicap-acces
- sible entrance at the rear of the building\, as well as handicap-accessibl
- e facilities in the Armory. Major credit cards are accepted on all purchas
- es. A silent auction showcasing items donated by Foundry artists is a high
- light of the first weekend. This year's auction proceeds will benefit Hope
- Health\, a nonprofit organization that has provided compassionate care to 
- patients and families for 50 years. HopeHealth provides hospice and pallia
- tive care\, caregiver support\, grief support\, and Alzheimer's and dement
- ia care\, helping individuals and families navigate serious illness\, care
- giving\, end-of-life care\, and loss. In addition to funds raised through 
- the silent auction for HopeHealth\, the Foundry Artists Association will c
- ontinue its longstanding tradition of helping those in need in the communi
- ty by collecting canned goods and other non-perishable food donations for 
- the Rhode Island Community Food Bank throughout the two weekends of the sh
- ow. During its long tenure\, this popular and much-anticipated New England
-  holiday tradition has offered patrons the opportunity to view and purchas
- e distinctive\, high-quality work from over 65 regional artists selected t
- o participate through a juried process. Categories of fine art and craft r
- ange from art glass to wood and include painting\, sculpture\, metal\, fib
- er\, mixed media\, jewelry\, ceramics\, and photography. With original wor
- k available across a wide range of price points\, visitors can find everyt
- hing from affordable\, one-of-a-kind gifts and small works to significant 
- fine art and statement pieces. The show offers an opportunity to give some
- thing distinctive and handmade while supporting regional artists.\n\nSourc
- e: https://www.visitrhodeisland.com/event/foundry-artists-holiday-show/112
- 709/
-LOCATION:Pawtucket Armory Arts Center\, 172 Exchange Street\, Pawtucket\, 
- 02860
-URL:https://www.visitrhodeisland.com/event/foundry-artists-holiday-show/11
- 2709/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Pawtucket Winter Wonderland
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-DTSTAMP:20261214T020957Z
-UID:6f4e45fa4c1992a8d8a4b03dd368@visitri-calendar
-DESCRIPTION:Spread across more than 40 acres with park roads closed to veh
- icle traffic for walking\, the display features over 650 decorated Christm
- as trees\, 100+ light displays\, 20 miniature houses\, 40-foot LED mega tr
- ees\, and a read-along Night Before Christmas display. Free &amp\; Hourly 
- Highlights: Visits with Santa (at the boathouse) and Mrs. Claus\, an 18-fo
- ot talking snowman\, hourly performances (dance studios\, bands\, choirs\,
-  entertainers\, or puppet shows)\, and seasonal crafts/activities. Extra R
- ides &amp\; Treats (Cash Only): Rides on the miniature train\, horse-drawn
-  hayride\, or Historic Looff Carousel\, plus concessions such as hot choco
- late\, cookies\, hot dogs\, and chips\n\nSource: https://www.visitrhodeisl
- and.com/event/pawtucket-winter-wonderland/112749/
-LOCATION:Slate Memorial Park\, 401 Newport Avenue \, Pawtucket\, RI 02861 
- Time: 4:00 PM to 8:00 PM 401 Newport Avenue \, Pawtucket\, RI 02861 OFFICI
- AL RHODE ISLAND TRAVEL GUIDE Get Guide Get news from Visit Rhode Island in
-  your inbox. Industry Partner Leisure Travel Sign Up Ratings Powered by Pr
- ess Industry Travel Trade Meetings & Conventions Contact Privacy Policy Si
- temap Partner Portal SMS Privacy Policy SMS Terms & Conditions UGC Terms a
- nd Conditions Wedding Planning Press Photos Rhode Island in the News Free 
- Travel Guide Contact Visit Rhode Island Industry Travel Trade Ideas & Itin
- eraries Downton Abbey Lifestyle Rhode Island Foodways Image Library Free T
- ravel Guide Contact Visit Rhode Island Meetings & Conventions Contact Priv
- acy Policy Sitemap Partner Portal SMS Privacy Policy SMS Terms & Condition
- s UGC Terms and Conditions Wedding Planning Weddings - Venues Wedding - Ca
- tering Wedding - Cakes Wedding - Attire Wedding - Florists Wedding - Jewel
- ers Wedding - Transportation © 2026 Rhode Island Commerce Corporation Spe
- cial Offers Offers Here Looking to plan your next visit to Rhode Island\, 
- check out some of the current special offers and enjoy savings\, extra per
- ks and more! Offers Here
-URL:https://www.visitrhodeisland.com/event/pawtucket-winter-wonderland/112
- 749/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Rhode Island Lights Festival
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:5bc7195208a828ee2bcc3d774641@visitri-calendar
 DESCRIPTION:This holiday season\, Centreville Bank Stadium will be transfo
  rmed into a spectacular winter wonderland as the Rhode Island Lights Festi
@@ -855,7 +708,7 @@ BEGIN:VEVENT
 SUMMARY:Sparkling Lights at The Breakers
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:6926863c714413a4b343c291725f@visitri-calendar
 DESCRIPTION:Sparkling Lights at The Breakers presented by BankNewport When
  : November 21 &#8211\; December 27\, 2026 from 4:00 - 8:00 PM November 21
@@ -880,41 +733,11 @@ URL:https://www.visitrhodeisland.com/event/sparkling-lights-at-the-breaker
  s/112249/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Warwick Symphony Orchestra's 60th Anniversary Holiday Celebration
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-DTSTAMP:20261214T020957Z
-UID:e9f4539412312f9f372a88fb1be8@visitri-calendar
-DESCRIPTION:Celebrate this holiday season with a live performance by WSO! 
- Adults: $20 online\, $23 at the door Seniors: $15 online\, $18 at the door
-  Children Under 12: Free\n\nSource: https://www.visitrhodeisland.com/event
- /warwick-symphony-orchestras-60th-anniversary-holiday-celebration/112680/
-LOCATION:St. Bernard's Church\, 275 Tower Hill Road\, North Kingstown\, RI
-  Time: 3:00 PM St. Bernard's Church\, 275 Tower Hill Road\, North Kingstow
- n\, RI OFFICIAL RHODE ISLAND TRAVEL GUIDE Get Guide Get news from Visit Rh
- ode Island in your inbox. Industry Partner Leisure Travel Sign Up Ratings 
- Powered by Press Industry Travel Trade Meetings & Conventions Contact Priv
- acy Policy Sitemap Partner Portal SMS Privacy Policy SMS Terms & Condition
- s UGC Terms and Conditions Wedding Planning Press Photos Rhode Island in t
- he News Free Travel Guide Contact Visit Rhode Island Industry Travel Trade
-  Ideas & Itineraries Downton Abbey Lifestyle Rhode Island Foodways Image L
- ibrary Free Travel Guide Contact Visit Rhode Island Meetings & Conventions
-  Contact Privacy Policy Sitemap Partner Portal SMS Privacy Policy SMS Term
- s & Conditions UGC Terms and Conditions Wedding Planning Weddings - Venues
-  Wedding - Catering Wedding - Cakes Wedding - Attire Wedding - Florists We
- dding - Jewelers Wedding - Transportation © 2026 Rhode Island Commerce Co
- rporation Special Offers Offers Here Looking to plan your next visit to Rh
- ode Island\, check out some of the current special offers and enjoy saving
- s\, extra perks and more! Offers Here
-URL:https://www.visitrhodeisland.com/event/warwick-symphony-orchestras-60t
- h-anniversary-holiday-celebration/112680/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:90's vs Y2K New Years Eve
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-DTSTAMP:20261214T020957Z
-UID:dad994e085ac93c0bd26cc0019b1@visitri-calendar
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+DTSTAMP:20261215T075540Z
+UID:5038b98e97e0555bb6eaf3064a75@visitri-calendar
 DESCRIPTION:Get ready to step into a time warp this New Year's Eve at Ball
  y's 90s vs. Y2K Party! As you walk through the doors\, you're instantly tr
  ansported back to the iconic decade\, where glitter and neon rule the nigh
@@ -951,30 +774,29 @@ URL:https://www.visitrhodeisland.com/event/90s-vs-y2k-new-years-eve/110031
  /
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Christmas in Connecticut
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-DTSTAMP:20261214T020957Z
-UID:5069b6d29153afc3f96a5890b4c0@visitri-calendar
-DESCRIPTION:While recovering in a hospital\, war hero Jefferson Jones grow
- s familiar with the “Diary of a Housewife” column written by Elizabeth
-  Lane. Jeff’s nurse arranges with Elizabeth’s publisher\, Alexander Ya
- rdley\, for Jeff to spend the holiday at Elizabeth’s bucolic Connecticut
-  farm with her husband and child. But the column is a sham\, so Elizabeth 
- and her editor\, Dudley Beecham\, in fear of losing their jobs\, hasten to
-  set up the single\, childless and entirely nondomestic Elizabeth on a cou
- ntry farm.\n\nSource: https://www.visitrhodeisland.com/event/christmas-in-
- connecticut/112096/
-LOCATION:The United Theatre\, 5 Canal Street\, Westerly\, RI 02891
-URL:https://www.visitrhodeisland.com/event/christmas-in-connecticut/112096
- /
+SUMMARY:Christmas at Blithewold
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+DTSTAMP:20261215T075540Z
+UID:1f30adce64de12552eec6e2c1a2e@visitri-calendar
+DESCRIPTION:Christmas at Blithewold is currently scheduled for November 24
+ \, 2026 &#8211\; January 3\, 2027. Come and enjoy the elaborate holiday de
+ corations around every corner of Blithewold Manor. Hours for the Manor: No
+ vember 24\, 2026 &#8211\; January 3\, 2027. Monday: Closed Tuesday &#8211
+ \; Sunday: 11:00 AM &#8211\; 7:00 PM The Manor will occasionally close ear
+ ly for special events. Schedule subject to change\, see Blithewold website
+  for more details.\n\nSource: https://www.visitrhodeisland.com/event/chris
+ tmas-at-blithewold/109477/
+LOCATION:Blithewold Manor\, Gardens & Arboretum\, 101 Ferry Road\, Bristol
+ \, RI 02809
+URL:https://www.visitrhodeisland.com/event/christmas-at-blithewold/109477/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Disney On Ice - Magic in the Stars
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-DTSTAMP:20261214T020957Z
-UID:5d39d3ca40c0836ef9827a3fbd67@visitri-calendar
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+DTSTAMP:20261215T075540Z
+UID:229363d50e2146bf3d02f6765da0@visitri-calendar
 DESCRIPTION:Disney On Ice presents Magic in the Stars\, an ice-skating sho
  w built around Disney stories and the idea that stories begin with a wish.
   Guided by Jiminy Cricket\, the production combines figure skating\, aeria
@@ -989,58 +811,120 @@ URL:https://www.visitrhodeisland.com/event/disney-on-ice-magic-in-the-star
  s/112863/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Holiday Highland - Painting Class
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-DTSTAMP:20261214T020957Z
-UID:dd5a696ba44ab88751436412e56c@visitri-calendar
-DESCRIPTION:🖌️ IN-STUDIO SESSION DETAILS Reserve your spot and enjoy 
- a complimentary beverage—choose from soda\, beer\, or wine (21+ with val
- id ID). Additional drinks will be available for purchase. Immerse yourself
-  in a fun and creative atmosphere while painting your own unique masterpie
- ce! Recommended for ages 14 and up. ⏰ ARRIVAL TIME Our studio opens 30 m
- inutes prior to class time. We recommend arriving 15&#8211\;30 minutes ear
- ly to find parking\, grab a drink\, and get settled. Please note: If you a
- rrive late\, the artist may not be able to fill you in on the steps you mi
- ssed\, as they will be focused on guiding the rest of the class. If you ar
- rive more than 20 minutes late\, we kindly ask that you do not join the se
- ssion. Late arrivals can be disruptive and may not have enough time to com
- plete the painting. Unfortunately\, we cannot offer refunds or reschedules
-  for late arrivals. 🚧 PARKING UPDATE 🚧 Our studio is located at 150 
- Main Street\, Pawtucket (entrance in the rear on Roosevelt Ave Extension) 
- Due to construction\, our two studio parking lots are temporarily closed 
- — but we are OPEN and FREE parking is available very close! FREE Parking
-  Options: • Street parking on Main Street (9 spaces\, including 1 handic
- ap spot) • Parking lot at 101 Main Street (across from Apex) — look fo
- r spaces marked 150 Main 👉 Please allow an extra 10&#8211\;15 minutes f
- or parking due to construction. 🪑 WANT TO SIT WITH FRIENDS? If you purc
- hased 2 or more tickets in one transaction\, we’ll automatically seat yo
- ur group together. If you booked separately but want to sit with someone\,
-  please include their first and last names in the “Additional Informatio
- n / Order Notes” field during checkout. 🔄 RESCHEDULING &amp\; CANCELL
- ATION POLICY All reservations are non-refundable. However\, if you need to
-  reschedule\, you may request a reschedule voucher at least 48 hours befor
- e your session. You can do this easily on our website — just [click here
- ]. No-shows cannot be rescheduled. 🚨 CLASS CANCELLATION Classes may be 
- canceled due to low attendance. In this case\, we’ll notify you and issu
- e a voucher for a future session. We appreciate your understanding and loo
- k forward to welcoming you to a future class! ❄️ INCLEMENT WEATHER POL
- ICY Because New England weather can be unpredictable\, we typically wait u
- ntil a few hours before class to make final decisions. If we cancel due to
-  snow or other severe weather\, we’ll email you a voucher for a future s
- ession. Have more questions? Check out our [Frequently Asked Questions] pa
- ge — just [click here].\n\nSource: https://www.visitrhodeisland.com/even
- t/holiday-highland-painting-class/112596/
-LOCATION:Paint & Vino\, 150 Main Street\, Pawtucket\, 02860
-URL:https://www.visitrhodeisland.com/event/holiday-highland-painting-class
- /112596/
+SUMMARY:Festive Films and Concerts for the Holidays at The JPT
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+DTSTAMP:20261215T075540Z
+UID:ba4b903b53a58bc6252e5b750861@visitri-calendar
+DESCRIPTION:Holidays At The Jane Pickens Film + Event Center Holidays at T
+ he JPT Collection If the cold sea air\, lights on Bowen's Wharf\, or a cer
+ tain Mariah Carey song playing in every shop hasn't ignited your holiday s
+ pirit yet- the JPT is here to help. We've put together a film/event lineup
+  that is classic\, nostalgically comforting and explosively festive. There
+ 's something to stoke the spirit in everyone this December at the Jane Pic
+ kens Theater. December 11: A Very Merry Chasemas Concert - Chase Ceglie\, 
+ Laden Valley &amp\; Princess June / Starts at 7:00 PM - $45 per person Bri
+ nging his own unique holiday spirit to the stage\, Chase Ceglie will be jo
+ ined by his incredible band for an evening of holiday classics\, seasonal 
+ favorites\, and plenty of musical surprises. December 12\, 13\, 15\, and 1
+ 6: Ebenezer / Shows vary by date - 12/12 at 7:30 PM\, 12/13 at 4:30 PM\, 1
+ 2/15 at 4:30 PM\, and 12/16 at 2:00 PM - $13-15 per person A thrilling gho
+ st story set in Dickens' London\, following one man's supernatural journey
+  to face his past\, present and future as he fights for a second chance at
+  redemption. December 13: A Christmas Story / Film starts at 2:00 PM - $13
+ -15 per person Ralphie has to convince his parents\, his teacher\, and San
+ ta that a Red Ryder B.B. gun really is the perfect gift for the 1940s. Dec
+ ember 15: Die Hard / Film starts at 7:30 PM - $13-15 per person NYC Detect
+ ive John McClane becomes the only hope for a group of hostages\, trapped i
+ n a LA high-rise office building when it is seized by terrorists. December
+  16: Turas Celtic Christmas Concert with Irish Step-Dancer / Concert start
+ s at 7:00 PM - $13-15 per person Experience the Christmas-Season Magic of 
+ Tradition\, Talent\, and Celtic Charm: A Night with TURAS playing their Ir
+ ish Christmas Show! December 17: Canadian Brass Live - Wonderful Time of t
+ he Year / Concert starts at 7:30 PM - Tickets $60-104 per person With an i
+ nternational reputation as one of the most popular brass ensembles today\,
+  Canadian Brass has truly earned the distinction of the world’s most fam
+ ous brass group. December 18: It's A Wonderful Life (80th Anniversary) / F
+ ilm starts at 7:30 PM - $13-15 per person Not only a classic holiday movie
+ \, but one of the greatest movies of all time that reminds us of our value
+ s and how one person can make a difference! December 19: Elf with Holiday 
+ Concert by Motion Avenue / Film starts at 6:30 PM - $15-22 per person A mo
+ vie full of Yuletide cheer\, Elf is a spirited\, good-natured family comed
+ y and a JPT tradition! December 19: Polar Express / Film starts at 1:00 PM
+  - $13-15 per person Late on Christmas Eve\, after the town has gone to sl
+ eep\, a boy boards the mysterious train that waits for him--The Polar Expr
+ ess. December 20: The Muppet Christmas Carol / Film starts at 1:00 PM - $1
+ 3-15 per person\, Double Feature: $25 per person The Muppets' rendition of
+  Charles Dickens' classic tale puts a unique twist on that fateful Christm
+ as Eve\, when Scrooge is visited by the Ghosts of Christmas Past\, Present
+  and Future. December 21: White Christmas / Concert starts at 7:30 PM - $1
+ 3-15 per person A successful song-and-dance team become romantically invol
+ ved with a sister act and team up to save the failing Vermont inn of their
+  former commanding general. December 22: Love Actually / Concert starts at
+  7:30 PM - $13-15 per person Follows the lives of eight very different cou
+ ples in dealing with their love lives in various loosely interrelated tale
+ s all set during a frantic month before Christmas in London\, England. Dec
+ ember 23: National Lampoon Christmas Vacation Party 2026 / Festivities sta
+ rt at 6:30 PM - $20-22 per person What's Up Newp &amp\; The JPT annual: Na
+ tional Lampoon Christmas Vacation Party featuring a holiday rock concert p
+ re film by the All Star Stars. Ho Ho Ho! December 23: The Sound of Music /
+  Film starts at 2:00 PM - $13-15 per person A woman leaves an Austrian con
+ vent to become a governess to the children of a Naval officer widower.\n\n
+ Source: https://www.visitrhodeisland.com/event/festive-films-and-concerts-
+ for-the-holidays-at-the-jpt/113055/
+LOCATION:Jane Pickens Theater\, 49 Touro Street\, Newport\, RI 02840 Time:
+  Varies by film showtimes.
+URL:https://www.visitrhodeisland.com/event/festive-films-and-concerts-for-
+ the-holidays-at-the-jpt/113055/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:History Happy Hour
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+DTSTAMP:20261215T075540Z
+UID:bd68f2defddd466faa9b9abae094@visitri-calendar
+DESCRIPTION:History Happy Hour with Newport Historical Society Every third
+  Tuesday of the Month | 4:00 to 7:00 PM Richard I. Burnham Resource Center
+  | 82 Touro Street\, Newport\, RI Free with any Donation Join us for an ev
+ ening at the NHS’ current exhibition\, “OCCUPIED! Newport and the Figh
+ t for Independence” History Happy Hour is Social Hour at the NHS\, bring
+  your friends\, family and all of your questions! Visit our new exhibit du
+ ring evening hours\, enjoy a drink\, and chat with other guests and staff 
+ about Newport’s role in the Revolutionary War. Extended evening hours oc
+ cur every third Tuesday of the month from 4:00 to 7:00 PM for guests to ex
+ plore the exhibition after normal business hours. ✨All guests who make a
+  $10.00 donation or more to the Newport Historical Society will receive a 
+ free drink✨ Sign up to attend at NewportHistoryTours.org/Calendar Histor
+ y Happy Hour Schedule: Remaining - December 15th\, 2026 *All dates are sub
+ ject to change or cancellation.\n\nSource: https://www.visitrhodeisland.co
+ m/event/history-happy-hour/109650/
+LOCATION:Richard I. Burnham Resource Center\, 82 Touro Street\, Newport\, 
+ RI 02840 Time: 4:00 PM to 7:00 PM
+URL:https://www.visitrhodeisland.com/event/history-happy-hour/109650/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:La Forge's Holly Jolly Sing A Long with Dave Manuel
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+DTSTAMP:20261215T075540Z
+UID:dd04ab46e6fff1aecc61c1d86b0e@visitri-calendar
+DESCRIPTION:Come get in the Christmas Spirit and join La Forge Restaurant 
+ for their Annual Holly Jolly Sing A Long! When: Wednesday\, December 9th (
+ Bellevue Bar) and Tuesday\, December 15th (Enclosed Porch) from 5:00 - 8:0
+ 0 PM. Where: La Forge Restaurant\, 186 Bellevue Avenue\, Newport Reservati
+ ons strongly suggested!\n\nSource: https://www.visitrhodeisland.com/event/
+ la-forges-holly-jolly-sing-a-long-with-dave-manuel/112954/
+LOCATION:La Forge Casino Restaurant\, 186 Bellevue Avenue\, Newport\, RI 0
+ 2840
+URL:https://www.visitrhodeisland.com/event/la-forges-holly-jolly-sing-a-lo
+ ng-with-dave-manuel/112954/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:No Holds Barred: New Year's Eve Soirée
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-DTSTAMP:20261214T020957Z
-UID:0c20dc4017d11d22a20d7bbbe47f@visitri-calendar
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+DTSTAMP:20261215T075540Z
+UID:07a879a4fd30a5df1cefacc5d4d5@visitri-calendar
 DESCRIPTION:Imbibe with endless Champagne\, handcrafted cocktails and indu
  lgent culinary delights as you listen to live music at The Vanderbilt’s 
  New Year’s Eve Soirée. Enjoy passed bites\, sumptuous stationed food an
@@ -1057,58 +941,10 @@ URL:https://www.visitrhodeisland.com/event/no-holds-barred%3a-new-years-ev
  e-soir%c3%a9e/112630/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Warwick Symphony Orchestra's 60th Anniversary Holiday Celebration
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-DTSTAMP:20261214T020957Z
-UID:aae654c3aae7b34f73e114fa9ad6@visitri-calendar
-DESCRIPTION:Celebrate this holiday season with a live performance by WSO! 
- Adults: $20 online\, $23 at the door Seniors: $15 online\, $18 at the door
-  Children Under 12: Free\n\nSource: https://www.visitrhodeisland.com/event
- /warwick-symphony-orchestras-60th-anniversary-holiday-celebration/112680/
-LOCATION:St. Bernard's Church\, 275 Tower Hill Road\, North Kingstown\, RI
-  Time: 3:00 PM St. Bernard's Church\, 275 Tower Hill Road\, North Kingstow
- n\, RI OFFICIAL RHODE ISLAND TRAVEL GUIDE Get Guide Get news from Visit Rh
- ode Island in your inbox. Industry Partner Leisure Travel Sign Up Ratings 
- Powered by Press Industry Travel Trade Meetings & Conventions Contact Priv
- acy Policy Sitemap Partner Portal SMS Privacy Policy SMS Terms & Condition
- s UGC Terms and Conditions Wedding Planning Press Photos Rhode Island in t
- he News Free Travel Guide Contact Visit Rhode Island Industry Travel Trade
-  Ideas & Itineraries Downton Abbey Lifestyle Rhode Island Foodways Image L
- ibrary Free Travel Guide Contact Visit Rhode Island Meetings & Conventions
-  Contact Privacy Policy Sitemap Partner Portal SMS Privacy Policy SMS Term
- s & Conditions UGC Terms and Conditions Wedding Planning Weddings - Venues
-  Wedding - Catering Wedding - Cakes Wedding - Attire Wedding - Florists We
- dding - Jewelers Wedding - Transportation © 2026 Rhode Island Commerce Co
- rporation Special Offers Offers Here Looking to plan your next visit to Rh
- ode Island\, check out some of the current special offers and enjoy saving
- s\, extra perks and more! Offers Here
-URL:https://www.visitrhodeisland.com/event/warwick-symphony-orchestras-60t
- h-anniversary-holiday-celebration/112680/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Christmas at Blithewold
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-DTSTAMP:20261214T020957Z
-UID:1f30adce64de12552eec6e2c1a2e@visitri-calendar
-DESCRIPTION:Christmas at Blithewold is currently scheduled for November 24
- \, 2026 &#8211\; January 3\, 2027. Come and enjoy the elaborate holiday de
- corations around every corner of Blithewold Manor. Hours for the Manor: No
- vember 24\, 2026 &#8211\; January 3\, 2027. Monday: Closed Tuesday &#8211
- \; Sunday: 11:00 AM &#8211\; 7:00 PM The Manor will occasionally close ear
- ly for special events. Schedule subject to change\, see Blithewold website
-  for more details.\n\nSource: https://www.visitrhodeisland.com/event/chris
- tmas-at-blithewold/109477/
-LOCATION:Blithewold Manor\, Gardens & Arboretum\, 101 Ferry Road\, Bristol
- \, RI 02809
-URL:https://www.visitrhodeisland.com/event/christmas-at-blithewold/109477/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Christmas at Blithewold
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:3f49b30f182d21a1a10482a24c2f@visitri-calendar
 DESCRIPTION:Christmas at Blithewold is currently scheduled for November 24
  \, 2026 &#8211\; January 3\, 2027. Come and enjoy the elaborate holiday de
@@ -1123,10 +959,77 @@ LOCATION:Blithewold Manor\, Gardens & Arboretum\, 101 Ferry Road\, Bristol
 URL:https://www.visitrhodeisland.com/event/christmas-at-blithewold/109477/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Festive Films and Concerts for the Holidays at The JPT
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+DTSTAMP:20261215T075540Z
+UID:99325ec13e0f5cad513108ae1475@visitri-calendar
+DESCRIPTION:Holidays At The Jane Pickens Film + Event Center Holidays at T
+ he JPT Collection If the cold sea air\, lights on Bowen's Wharf\, or a cer
+ tain Mariah Carey song playing in every shop hasn't ignited your holiday s
+ pirit yet- the JPT is here to help. We've put together a film/event lineup
+  that is classic\, nostalgically comforting and explosively festive. There
+ 's something to stoke the spirit in everyone this December at the Jane Pic
+ kens Theater. December 11: A Very Merry Chasemas Concert - Chase Ceglie\, 
+ Laden Valley &amp\; Princess June / Starts at 7:00 PM - $45 per person Bri
+ nging his own unique holiday spirit to the stage\, Chase Ceglie will be jo
+ ined by his incredible band for an evening of holiday classics\, seasonal 
+ favorites\, and plenty of musical surprises. December 12\, 13\, 15\, and 1
+ 6: Ebenezer / Shows vary by date - 12/12 at 7:30 PM\, 12/13 at 4:30 PM\, 1
+ 2/15 at 4:30 PM\, and 12/16 at 2:00 PM - $13-15 per person A thrilling gho
+ st story set in Dickens' London\, following one man's supernatural journey
+  to face his past\, present and future as he fights for a second chance at
+  redemption. December 13: A Christmas Story / Film starts at 2:00 PM - $13
+ -15 per person Ralphie has to convince his parents\, his teacher\, and San
+ ta that a Red Ryder B.B. gun really is the perfect gift for the 1940s. Dec
+ ember 15: Die Hard / Film starts at 7:30 PM - $13-15 per person NYC Detect
+ ive John McClane becomes the only hope for a group of hostages\, trapped i
+ n a LA high-rise office building when it is seized by terrorists. December
+  16: Turas Celtic Christmas Concert with Irish Step-Dancer / Concert start
+ s at 7:00 PM - $13-15 per person Experience the Christmas-Season Magic of 
+ Tradition\, Talent\, and Celtic Charm: A Night with TURAS playing their Ir
+ ish Christmas Show! December 17: Canadian Brass Live - Wonderful Time of t
+ he Year / Concert starts at 7:30 PM - Tickets $60-104 per person With an i
+ nternational reputation as one of the most popular brass ensembles today\,
+  Canadian Brass has truly earned the distinction of the world’s most fam
+ ous brass group. December 18: It's A Wonderful Life (80th Anniversary) / F
+ ilm starts at 7:30 PM - $13-15 per person Not only a classic holiday movie
+ \, but one of the greatest movies of all time that reminds us of our value
+ s and how one person can make a difference! December 19: Elf with Holiday 
+ Concert by Motion Avenue / Film starts at 6:30 PM - $15-22 per person A mo
+ vie full of Yuletide cheer\, Elf is a spirited\, good-natured family comed
+ y and a JPT tradition! December 19: Polar Express / Film starts at 1:00 PM
+  - $13-15 per person Late on Christmas Eve\, after the town has gone to sl
+ eep\, a boy boards the mysterious train that waits for him--The Polar Expr
+ ess. December 20: The Muppet Christmas Carol / Film starts at 1:00 PM - $1
+ 3-15 per person\, Double Feature: $25 per person The Muppets' rendition of
+  Charles Dickens' classic tale puts a unique twist on that fateful Christm
+ as Eve\, when Scrooge is visited by the Ghosts of Christmas Past\, Present
+  and Future. December 21: White Christmas / Concert starts at 7:30 PM - $1
+ 3-15 per person A successful song-and-dance team become romantically invol
+ ved with a sister act and team up to save the failing Vermont inn of their
+  former commanding general. December 22: Love Actually / Concert starts at
+  7:30 PM - $13-15 per person Follows the lives of eight very different cou
+ ples in dealing with their love lives in various loosely interrelated tale
+ s all set during a frantic month before Christmas in London\, England. Dec
+ ember 23: National Lampoon Christmas Vacation Party 2026 / Festivities sta
+ rt at 6:30 PM - $20-22 per person What's Up Newp &amp\; The JPT annual: Na
+ tional Lampoon Christmas Vacation Party featuring a holiday rock concert p
+ re film by the All Star Stars. Ho Ho Ho! December 23: The Sound of Music /
+  Film starts at 2:00 PM - $13-15 per person A woman leaves an Austrian con
+ vent to become a governess to the children of a Naval officer widower.\n\n
+ Source: https://www.visitrhodeisland.com/event/festive-films-and-concerts-
+ for-the-holidays-at-the-jpt/113055/
+LOCATION:Jane Pickens Theater\, 49 Touro Street\, Newport\, RI 02840 Time:
+  Varies by film showtimes.
+URL:https://www.visitrhodeisland.com/event/festive-films-and-concerts-for-
+ the-holidays-at-the-jpt/113055/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Rhode Island Lights Festival
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:96d265a999c123070f85ca5b66f2@visitri-calendar
 DESCRIPTION:This holiday season\, Centreville Bank Stadium will be transfo
  rmed into a spectacular winter wonderland as the Rhode Island Lights Festi
@@ -1151,7 +1054,7 @@ BEGIN:VEVENT
 SUMMARY:Christmas at Blithewold
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:f5a3b3fea1de751cda5669a3b294@visitri-calendar
 DESCRIPTION:Christmas at Blithewold is currently scheduled for November 24
  \, 2026 &#8211\; January 3\, 2027. Come and enjoy the elaborate holiday de
@@ -1166,10 +1069,77 @@ LOCATION:Blithewold Manor\, Gardens & Arboretum\, 101 Ferry Road\, Bristol
 URL:https://www.visitrhodeisland.com/event/christmas-at-blithewold/109477/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Festive Films and Concerts for the Holidays at The JPT
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+DTSTAMP:20261215T075540Z
+UID:44588c8b8c14ce04620808f555ae@visitri-calendar
+DESCRIPTION:Holidays At The Jane Pickens Film + Event Center Holidays at T
+ he JPT Collection If the cold sea air\, lights on Bowen's Wharf\, or a cer
+ tain Mariah Carey song playing in every shop hasn't ignited your holiday s
+ pirit yet- the JPT is here to help. We've put together a film/event lineup
+  that is classic\, nostalgically comforting and explosively festive. There
+ 's something to stoke the spirit in everyone this December at the Jane Pic
+ kens Theater. December 11: A Very Merry Chasemas Concert - Chase Ceglie\, 
+ Laden Valley &amp\; Princess June / Starts at 7:00 PM - $45 per person Bri
+ nging his own unique holiday spirit to the stage\, Chase Ceglie will be jo
+ ined by his incredible band for an evening of holiday classics\, seasonal 
+ favorites\, and plenty of musical surprises. December 12\, 13\, 15\, and 1
+ 6: Ebenezer / Shows vary by date - 12/12 at 7:30 PM\, 12/13 at 4:30 PM\, 1
+ 2/15 at 4:30 PM\, and 12/16 at 2:00 PM - $13-15 per person A thrilling gho
+ st story set in Dickens' London\, following one man's supernatural journey
+  to face his past\, present and future as he fights for a second chance at
+  redemption. December 13: A Christmas Story / Film starts at 2:00 PM - $13
+ -15 per person Ralphie has to convince his parents\, his teacher\, and San
+ ta that a Red Ryder B.B. gun really is the perfect gift for the 1940s. Dec
+ ember 15: Die Hard / Film starts at 7:30 PM - $13-15 per person NYC Detect
+ ive John McClane becomes the only hope for a group of hostages\, trapped i
+ n a LA high-rise office building when it is seized by terrorists. December
+  16: Turas Celtic Christmas Concert with Irish Step-Dancer / Concert start
+ s at 7:00 PM - $13-15 per person Experience the Christmas-Season Magic of 
+ Tradition\, Talent\, and Celtic Charm: A Night with TURAS playing their Ir
+ ish Christmas Show! December 17: Canadian Brass Live - Wonderful Time of t
+ he Year / Concert starts at 7:30 PM - Tickets $60-104 per person With an i
+ nternational reputation as one of the most popular brass ensembles today\,
+  Canadian Brass has truly earned the distinction of the world’s most fam
+ ous brass group. December 18: It's A Wonderful Life (80th Anniversary) / F
+ ilm starts at 7:30 PM - $13-15 per person Not only a classic holiday movie
+ \, but one of the greatest movies of all time that reminds us of our value
+ s and how one person can make a difference! December 19: Elf with Holiday 
+ Concert by Motion Avenue / Film starts at 6:30 PM - $15-22 per person A mo
+ vie full of Yuletide cheer\, Elf is a spirited\, good-natured family comed
+ y and a JPT tradition! December 19: Polar Express / Film starts at 1:00 PM
+  - $13-15 per person Late on Christmas Eve\, after the town has gone to sl
+ eep\, a boy boards the mysterious train that waits for him--The Polar Expr
+ ess. December 20: The Muppet Christmas Carol / Film starts at 1:00 PM - $1
+ 3-15 per person\, Double Feature: $25 per person The Muppets' rendition of
+  Charles Dickens' classic tale puts a unique twist on that fateful Christm
+ as Eve\, when Scrooge is visited by the Ghosts of Christmas Past\, Present
+  and Future. December 21: White Christmas / Concert starts at 7:30 PM - $1
+ 3-15 per person A successful song-and-dance team become romantically invol
+ ved with a sister act and team up to save the failing Vermont inn of their
+  former commanding general. December 22: Love Actually / Concert starts at
+  7:30 PM - $13-15 per person Follows the lives of eight very different cou
+ ples in dealing with their love lives in various loosely interrelated tale
+ s all set during a frantic month before Christmas in London\, England. Dec
+ ember 23: National Lampoon Christmas Vacation Party 2026 / Festivities sta
+ rt at 6:30 PM - $20-22 per person What's Up Newp &amp\; The JPT annual: Na
+ tional Lampoon Christmas Vacation Party featuring a holiday rock concert p
+ re film by the All Star Stars. Ho Ho Ho! December 23: The Sound of Music /
+  Film starts at 2:00 PM - $13-15 per person A woman leaves an Austrian con
+ vent to become a governess to the children of a Naval officer widower.\n\n
+ Source: https://www.visitrhodeisland.com/event/festive-films-and-concerts-
+ for-the-holidays-at-the-jpt/113055/
+LOCATION:Jane Pickens Theater\, 49 Touro Street\, Newport\, RI 02840 Time:
+  Varies by film showtimes.
+URL:https://www.visitrhodeisland.com/event/festive-films-and-concerts-for-
+ the-holidays-at-the-jpt/113055/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Rhode Island Lights Festival
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:4f6c8b924dd45c83266e1cc4ce3a@visitri-calendar
 DESCRIPTION:This holiday season\, Centreville Bank Stadium will be transfo
  rmed into a spectacular winter wonderland as the Rhode Island Lights Festi
@@ -1194,7 +1164,7 @@ BEGIN:VEVENT
 SUMMARY:13th Annual Re-Tree Exhibition
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:f9609c4a065554e316fcb735bd2c@visitri-calendar
 DESCRIPTION:13th Annual Re-Tree: Community Art Contest and Exhibition When
  : December 4 - 18\, 2026 An Outdoor Showcase of Festive Trees Created with
@@ -1238,7 +1208,7 @@ BEGIN:VEVENT
 SUMMARY:Christmas at Blithewold
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:5a0bca8ea67c6a47b0d0fca919cb@visitri-calendar
 DESCRIPTION:Christmas at Blithewold is currently scheduled for November 24
  \, 2026 &#8211\; January 3\, 2027. Come and enjoy the elaborate holiday de
@@ -1256,7 +1226,7 @@ BEGIN:VEVENT
 SUMMARY:Coastal Cruisers - The Gilded Age
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:9d69ef1bd25245297775229c2e2d@visitri-calendar
 DESCRIPTION:Experience the Island in our Coastal Cruisers\, Newport’s pr
  ivate chauffeured luxury tour\, dedicated to providing a sophisticated way
@@ -1284,57 +1254,77 @@ URL:https://www.visitrhodeisland.com/event/coastal-cruisers-the-gilded-age
  /109826/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Foundry Artists Holiday Show
+SUMMARY:Festive Films and Concerts for the Holidays at The JPT
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-DTSTAMP:20261214T020957Z
-UID:e8677d379608a6ae0bc6d6098446@visitri-calendar
-DESCRIPTION:2026 Foundry Artists Holiday Show PAWTUCKET\, RI: The Foundry 
- Artists Association Holiday Show\, one of Rhode Island's premier holiday a
- rt events\, features over 65 professional regional artists. The show is he
- ld at the historic Pawtucket Armory\, located at 172 Exchange Street\, Paw
- tucket\, RI\, and the 44th annual show kicks off with an Opening Night Rec
- eption on Thursday\, December 3 from 5&#8211\;9 p.m. The show will run for
-  two full weekends\, Friday through Sunday\, with dates and times as follo
- ws: December 4 from 12&#8211\;8 p.m.\; December 5 from 10 a.m.&#8211\;5 p.
- m.\; December 6 from 10 a.m.&#8211\;5 p.m.\; December 11 from 12&#8211\;8 
- p.m.\; December 12 from 10 a.m.&#8211\;5 p.m.\; and December 13 from 10 a.
- m.&#8211\;5 p.m. Admission and parking are free. There is a handicap-acces
- sible entrance at the rear of the building\, as well as handicap-accessibl
- e facilities in the Armory. Major credit cards are accepted on all purchas
- es. A silent auction showcasing items donated by Foundry artists is a high
- light of the first weekend. This year's auction proceeds will benefit Hope
- Health\, a nonprofit organization that has provided compassionate care to 
- patients and families for 50 years. HopeHealth provides hospice and pallia
- tive care\, caregiver support\, grief support\, and Alzheimer's and dement
- ia care\, helping individuals and families navigate serious illness\, care
- giving\, end-of-life care\, and loss. In addition to funds raised through 
- the silent auction for HopeHealth\, the Foundry Artists Association will c
- ontinue its longstanding tradition of helping those in need in the communi
- ty by collecting canned goods and other non-perishable food donations for 
- the Rhode Island Community Food Bank throughout the two weekends of the sh
- ow. During its long tenure\, this popular and much-anticipated New England
-  holiday tradition has offered patrons the opportunity to view and purchas
- e distinctive\, high-quality work from over 65 regional artists selected t
- o participate through a juried process. Categories of fine art and craft r
- ange from art glass to wood and include painting\, sculpture\, metal\, fib
- er\, mixed media\, jewelry\, ceramics\, and photography. With original wor
- k available across a wide range of price points\, visitors can find everyt
- hing from affordable\, one-of-a-kind gifts and small works to significant 
- fine art and statement pieces. The show offers an opportunity to give some
- thing distinctive and handmade while supporting regional artists.\n\nSourc
- e: https://www.visitrhodeisland.com/event/foundry-artists-holiday-show/112
- 709/
-LOCATION:Pawtucket Armory Arts Center\, 172 Exchange Street\, Pawtucket\, 
- 02860
-URL:https://www.visitrhodeisland.com/event/foundry-artists-holiday-show/11
- 2709/
+DTSTAMP:20261215T075540Z
+UID:d1787c4e84dfdf83e3af978693fc@visitri-calendar
+DESCRIPTION:Holidays At The Jane Pickens Film + Event Center Holidays at T
+ he JPT Collection If the cold sea air\, lights on Bowen's Wharf\, or a cer
+ tain Mariah Carey song playing in every shop hasn't ignited your holiday s
+ pirit yet- the JPT is here to help. We've put together a film/event lineup
+  that is classic\, nostalgically comforting and explosively festive. There
+ 's something to stoke the spirit in everyone this December at the Jane Pic
+ kens Theater. December 11: A Very Merry Chasemas Concert - Chase Ceglie\, 
+ Laden Valley &amp\; Princess June / Starts at 7:00 PM - $45 per person Bri
+ nging his own unique holiday spirit to the stage\, Chase Ceglie will be jo
+ ined by his incredible band for an evening of holiday classics\, seasonal 
+ favorites\, and plenty of musical surprises. December 12\, 13\, 15\, and 1
+ 6: Ebenezer / Shows vary by date - 12/12 at 7:30 PM\, 12/13 at 4:30 PM\, 1
+ 2/15 at 4:30 PM\, and 12/16 at 2:00 PM - $13-15 per person A thrilling gho
+ st story set in Dickens' London\, following one man's supernatural journey
+  to face his past\, present and future as he fights for a second chance at
+  redemption. December 13: A Christmas Story / Film starts at 2:00 PM - $13
+ -15 per person Ralphie has to convince his parents\, his teacher\, and San
+ ta that a Red Ryder B.B. gun really is the perfect gift for the 1940s. Dec
+ ember 15: Die Hard / Film starts at 7:30 PM - $13-15 per person NYC Detect
+ ive John McClane becomes the only hope for a group of hostages\, trapped i
+ n a LA high-rise office building when it is seized by terrorists. December
+  16: Turas Celtic Christmas Concert with Irish Step-Dancer / Concert start
+ s at 7:00 PM - $13-15 per person Experience the Christmas-Season Magic of 
+ Tradition\, Talent\, and Celtic Charm: A Night with TURAS playing their Ir
+ ish Christmas Show! December 17: Canadian Brass Live - Wonderful Time of t
+ he Year / Concert starts at 7:30 PM - Tickets $60-104 per person With an i
+ nternational reputation as one of the most popular brass ensembles today\,
+  Canadian Brass has truly earned the distinction of the world’s most fam
+ ous brass group. December 18: It's A Wonderful Life (80th Anniversary) / F
+ ilm starts at 7:30 PM - $13-15 per person Not only a classic holiday movie
+ \, but one of the greatest movies of all time that reminds us of our value
+ s and how one person can make a difference! December 19: Elf with Holiday 
+ Concert by Motion Avenue / Film starts at 6:30 PM - $15-22 per person A mo
+ vie full of Yuletide cheer\, Elf is a spirited\, good-natured family comed
+ y and a JPT tradition! December 19: Polar Express / Film starts at 1:00 PM
+  - $13-15 per person Late on Christmas Eve\, after the town has gone to sl
+ eep\, a boy boards the mysterious train that waits for him--The Polar Expr
+ ess. December 20: The Muppet Christmas Carol / Film starts at 1:00 PM - $1
+ 3-15 per person\, Double Feature: $25 per person The Muppets' rendition of
+  Charles Dickens' classic tale puts a unique twist on that fateful Christm
+ as Eve\, when Scrooge is visited by the Ghosts of Christmas Past\, Present
+  and Future. December 21: White Christmas / Concert starts at 7:30 PM - $1
+ 3-15 per person A successful song-and-dance team become romantically invol
+ ved with a sister act and team up to save the failing Vermont inn of their
+  former commanding general. December 22: Love Actually / Concert starts at
+  7:30 PM - $13-15 per person Follows the lives of eight very different cou
+ ples in dealing with their love lives in various loosely interrelated tale
+ s all set during a frantic month before Christmas in London\, England. Dec
+ ember 23: National Lampoon Christmas Vacation Party 2026 / Festivities sta
+ rt at 6:30 PM - $20-22 per person What's Up Newp &amp\; The JPT annual: Na
+ tional Lampoon Christmas Vacation Party featuring a holiday rock concert p
+ re film by the All Star Stars. Ho Ho Ho! December 23: The Sound of Music /
+  Film starts at 2:00 PM - $13-15 per person A woman leaves an Austrian con
+ vent to become a governess to the children of a Naval officer widower.\n\n
+ Source: https://www.visitrhodeisland.com/event/festive-films-and-concerts-
+ for-the-holidays-at-the-jpt/113055/
+LOCATION:Jane Pickens Theater\, 49 Touro Street\, Newport\, RI 02840 Time:
+  Varies by film showtimes.
+URL:https://www.visitrhodeisland.com/event/festive-films-and-concerts-for-
+ the-holidays-at-the-jpt/113055/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Rhode Island Lights Festival
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:ba26b9bd0103e1c8d511b82aaa8b@visitri-calendar
 DESCRIPTION:This holiday season\, Centreville Bank Stadium will be transfo
  rmed into a spectacular winter wonderland as the Rhode Island Lights Festi
@@ -1359,7 +1349,7 @@ BEGIN:VEVENT
 SUMMARY:Sparkling Lights at The Breakers
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:10f1f0a03ceb6ce5b9d0f1112413@visitri-calendar
 DESCRIPTION:Sparkling Lights at The Breakers presented by BankNewport When
  : November 21 &#8211\; December 27\, 2026 from 4:00 - 8:00 PM November 21
@@ -1387,7 +1377,7 @@ BEGIN:VEVENT
 SUMMARY:Christmas at Blithewold
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:42a14bee5a9a74bd38165f32a764@visitri-calendar
 DESCRIPTION:Christmas at Blithewold is currently scheduled for November 24
  \, 2026 &#8211\; January 3\, 2027. Come and enjoy the elaborate holiday de
@@ -1405,7 +1395,7 @@ BEGIN:VEVENT
 SUMMARY:Coastal Cruisers - The Gilded Age
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:df91dd6d204ceaffe055a14407f4@visitri-calendar
 DESCRIPTION:Experience the Island in our Coastal Cruisers\, Newport’s pr
  ivate chauffeured luxury tour\, dedicated to providing a sophisticated way
@@ -1433,57 +1423,77 @@ URL:https://www.visitrhodeisland.com/event/coastal-cruisers-the-gilded-age
  /109826/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Foundry Artists Holiday Show
+SUMMARY:Festive Films and Concerts for the Holidays at The JPT
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-DTSTAMP:20261214T020957Z
-UID:a1f0646c3c0a600a1a59d5590704@visitri-calendar
-DESCRIPTION:2026 Foundry Artists Holiday Show PAWTUCKET\, RI: The Foundry 
- Artists Association Holiday Show\, one of Rhode Island's premier holiday a
- rt events\, features over 65 professional regional artists. The show is he
- ld at the historic Pawtucket Armory\, located at 172 Exchange Street\, Paw
- tucket\, RI\, and the 44th annual show kicks off with an Opening Night Rec
- eption on Thursday\, December 3 from 5&#8211\;9 p.m. The show will run for
-  two full weekends\, Friday through Sunday\, with dates and times as follo
- ws: December 4 from 12&#8211\;8 p.m.\; December 5 from 10 a.m.&#8211\;5 p.
- m.\; December 6 from 10 a.m.&#8211\;5 p.m.\; December 11 from 12&#8211\;8 
- p.m.\; December 12 from 10 a.m.&#8211\;5 p.m.\; and December 13 from 10 a.
- m.&#8211\;5 p.m. Admission and parking are free. There is a handicap-acces
- sible entrance at the rear of the building\, as well as handicap-accessibl
- e facilities in the Armory. Major credit cards are accepted on all purchas
- es. A silent auction showcasing items donated by Foundry artists is a high
- light of the first weekend. This year's auction proceeds will benefit Hope
- Health\, a nonprofit organization that has provided compassionate care to 
- patients and families for 50 years. HopeHealth provides hospice and pallia
- tive care\, caregiver support\, grief support\, and Alzheimer's and dement
- ia care\, helping individuals and families navigate serious illness\, care
- giving\, end-of-life care\, and loss. In addition to funds raised through 
- the silent auction for HopeHealth\, the Foundry Artists Association will c
- ontinue its longstanding tradition of helping those in need in the communi
- ty by collecting canned goods and other non-perishable food donations for 
- the Rhode Island Community Food Bank throughout the two weekends of the sh
- ow. During its long tenure\, this popular and much-anticipated New England
-  holiday tradition has offered patrons the opportunity to view and purchas
- e distinctive\, high-quality work from over 65 regional artists selected t
- o participate through a juried process. Categories of fine art and craft r
- ange from art glass to wood and include painting\, sculpture\, metal\, fib
- er\, mixed media\, jewelry\, ceramics\, and photography. With original wor
- k available across a wide range of price points\, visitors can find everyt
- hing from affordable\, one-of-a-kind gifts and small works to significant 
- fine art and statement pieces. The show offers an opportunity to give some
- thing distinctive and handmade while supporting regional artists.\n\nSourc
- e: https://www.visitrhodeisland.com/event/foundry-artists-holiday-show/112
- 709/
-LOCATION:Pawtucket Armory Arts Center\, 172 Exchange Street\, Pawtucket\, 
- 02860
-URL:https://www.visitrhodeisland.com/event/foundry-artists-holiday-show/11
- 2709/
+DTSTAMP:20261215T075540Z
+UID:1f5942b8895dd15cfe7830bbc232@visitri-calendar
+DESCRIPTION:Holidays At The Jane Pickens Film + Event Center Holidays at T
+ he JPT Collection If the cold sea air\, lights on Bowen's Wharf\, or a cer
+ tain Mariah Carey song playing in every shop hasn't ignited your holiday s
+ pirit yet- the JPT is here to help. We've put together a film/event lineup
+  that is classic\, nostalgically comforting and explosively festive. There
+ 's something to stoke the spirit in everyone this December at the Jane Pic
+ kens Theater. December 11: A Very Merry Chasemas Concert - Chase Ceglie\, 
+ Laden Valley &amp\; Princess June / Starts at 7:00 PM - $45 per person Bri
+ nging his own unique holiday spirit to the stage\, Chase Ceglie will be jo
+ ined by his incredible band for an evening of holiday classics\, seasonal 
+ favorites\, and plenty of musical surprises. December 12\, 13\, 15\, and 1
+ 6: Ebenezer / Shows vary by date - 12/12 at 7:30 PM\, 12/13 at 4:30 PM\, 1
+ 2/15 at 4:30 PM\, and 12/16 at 2:00 PM - $13-15 per person A thrilling gho
+ st story set in Dickens' London\, following one man's supernatural journey
+  to face his past\, present and future as he fights for a second chance at
+  redemption. December 13: A Christmas Story / Film starts at 2:00 PM - $13
+ -15 per person Ralphie has to convince his parents\, his teacher\, and San
+ ta that a Red Ryder B.B. gun really is the perfect gift for the 1940s. Dec
+ ember 15: Die Hard / Film starts at 7:30 PM - $13-15 per person NYC Detect
+ ive John McClane becomes the only hope for a group of hostages\, trapped i
+ n a LA high-rise office building when it is seized by terrorists. December
+  16: Turas Celtic Christmas Concert with Irish Step-Dancer / Concert start
+ s at 7:00 PM - $13-15 per person Experience the Christmas-Season Magic of 
+ Tradition\, Talent\, and Celtic Charm: A Night with TURAS playing their Ir
+ ish Christmas Show! December 17: Canadian Brass Live - Wonderful Time of t
+ he Year / Concert starts at 7:30 PM - Tickets $60-104 per person With an i
+ nternational reputation as one of the most popular brass ensembles today\,
+  Canadian Brass has truly earned the distinction of the world’s most fam
+ ous brass group. December 18: It's A Wonderful Life (80th Anniversary) / F
+ ilm starts at 7:30 PM - $13-15 per person Not only a classic holiday movie
+ \, but one of the greatest movies of all time that reminds us of our value
+ s and how one person can make a difference! December 19: Elf with Holiday 
+ Concert by Motion Avenue / Film starts at 6:30 PM - $15-22 per person A mo
+ vie full of Yuletide cheer\, Elf is a spirited\, good-natured family comed
+ y and a JPT tradition! December 19: Polar Express / Film starts at 1:00 PM
+  - $13-15 per person Late on Christmas Eve\, after the town has gone to sl
+ eep\, a boy boards the mysterious train that waits for him--The Polar Expr
+ ess. December 20: The Muppet Christmas Carol / Film starts at 1:00 PM - $1
+ 3-15 per person\, Double Feature: $25 per person The Muppets' rendition of
+  Charles Dickens' classic tale puts a unique twist on that fateful Christm
+ as Eve\, when Scrooge is visited by the Ghosts of Christmas Past\, Present
+  and Future. December 21: White Christmas / Concert starts at 7:30 PM - $1
+ 3-15 per person A successful song-and-dance team become romantically invol
+ ved with a sister act and team up to save the failing Vermont inn of their
+  former commanding general. December 22: Love Actually / Concert starts at
+  7:30 PM - $13-15 per person Follows the lives of eight very different cou
+ ples in dealing with their love lives in various loosely interrelated tale
+ s all set during a frantic month before Christmas in London\, England. Dec
+ ember 23: National Lampoon Christmas Vacation Party 2026 / Festivities sta
+ rt at 6:30 PM - $20-22 per person What's Up Newp &amp\; The JPT annual: Na
+ tional Lampoon Christmas Vacation Party featuring a holiday rock concert p
+ re film by the All Star Stars. Ho Ho Ho! December 23: The Sound of Music /
+  Film starts at 2:00 PM - $13-15 per person A woman leaves an Austrian con
+ vent to become a governess to the children of a Naval officer widower.\n\n
+ Source: https://www.visitrhodeisland.com/event/festive-films-and-concerts-
+ for-the-holidays-at-the-jpt/113055/
+LOCATION:Jane Pickens Theater\, 49 Touro Street\, Newport\, RI 02840 Time:
+  Varies by film showtimes.
+URL:https://www.visitrhodeisland.com/event/festive-films-and-concerts-for-
+ the-holidays-at-the-jpt/113055/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Rhode Island Lights Festival
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:eac979c6c6fc0a063ccd84994e4b@visitri-calendar
 DESCRIPTION:This holiday season\, Centreville Bank Stadium will be transfo
  rmed into a spectacular winter wonderland as the Rhode Island Lights Festi
@@ -1505,10 +1515,77 @@ URL:https://www.visitrhodeisland.com/event/rhode-island-lights-festival/11
  2530/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Festive Films and Concerts for the Holidays at The JPT
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+DTSTAMP:20261215T075540Z
+UID:87f143237ed295a550afb4bca15e@visitri-calendar
+DESCRIPTION:Holidays At The Jane Pickens Film + Event Center Holidays at T
+ he JPT Collection If the cold sea air\, lights on Bowen's Wharf\, or a cer
+ tain Mariah Carey song playing in every shop hasn't ignited your holiday s
+ pirit yet- the JPT is here to help. We've put together a film/event lineup
+  that is classic\, nostalgically comforting and explosively festive. There
+ 's something to stoke the spirit in everyone this December at the Jane Pic
+ kens Theater. December 11: A Very Merry Chasemas Concert - Chase Ceglie\, 
+ Laden Valley &amp\; Princess June / Starts at 7:00 PM - $45 per person Bri
+ nging his own unique holiday spirit to the stage\, Chase Ceglie will be jo
+ ined by his incredible band for an evening of holiday classics\, seasonal 
+ favorites\, and plenty of musical surprises. December 12\, 13\, 15\, and 1
+ 6: Ebenezer / Shows vary by date - 12/12 at 7:30 PM\, 12/13 at 4:30 PM\, 1
+ 2/15 at 4:30 PM\, and 12/16 at 2:00 PM - $13-15 per person A thrilling gho
+ st story set in Dickens' London\, following one man's supernatural journey
+  to face his past\, present and future as he fights for a second chance at
+  redemption. December 13: A Christmas Story / Film starts at 2:00 PM - $13
+ -15 per person Ralphie has to convince his parents\, his teacher\, and San
+ ta that a Red Ryder B.B. gun really is the perfect gift for the 1940s. Dec
+ ember 15: Die Hard / Film starts at 7:30 PM - $13-15 per person NYC Detect
+ ive John McClane becomes the only hope for a group of hostages\, trapped i
+ n a LA high-rise office building when it is seized by terrorists. December
+  16: Turas Celtic Christmas Concert with Irish Step-Dancer / Concert start
+ s at 7:00 PM - $13-15 per person Experience the Christmas-Season Magic of 
+ Tradition\, Talent\, and Celtic Charm: A Night with TURAS playing their Ir
+ ish Christmas Show! December 17: Canadian Brass Live - Wonderful Time of t
+ he Year / Concert starts at 7:30 PM - Tickets $60-104 per person With an i
+ nternational reputation as one of the most popular brass ensembles today\,
+  Canadian Brass has truly earned the distinction of the world’s most fam
+ ous brass group. December 18: It's A Wonderful Life (80th Anniversary) / F
+ ilm starts at 7:30 PM - $13-15 per person Not only a classic holiday movie
+ \, but one of the greatest movies of all time that reminds us of our value
+ s and how one person can make a difference! December 19: Elf with Holiday 
+ Concert by Motion Avenue / Film starts at 6:30 PM - $15-22 per person A mo
+ vie full of Yuletide cheer\, Elf is a spirited\, good-natured family comed
+ y and a JPT tradition! December 19: Polar Express / Film starts at 1:00 PM
+  - $13-15 per person Late on Christmas Eve\, after the town has gone to sl
+ eep\, a boy boards the mysterious train that waits for him--The Polar Expr
+ ess. December 20: The Muppet Christmas Carol / Film starts at 1:00 PM - $1
+ 3-15 per person\, Double Feature: $25 per person The Muppets' rendition of
+  Charles Dickens' classic tale puts a unique twist on that fateful Christm
+ as Eve\, when Scrooge is visited by the Ghosts of Christmas Past\, Present
+  and Future. December 21: White Christmas / Concert starts at 7:30 PM - $1
+ 3-15 per person A successful song-and-dance team become romantically invol
+ ved with a sister act and team up to save the failing Vermont inn of their
+  former commanding general. December 22: Love Actually / Concert starts at
+  7:30 PM - $13-15 per person Follows the lives of eight very different cou
+ ples in dealing with their love lives in various loosely interrelated tale
+ s all set during a frantic month before Christmas in London\, England. Dec
+ ember 23: National Lampoon Christmas Vacation Party 2026 / Festivities sta
+ rt at 6:30 PM - $20-22 per person What's Up Newp &amp\; The JPT annual: Na
+ tional Lampoon Christmas Vacation Party featuring a holiday rock concert p
+ re film by the All Star Stars. Ho Ho Ho! December 23: The Sound of Music /
+  Film starts at 2:00 PM - $13-15 per person A woman leaves an Austrian con
+ vent to become a governess to the children of a Naval officer widower.\n\n
+ Source: https://www.visitrhodeisland.com/event/festive-films-and-concerts-
+ for-the-holidays-at-the-jpt/113055/
+LOCATION:Jane Pickens Theater\, 49 Touro Street\, Newport\, RI 02840 Time:
+  Varies by film showtimes.
+URL:https://www.visitrhodeisland.com/event/festive-films-and-concerts-for-
+ the-holidays-at-the-jpt/113055/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Rhode Island Lights Festival
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:a4f16cdba637b6426dc3ca7bfe37@visitri-calendar
 DESCRIPTION:This holiday season\, Centreville Bank Stadium will be transfo
  rmed into a spectacular winter wonderland as the Rhode Island Lights Festi
@@ -1533,7 +1610,7 @@ BEGIN:VEVENT
 SUMMARY:Sparkling Lights at The Breakers
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:4b4bda68b74fdf0bae1d4834ec2b@visitri-calendar
 DESCRIPTION:Sparkling Lights at The Breakers presented by BankNewport When
  : November 21 &#8211\; December 27\, 2026 from 4:00 - 8:00 PM November 21
@@ -1558,26 +1635,77 @@ URL:https://www.visitrhodeisland.com/event/sparkling-lights-at-the-breaker
  s/112249/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Children's Weekly Storytime
+SUMMARY:Festive Films and Concerts for the Holidays at The JPT
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-DTSTAMP:20261214T020957Z
-UID:505c13cc68dfd1161c6032fdf540@visitri-calendar
-DESCRIPTION:Children's Storytime Join Elizabeth as she hosts storytime on 
- Monday mornings at 10:30 AM. Every Monday\, Elizabeth will chose a book co
- rrelating with the season or holiday. All children and their families are 
- welcome to join!\n\nSource: https://www.visitrhodeisland.com/event/childre
- ns-weekly-storytime/109524/
-LOCATION:Charter Books\, 8 Broadway\, Newport\, RI 02840 Time: 10:30 AM to
-  11:00 AM
-URL:https://www.visitrhodeisland.com/event/childrens-weekly-storytime/1095
- 24/
+DTSTAMP:20261215T075540Z
+UID:99ad637533adda3f4150e3d3bb1a@visitri-calendar
+DESCRIPTION:Holidays At The Jane Pickens Film + Event Center Holidays at T
+ he JPT Collection If the cold sea air\, lights on Bowen's Wharf\, or a cer
+ tain Mariah Carey song playing in every shop hasn't ignited your holiday s
+ pirit yet- the JPT is here to help. We've put together a film/event lineup
+  that is classic\, nostalgically comforting and explosively festive. There
+ 's something to stoke the spirit in everyone this December at the Jane Pic
+ kens Theater. December 11: A Very Merry Chasemas Concert - Chase Ceglie\, 
+ Laden Valley &amp\; Princess June / Starts at 7:00 PM - $45 per person Bri
+ nging his own unique holiday spirit to the stage\, Chase Ceglie will be jo
+ ined by his incredible band for an evening of holiday classics\, seasonal 
+ favorites\, and plenty of musical surprises. December 12\, 13\, 15\, and 1
+ 6: Ebenezer / Shows vary by date - 12/12 at 7:30 PM\, 12/13 at 4:30 PM\, 1
+ 2/15 at 4:30 PM\, and 12/16 at 2:00 PM - $13-15 per person A thrilling gho
+ st story set in Dickens' London\, following one man's supernatural journey
+  to face his past\, present and future as he fights for a second chance at
+  redemption. December 13: A Christmas Story / Film starts at 2:00 PM - $13
+ -15 per person Ralphie has to convince his parents\, his teacher\, and San
+ ta that a Red Ryder B.B. gun really is the perfect gift for the 1940s. Dec
+ ember 15: Die Hard / Film starts at 7:30 PM - $13-15 per person NYC Detect
+ ive John McClane becomes the only hope for a group of hostages\, trapped i
+ n a LA high-rise office building when it is seized by terrorists. December
+  16: Turas Celtic Christmas Concert with Irish Step-Dancer / Concert start
+ s at 7:00 PM - $13-15 per person Experience the Christmas-Season Magic of 
+ Tradition\, Talent\, and Celtic Charm: A Night with TURAS playing their Ir
+ ish Christmas Show! December 17: Canadian Brass Live - Wonderful Time of t
+ he Year / Concert starts at 7:30 PM - Tickets $60-104 per person With an i
+ nternational reputation as one of the most popular brass ensembles today\,
+  Canadian Brass has truly earned the distinction of the world’s most fam
+ ous brass group. December 18: It's A Wonderful Life (80th Anniversary) / F
+ ilm starts at 7:30 PM - $13-15 per person Not only a classic holiday movie
+ \, but one of the greatest movies of all time that reminds us of our value
+ s and how one person can make a difference! December 19: Elf with Holiday 
+ Concert by Motion Avenue / Film starts at 6:30 PM - $15-22 per person A mo
+ vie full of Yuletide cheer\, Elf is a spirited\, good-natured family comed
+ y and a JPT tradition! December 19: Polar Express / Film starts at 1:00 PM
+  - $13-15 per person Late on Christmas Eve\, after the town has gone to sl
+ eep\, a boy boards the mysterious train that waits for him--The Polar Expr
+ ess. December 20: The Muppet Christmas Carol / Film starts at 1:00 PM - $1
+ 3-15 per person\, Double Feature: $25 per person The Muppets' rendition of
+  Charles Dickens' classic tale puts a unique twist on that fateful Christm
+ as Eve\, when Scrooge is visited by the Ghosts of Christmas Past\, Present
+  and Future. December 21: White Christmas / Concert starts at 7:30 PM - $1
+ 3-15 per person A successful song-and-dance team become romantically invol
+ ved with a sister act and team up to save the failing Vermont inn of their
+  former commanding general. December 22: Love Actually / Concert starts at
+  7:30 PM - $13-15 per person Follows the lives of eight very different cou
+ ples in dealing with their love lives in various loosely interrelated tale
+ s all set during a frantic month before Christmas in London\, England. Dec
+ ember 23: National Lampoon Christmas Vacation Party 2026 / Festivities sta
+ rt at 6:30 PM - $20-22 per person What's Up Newp &amp\; The JPT annual: Na
+ tional Lampoon Christmas Vacation Party featuring a holiday rock concert p
+ re film by the All Star Stars. Ho Ho Ho! December 23: The Sound of Music /
+  Film starts at 2:00 PM - $13-15 per person A woman leaves an Austrian con
+ vent to become a governess to the children of a Naval officer widower.\n\n
+ Source: https://www.visitrhodeisland.com/event/festive-films-and-concerts-
+ for-the-holidays-at-the-jpt/113055/
+LOCATION:Jane Pickens Theater\, 49 Touro Street\, Newport\, RI 02840 Time:
+  Varies by film showtimes.
+URL:https://www.visitrhodeisland.com/event/festive-films-and-concerts-for-
+ the-holidays-at-the-jpt/113055/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Rhode Island Lights Festival
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:aea8b74d95f98a36de889e6f697d@visitri-calendar
 DESCRIPTION:This holiday season\, Centreville Bank Stadium will be transfo
  rmed into a spectacular winter wonderland as the Rhode Island Lights Festi
@@ -1602,7 +1730,7 @@ BEGIN:VEVENT
 SUMMARY:Sparkling Lights at The Breakers
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:5cc6a0eb17a87a57c77fb4a1ee98@visitri-calendar
 DESCRIPTION:Sparkling Lights at The Breakers presented by BankNewport When
  : November 21 &#8211\; December 27\, 2026 from 4:00 - 8:00 PM November 21
@@ -1627,10 +1755,77 @@ URL:https://www.visitrhodeisland.com/event/sparkling-lights-at-the-breaker
  s/112249/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Festive Films and Concerts for the Holidays at The JPT
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+DTSTAMP:20261215T075540Z
+UID:3510618a564fd199b0d891d86221@visitri-calendar
+DESCRIPTION:Holidays At The Jane Pickens Film + Event Center Holidays at T
+ he JPT Collection If the cold sea air\, lights on Bowen's Wharf\, or a cer
+ tain Mariah Carey song playing in every shop hasn't ignited your holiday s
+ pirit yet- the JPT is here to help. We've put together a film/event lineup
+  that is classic\, nostalgically comforting and explosively festive. There
+ 's something to stoke the spirit in everyone this December at the Jane Pic
+ kens Theater. December 11: A Very Merry Chasemas Concert - Chase Ceglie\, 
+ Laden Valley &amp\; Princess June / Starts at 7:00 PM - $45 per person Bri
+ nging his own unique holiday spirit to the stage\, Chase Ceglie will be jo
+ ined by his incredible band for an evening of holiday classics\, seasonal 
+ favorites\, and plenty of musical surprises. December 12\, 13\, 15\, and 1
+ 6: Ebenezer / Shows vary by date - 12/12 at 7:30 PM\, 12/13 at 4:30 PM\, 1
+ 2/15 at 4:30 PM\, and 12/16 at 2:00 PM - $13-15 per person A thrilling gho
+ st story set in Dickens' London\, following one man's supernatural journey
+  to face his past\, present and future as he fights for a second chance at
+  redemption. December 13: A Christmas Story / Film starts at 2:00 PM - $13
+ -15 per person Ralphie has to convince his parents\, his teacher\, and San
+ ta that a Red Ryder B.B. gun really is the perfect gift for the 1940s. Dec
+ ember 15: Die Hard / Film starts at 7:30 PM - $13-15 per person NYC Detect
+ ive John McClane becomes the only hope for a group of hostages\, trapped i
+ n a LA high-rise office building when it is seized by terrorists. December
+  16: Turas Celtic Christmas Concert with Irish Step-Dancer / Concert start
+ s at 7:00 PM - $13-15 per person Experience the Christmas-Season Magic of 
+ Tradition\, Talent\, and Celtic Charm: A Night with TURAS playing their Ir
+ ish Christmas Show! December 17: Canadian Brass Live - Wonderful Time of t
+ he Year / Concert starts at 7:30 PM - Tickets $60-104 per person With an i
+ nternational reputation as one of the most popular brass ensembles today\,
+  Canadian Brass has truly earned the distinction of the world’s most fam
+ ous brass group. December 18: It's A Wonderful Life (80th Anniversary) / F
+ ilm starts at 7:30 PM - $13-15 per person Not only a classic holiday movie
+ \, but one of the greatest movies of all time that reminds us of our value
+ s and how one person can make a difference! December 19: Elf with Holiday 
+ Concert by Motion Avenue / Film starts at 6:30 PM - $15-22 per person A mo
+ vie full of Yuletide cheer\, Elf is a spirited\, good-natured family comed
+ y and a JPT tradition! December 19: Polar Express / Film starts at 1:00 PM
+  - $13-15 per person Late on Christmas Eve\, after the town has gone to sl
+ eep\, a boy boards the mysterious train that waits for him--The Polar Expr
+ ess. December 20: The Muppet Christmas Carol / Film starts at 1:00 PM - $1
+ 3-15 per person\, Double Feature: $25 per person The Muppets' rendition of
+  Charles Dickens' classic tale puts a unique twist on that fateful Christm
+ as Eve\, when Scrooge is visited by the Ghosts of Christmas Past\, Present
+  and Future. December 21: White Christmas / Concert starts at 7:30 PM - $1
+ 3-15 per person A successful song-and-dance team become romantically invol
+ ved with a sister act and team up to save the failing Vermont inn of their
+  former commanding general. December 22: Love Actually / Concert starts at
+  7:30 PM - $13-15 per person Follows the lives of eight very different cou
+ ples in dealing with their love lives in various loosely interrelated tale
+ s all set during a frantic month before Christmas in London\, England. Dec
+ ember 23: National Lampoon Christmas Vacation Party 2026 / Festivities sta
+ rt at 6:30 PM - $20-22 per person What's Up Newp &amp\; The JPT annual: Na
+ tional Lampoon Christmas Vacation Party featuring a holiday rock concert p
+ re film by the All Star Stars. Ho Ho Ho! December 23: The Sound of Music /
+  Film starts at 2:00 PM - $13-15 per person A woman leaves an Austrian con
+ vent to become a governess to the children of a Naval officer widower.\n\n
+ Source: https://www.visitrhodeisland.com/event/festive-films-and-concerts-
+ for-the-holidays-at-the-jpt/113055/
+LOCATION:Jane Pickens Theater\, 49 Touro Street\, Newport\, RI 02840 Time:
+  Varies by film showtimes.
+URL:https://www.visitrhodeisland.com/event/festive-films-and-concerts-for-
+ the-holidays-at-the-jpt/113055/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Holiday Pops with the Stadium Theatre Orchestra
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:befad2e9d6170256faacb3a92b0a@visitri-calendar
 DESCRIPTION:Get into the Holiday spirit with the Stadium Theatre’s Holid
  ay Pops! The Stadium’s 20 piece orchestra\, paired with breathtaking voc
@@ -1650,7 +1845,7 @@ BEGIN:VEVENT
 SUMMARY:Rhode Island Lights Festival
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:850d2a1c17a55623147989b58523@visitri-calendar
 DESCRIPTION:This holiday season\, Centreville Bank Stadium will be transfo
  rmed into a spectacular winter wonderland as the Rhode Island Lights Festi
@@ -1675,7 +1870,7 @@ BEGIN:VEVENT
 SUMMARY:Sparkling Lights at The Breakers
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:8b50234eb8215ed0c936d7b3f2fd@visitri-calendar
 DESCRIPTION:Sparkling Lights at The Breakers presented by BankNewport When
  : November 21 &#8211\; December 27\, 2026 from 4:00 - 8:00 PM November 21
@@ -1700,10 +1895,77 @@ URL:https://www.visitrhodeisland.com/event/sparkling-lights-at-the-breaker
  s/112249/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Festive Films and Concerts for the Holidays at The JPT
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+DTSTAMP:20261215T075540Z
+UID:0d2b476ef87b05857730a943a283@visitri-calendar
+DESCRIPTION:Holidays At The Jane Pickens Film + Event Center Holidays at T
+ he JPT Collection If the cold sea air\, lights on Bowen's Wharf\, or a cer
+ tain Mariah Carey song playing in every shop hasn't ignited your holiday s
+ pirit yet- the JPT is here to help. We've put together a film/event lineup
+  that is classic\, nostalgically comforting and explosively festive. There
+ 's something to stoke the spirit in everyone this December at the Jane Pic
+ kens Theater. December 11: A Very Merry Chasemas Concert - Chase Ceglie\, 
+ Laden Valley &amp\; Princess June / Starts at 7:00 PM - $45 per person Bri
+ nging his own unique holiday spirit to the stage\, Chase Ceglie will be jo
+ ined by his incredible band for an evening of holiday classics\, seasonal 
+ favorites\, and plenty of musical surprises. December 12\, 13\, 15\, and 1
+ 6: Ebenezer / Shows vary by date - 12/12 at 7:30 PM\, 12/13 at 4:30 PM\, 1
+ 2/15 at 4:30 PM\, and 12/16 at 2:00 PM - $13-15 per person A thrilling gho
+ st story set in Dickens' London\, following one man's supernatural journey
+  to face his past\, present and future as he fights for a second chance at
+  redemption. December 13: A Christmas Story / Film starts at 2:00 PM - $13
+ -15 per person Ralphie has to convince his parents\, his teacher\, and San
+ ta that a Red Ryder B.B. gun really is the perfect gift for the 1940s. Dec
+ ember 15: Die Hard / Film starts at 7:30 PM - $13-15 per person NYC Detect
+ ive John McClane becomes the only hope for a group of hostages\, trapped i
+ n a LA high-rise office building when it is seized by terrorists. December
+  16: Turas Celtic Christmas Concert with Irish Step-Dancer / Concert start
+ s at 7:00 PM - $13-15 per person Experience the Christmas-Season Magic of 
+ Tradition\, Talent\, and Celtic Charm: A Night with TURAS playing their Ir
+ ish Christmas Show! December 17: Canadian Brass Live - Wonderful Time of t
+ he Year / Concert starts at 7:30 PM - Tickets $60-104 per person With an i
+ nternational reputation as one of the most popular brass ensembles today\,
+  Canadian Brass has truly earned the distinction of the world’s most fam
+ ous brass group. December 18: It's A Wonderful Life (80th Anniversary) / F
+ ilm starts at 7:30 PM - $13-15 per person Not only a classic holiday movie
+ \, but one of the greatest movies of all time that reminds us of our value
+ s and how one person can make a difference! December 19: Elf with Holiday 
+ Concert by Motion Avenue / Film starts at 6:30 PM - $15-22 per person A mo
+ vie full of Yuletide cheer\, Elf is a spirited\, good-natured family comed
+ y and a JPT tradition! December 19: Polar Express / Film starts at 1:00 PM
+  - $13-15 per person Late on Christmas Eve\, after the town has gone to sl
+ eep\, a boy boards the mysterious train that waits for him--The Polar Expr
+ ess. December 20: The Muppet Christmas Carol / Film starts at 1:00 PM - $1
+ 3-15 per person\, Double Feature: $25 per person The Muppets' rendition of
+  Charles Dickens' classic tale puts a unique twist on that fateful Christm
+ as Eve\, when Scrooge is visited by the Ghosts of Christmas Past\, Present
+  and Future. December 21: White Christmas / Concert starts at 7:30 PM - $1
+ 3-15 per person A successful song-and-dance team become romantically invol
+ ved with a sister act and team up to save the failing Vermont inn of their
+  former commanding general. December 22: Love Actually / Concert starts at
+  7:30 PM - $13-15 per person Follows the lives of eight very different cou
+ ples in dealing with their love lives in various loosely interrelated tale
+ s all set during a frantic month before Christmas in London\, England. Dec
+ ember 23: National Lampoon Christmas Vacation Party 2026 / Festivities sta
+ rt at 6:30 PM - $20-22 per person What's Up Newp &amp\; The JPT annual: Na
+ tional Lampoon Christmas Vacation Party featuring a holiday rock concert p
+ re film by the All Star Stars. Ho Ho Ho! December 23: The Sound of Music /
+  Film starts at 2:00 PM - $13-15 per person A woman leaves an Austrian con
+ vent to become a governess to the children of a Naval officer widower.\n\n
+ Source: https://www.visitrhodeisland.com/event/festive-films-and-concerts-
+ for-the-holidays-at-the-jpt/113055/
+LOCATION:Jane Pickens Theater\, 49 Touro Street\, Newport\, RI 02840 Time:
+  Varies by film showtimes.
+URL:https://www.visitrhodeisland.com/event/festive-films-and-concerts-for-
+ the-holidays-at-the-jpt/113055/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Holiday Pops with the Stadium Theatre Orchestra
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:7e3a3f2cfb6189de48b6c64b83bc@visitri-calendar
 DESCRIPTION:Get into the Holiday spirit with the Stadium Theatre’s Holid
  ay Pops! The Stadium’s 20 piece orchestra\, paired with breathtaking voc
@@ -1723,7 +1985,7 @@ BEGIN:VEVENT
 SUMMARY:Rhode Island Lights Festival
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:80279afc8aeb86b04b5d61a17fdc@visitri-calendar
 DESCRIPTION:This holiday season\, Centreville Bank Stadium will be transfo
  rmed into a spectacular winter wonderland as the Rhode Island Lights Festi
@@ -1748,7 +2010,7 @@ BEGIN:VEVENT
 SUMMARY:Sparkling Lights at The Breakers
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:64494d8f54810a3b19a989acc268@visitri-calendar
 DESCRIPTION:Sparkling Lights at The Breakers presented by BankNewport When
  : November 21 &#8211\; December 27\, 2026 from 4:00 - 8:00 PM November 21
@@ -1776,7 +2038,7 @@ BEGIN:VEVENT
 SUMMARY:Disney On Ice - Magic in the Stars
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:6e713ee0a9f78fa6a058d757a66a@visitri-calendar
 DESCRIPTION:Disney On Ice presents Magic in the Stars\, an ice-skating sho
  w built around Disney stories and the idea that stories begin with a wish.
@@ -1795,7 +2057,7 @@ BEGIN:VEVENT
 SUMMARY:Rhode Island Lights Festival
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:e577321b35406eb3d33b26dafa4f@visitri-calendar
 DESCRIPTION:This holiday season\, Centreville Bank Stadium will be transfo
  rmed into a spectacular winter wonderland as the Rhode Island Lights Festi
@@ -1820,7 +2082,7 @@ BEGIN:VEVENT
 SUMMARY:Sparkling Lights at The Breakers
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:d9203cb0c583483c1e644796bce0@visitri-calendar
 DESCRIPTION:Sparkling Lights at The Breakers presented by BankNewport When
  : November 21 &#8211\; December 27\, 2026 from 4:00 - 8:00 PM November 21
@@ -1848,7 +2110,7 @@ BEGIN:VEVENT
 SUMMARY:Rhode Island Lights Festival
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:5d265915a4c912fce87079d1ade1@visitri-calendar
 DESCRIPTION:This holiday season\, Centreville Bank Stadium will be transfo
  rmed into a spectacular winter wonderland as the Rhode Island Lights Festi
@@ -1873,7 +2135,7 @@ BEGIN:VEVENT
 SUMMARY:Sparkling Lights at The Breakers
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:ecdbb4492e88d8b279d5f0235b57@visitri-calendar
 DESCRIPTION:Sparkling Lights at The Breakers presented by BankNewport When
  : November 21 &#8211\; December 27\, 2026 from 4:00 - 8:00 PM November 21
@@ -1901,7 +2163,7 @@ BEGIN:VEVENT
 SUMMARY:Rhode Island Lights Festival
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:dd38d26392219c393d21b0877ee3@visitri-calendar
 DESCRIPTION:This holiday season\, Centreville Bank Stadium will be transfo
  rmed into a spectacular winter wonderland as the Rhode Island Lights Festi
@@ -1926,7 +2188,7 @@ BEGIN:VEVENT
 SUMMARY:Rhode Island Lights Festival
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:ab58713cfcc5bc2a0eec1d869e90@visitri-calendar
 DESCRIPTION:This holiday season\, Centreville Bank Stadium will be transfo
  rmed into a spectacular winter wonderland as the Rhode Island Lights Festi
@@ -1951,7 +2213,7 @@ BEGIN:VEVENT
 SUMMARY:Rhode Island Lights Festival
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:c1bc28e07573a8201d91ec765b38@visitri-calendar
 DESCRIPTION:This holiday season\, Centreville Bank Stadium will be transfo
  rmed into a spectacular winter wonderland as the Rhode Island Lights Festi
@@ -1976,7 +2238,7 @@ BEGIN:VEVENT
 SUMMARY:90's vs Y2K New Years Eve
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:cd9739dc5ca20722a765f80113db@visitri-calendar
 DESCRIPTION:Get ready to step into a time warp this New Year's Eve at Ball
  y's 90s vs. Y2K Party! As you walk through the doors\, you're instantly tr
@@ -2017,7 +2279,7 @@ BEGIN:VEVENT
 SUMMARY:A Christmas Carol
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:7974b08503c8ecfb69cc65bc6b84@visitri-calendar
 DESCRIPTION:By Charles Dickens Original Music by Richard Cumming Directed 
  by Taavon Gamble November 5 &#8211\; December 31\, 2026 Dowling Theater Ce
@@ -2039,7 +2301,7 @@ BEGIN:VEVENT
 SUMMARY:Beyond the Brewhouse Tour
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:c7b48636db9ede5f5acbbb263d31@visitri-calendar
 DESCRIPTION:Beyond the Brewhouse Where: Newport Craft Brewing and Distilli
  ng\, 293 JT Connell Road\, Newport 45 minutes: $20 per person Did you know
@@ -2058,7 +2320,7 @@ BEGIN:VEVENT
 SUMMARY:No Holds Barred: New Year's Eve Soirée
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:ea8226b17ae15d63a31d0f4ca882@visitri-calendar
 DESCRIPTION:Imbibe with endless Champagne\, handcrafted cocktails and indu
  lgent culinary delights as you listen to live music at The Vanderbilt’s 
@@ -2079,7 +2341,7 @@ BEGIN:VEVENT
 SUMMARY:Rhode Island Lights Festival
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:ec30f72a908269517452d537b506@visitri-calendar
 DESCRIPTION:This holiday season\, Centreville Bank Stadium will be transfo
  rmed into a spectacular winter wonderland as the Rhode Island Lights Festi
@@ -2104,7 +2366,7 @@ BEGIN:VEVENT
 SUMMARY:Rhode Island Lights Festival
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:188895ba7b1da1615da9700cf13c@visitri-calendar
 DESCRIPTION:This holiday season\, Centreville Bank Stadium will be transfo
  rmed into a spectacular winter wonderland as the Rhode Island Lights Festi
@@ -2129,7 +2391,7 @@ BEGIN:VEVENT
 SUMMARY:Rhode Island Lights Festival
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:4f7b42e72a975c8bb36b0e58e233@visitri-calendar
 DESCRIPTION:This holiday season\, Centreville Bank Stadium will be transfo
  rmed into a spectacular winter wonderland as the Rhode Island Lights Festi
@@ -2154,7 +2416,7 @@ BEGIN:VEVENT
 SUMMARY:Rhode Island Lights Festival
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-DTSTAMP:20261214T020957Z
+DTSTAMP:20261215T075540Z
 UID:0b4416631f88abc452bc98265bd2@visitri-calendar
 DESCRIPTION:This holiday season\, Centreville Bank Stadium will be transfo
  rmed into a spectacular winter wonderland as the Rhode Island Lights Festi
@@ -2177,10 +2439,10 @@ URL:https://www.visitrhodeisland.com/event/rhode-island-lights-festival/11
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Timeless Tea Room Presents Murder Mystery Dinner
-DTSTART;VALUE=DATE:20271214
-DTEND;VALUE=DATE:20271215
-DTSTAMP:20261214T020957Z
-UID:3533a94fb00c82a47f4300e16ab0@visitri-calendar
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+DTSTAMP:20261215T075540Z
+UID:eda477dfae669b917a298eddc1e5@visitri-calendar
 DESCRIPTION:Get ready for an unforgettable evening of elegance\, delicious
   food\, suspicious characters\, hidden secrets\, laughter\, and unexpected
   twists. Everyone has a secret. Everyone is a suspect. Reserve your seat
