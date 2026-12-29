@@ -7,7 +7,7 @@ BEGIN:VEVENT
 SUMMARY:$15 Moonshine Flights & Moonshine Tasting
 DTSTART;VALUE=DATE:20250615
 DTEND;VALUE=DATE:20250616
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:b6432d870f2c0958f26453a40d59@visitri-calendar
 DESCRIPTION:Try a Moonshine Flight tasting at Moonshine Alley! Moonshine F
  lights are available daily for just $15! We have over 13 flavors to choose
@@ -24,7 +24,7 @@ SUMMARY:"Brenton Believes" : A Week of Wellness\, Restoration\, and Commun
  ity Giving
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:7ea23f65df38b60c60d748e40e91@visitri-calendar
 DESCRIPTION:"Brenton Believes": A Week of Wellness\, Restoration\, and Com
  munity Giving in Newport\, RI To ring in the new year\, The Brenton Hotel
@@ -91,10 +91,49 @@ URL:https://www.visitrhodeisland.com/event/brenton-believes-%3a-a-week-of-
  wellness-restoration-and-community-giving/112932/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:5th Annual Feast of the Fishes
+DTSTART;VALUE=DATE:20260102
+DTEND;VALUE=DATE:20260103
+DTSTAMP:20261229T181700Z
+UID:cdedca9e755266059f2ca35724b5@visitri-calendar
+DESCRIPTION:5th Annual Feast of the Fishes at Yagi Noodles When: Now throu
+ gh January 2\, 2027 from 5:00 - 9:00 PM (Open Tuesdays through Saturdays) 
+ Where: Yagi Noodles\, 20 Long Wharf Mall\, Newport Cost: $90 per person Ya
+ gi welcomes back the Annual Feast of the Fishes! The Fishes Menu highlight
+ s regional seafood\, underutilized species\, whole-fish utilization with o
+ ur interpretations of familiar western preparations. This is a Hong Kong-s
+ tyle western cuisine reinterpreted through New England seafood and an Amer
+ ica-Chinese perspective. Reserve online here. *Subject to change based on 
+ availability. Course I Lobster &amp\; Uni: Andrew's lobster\, maine diver-
+ harvested uni\, sugar kelp shell\, moromi corn soy Ikejime Black Sea Bass:
+  kelp-cured black sea bass sahimi\, scalded skin\, house verjus\, scallion
+  and ginger. Course II Fish Floss Shokupan: warm pull-apart japanese milk 
+ bread\, monk fish floss\, kewpie\, whipped lobster butter\, newport sea sa
+ lt Littleneck &amp\; Whelk Chowder: smoked bonito cream dashi\, baby potat
+ oes\, charred leeks\, shaved celery\, dill\, green oil\, shaved bonito Ska
+ te Cheek Isobe-Age: seaweed tempura-fried skate cheeks\, karashi mustard g
+ ribiche\, lemon Course III Hong Kong Black Pepper Monkfish Steak: osso buc
+ o monkfish\, roasted seafood black pepper jus\, caramelized onions\, crisp
+ y garlic Charred Dew Drop Cabbage: slipper limpet and scallop XO\, black v
+ inegar\, crispy shallots\, scallions Sizzling Atlantic Red Crab Rice: shel
+ lfish-infused rice\, newport-landed atlantic red crab\, singapore chili cr
+ ab sauce\, silky egg\, crispy guoba\, sizzling shellfish broth Razor Clam 
+ Mazemen: Razor clam ribbons\, glass vermicelli\, granny smith apple \,scal
+ lop garum\, lime\, scallion oil\, red shiso Course IV Tide Pool: Black ses
+ ame cremeux\, puffed fish skin and almond praline\, yuzu sake\, gelee from
+  house-extracted fish gelatin\, sugar kelp\, brown butter\, phytoplankton 
+ sponge.\n\nSource: https://www.visitrhodeisland.com/event/5th-annual-feast
+ -of-the-fishes/113253/
+LOCATION:Yagi Noodles\, 20 Long Wharf Mall\, Newport\, RI 02840 Time: 5:00
+  PM to 9:00 PM
+URL:https://www.visitrhodeisland.com/event/5th-annual-feast-of-the-fishes/
+ 113253/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Merry On Main
 DTSTART;VALUE=DATE:20260102
 DTEND;VALUE=DATE:20260103
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:8343f0a1c955edda551f07956c66@visitri-calendar
 DESCRIPTION:Merry on Main at Woonsocket Holiday Shopping Village For six f
  estive weeks\, vacant storefronts along Woonsocket’s Main Street become 
@@ -129,7 +168,7 @@ BEGIN:VEVENT
 SUMMARY:Après-Ski Holiday Pop-Up at Newport Vineyards
 DTSTART;VALUE=DATE:20260103
 DTEND;VALUE=DATE:20260104
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:e84f2496144095219c7b5cf7b601@visitri-calendar
 DESCRIPTION:Newport Vineyards Après-Ski Holiday Pop-Up When: November 20 
  &#8211\; January 3 | Farm &amp\; Barrel Bistro Lodge Dining &amp\; Holiday
@@ -181,7 +220,7 @@ BEGIN:VEVENT
 SUMMARY:Christmas at Blithewold
 DTSTART;VALUE=DATE:20260103
 DTEND;VALUE=DATE:20260104
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:bf60ff7d6a5137c2224f29f97985@visitri-calendar
 DESCRIPTION:Christmas at Blithewold is currently scheduled for November 24
  \, 2026 &#8211\; January 3\, 2027. Come and enjoy the elaborate holiday de
@@ -199,7 +238,7 @@ BEGIN:VEVENT
 SUMMARY:Holiday Lights Spectacular at Roger Williams Park Zoo
 DTSTART;VALUE=DATE:20260103
 DTEND;VALUE=DATE:20260104
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:9d954c5bfbb94ce967fa8807d18a@visitri-calendar
 DESCRIPTION:Bring family and friends to experience Holiday Lights Spectacu
  lar &#8211\; an annual walk-through experience just in time for the holida
@@ -226,7 +265,7 @@ BEGIN:VEVENT
 SUMMARY:RI Small Business Village
 DTSTART;VALUE=DATE:20260103
 DTEND;VALUE=DATE:20260104
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:de13dc49b453e4c2dbb6ff983683@visitri-calendar
 DESCRIPTION:Building on the success of our summer small business marketpla
  ce\, RI Small Business Village is back for the holiday season. Explore gif
@@ -257,40 +296,32 @@ URL:https://www.visitrhodeisland.com/event/ri-small-business-village/11305
  7/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:HYBRID VALLEY TALKS: Blackstone Valley 101 with Kevin Klyberg
-DTSTART;VALUE=DATE:20260110
-DTEND;VALUE=DATE:20260111
-DTSTAMP:20261228T210624Z
-UID:31a686a2275ec0ba0bc633aeca9c@visitri-calendar
-DESCRIPTION:The Museum of Work &amp\; Culture\, a Rhode Island Historical 
- Society Museum\, will host its annual Valley Talks series\, featuring six 
- free lectures on the essentials of the Blackstone Valley’s history\, beg
- inning Sunday\, January 10th at 1:30pm . This year’s series is inspired 
- by the RIHS’s 2027 theme Old School RI\, a yearlong exploration of getti
- ng schooled in the Ocean State. All Valley Talks will be presented in a hy
- brid format\, allowing guests to join the speaker in person at the museum 
- or online via Zoom. Join Park Ranger Kevin Klyberg for an in-depth overvie
- w of the Blackstone River Valley. This program will explore the people\, p
- laces\, and events that made the Blackstone Valley’s part in the Industr
- ial Revolution a critical piece of American history. This presentation wil
- l also serve as an introduction for the rest of this year’s Valley Talks
-  series presentations. Kevin Klyberg is the Director of Interpretation and
-  Education at the Blackstone River Valley National Historical Park and Rog
- er Williams National Memorial. Valley Talks are sponsored by the Museum of
-  Work and Culture Preservation Foundation and presented in partnership wit
- h the Blackstone River Valley National Historical Park. Guests can registe
- r for free here.\n\nSource: https://www.visitrhodeisland.com/event/hybrid-
- valley-talks%3a-blackstone-valley-101-with-kevin-klyberg/113260/
-LOCATION:Museum of Work & Culture\, 42 South Main Street\, Woonsocket\, RI
-  02895 Time: 1:30 PM to 3:30 PM
-URL:https://www.visitrhodeisland.com/event/hybrid-valley-talks%3a-blacksto
- ne-valley-101-with-kevin-klyberg/113260/
+SUMMARY:2027 Rhode Island's Finest Real Ale Festival at The Guild
+DTSTART;VALUE=DATE:20260115
+DTEND;VALUE=DATE:20260116
+DTSTAMP:20261229T181700Z
+UID:9f4cae71b182329e845a6b746933@visitri-calendar
+DESCRIPTION:RIFRAF is back! Rhode Island's Finest Real Ale Festival is ret
+ urning for the THIRD year. Start your new year with some RIFRAF. Rhode Isl
+ and's Finest Real Ale Festival is returning for the third year. This will 
+ be another unique beer (and cider) drinking experience featuring over 20 b
+ reweries from across New England. This will be a private event hosted in T
+ he Barn at The Guild Brewing Company in Pawtucket\, RI. Expect approximate
+ ly 25-30 different offerings that will ALL BE SERVED OUT OF CASKS!! Your t
+ icket purchase will include a commemorative pint glass and drink tickets e
+ quivalent to your first two pints** free. Merch\, food\, and additional dr
+ ink tickets will be available for purchase during the event.\n\nSource: ht
+ tps://www.visitrhodeisland.com/event/2027-rhode-islands-finest-real-ale-fe
+ stival-at-the-guild/112690/
+LOCATION:The Guild\, 461 Main Street\, Pawtucket\, RI 02860
+URL:https://www.visitrhodeisland.com/event/2027-rhode-islands-finest-real-
+ ale-festival-at-the-guild/112690/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Timeless Tea Room Presents Murder Mystery Dinner
 DTSTART;VALUE=DATE:20260116
 DTEND;VALUE=DATE:20260117
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:e487f5c68b9877ce218840aec985@visitri-calendar
 DESCRIPTION:Get ready for an unforgettable evening of elegance\, delicious
   food\, suspicious characters\, hidden secrets\, laughter\, and unexpected
@@ -318,10 +349,35 @@ URL:https://www.visitrhodeisland.com/event/timeless-tea-room-presents-murd
  er-mystery-dinner/112931/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Martin Amini at the Comedy Connection
+DTSTART;VALUE=DATE:20260121
+DTEND;VALUE=DATE:20260122
+DTSTAMP:20261229T181700Z
+UID:198e25121e87d859623e8255a3d7@visitri-calendar
+DESCRIPTION:Martin Amini is a standup comic based in Los Angeles\, Califor
+ nia and born and raised in Silver Spring\, Maryland. Martin draws comedic 
+ inspiration from his diverse heritage\, crafting a unique blend of humor t
+ hat resonates universally. Growing up with an Iranian father and a Bolivia
+ n mother\, Martin's multicultural background provides rich material for hi
+ s stand-up routines\, creating an engaging comedic experience. In addition
+  to exploring his heritage\, Martin infuses his comedy with insights from 
+ his own experiences of marriage\, offering hilarious commentary on relatio
+ nships that audiences can personally relate to. Moreover\, Martin occasion
+ ally plays matchmaker on stage\, helping audience members find love amidst
+  the laughter. Beyond his work on stage\, Martin is also the Founder of Ro
+ om 808\, a vibrant comedian run comedy club located in Washington DC. Curr
+ ently\, he is embarking on a three-continent tour\, showcasing his distinc
+ tive brand of comedy to audiences worldwide.\n\nSource: https://www.visitr
+ hodeisland.com/event/martin-amini-at-the-comedy-connection/111899/
+LOCATION:Comedy Connection\, 39 Warren Avenue\, East Providence\, RI 02914
+URL:https://www.visitrhodeisland.com/event/martin-amini-at-the-comedy-conn
+ ection/111899/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Rhode Island Brew Fest 2027
 DTSTART;VALUE=DATE:20260130
 DTEND;VALUE=DATE:20260131
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:5da74e6aa3f9d4aee0f0973dca6d@visitri-calendar
 DESCRIPTION:We are excited to host the eleventh annual Rhode Island Brew F
  est presented by Restaurent\, a celebration of American craft breweries fe
@@ -340,123 +396,10 @@ URL:https://www.visitrhodeisland.com/event/rhode-island-brew-fest-2027/113
  272/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:HYBRID VALLEY TALKS: Ecology of the Blackstone River Panel Discuss
- ion
-DTSTART;VALUE=DATE:20260207
-DTEND;VALUE=DATE:20260208
-DTSTAMP:20261228T210624Z
-UID:edaaff277df7bb8dfcee9d275bd4@visitri-calendar
-DESCRIPTION:The Museum of Work &amp\; Culture\, a Rhode Island Historical 
- Society Museum\, will host its annual Valley Talks series\, featuring six 
- free lectures on the essentials of the Blackstone Valley’s history\, con
- tinuing Sunday\, February 7th at 1:30pm . This year’s series is inspired
-  by the RIHS’s 2027 theme Old School RI\, a yearlong exploration of gett
- ing schooled in the Ocean State. All Valley Talks will be presented in a h
- ybrid format\, allowing guests to join the speaker in person at the museum
-  or online via Zoom. On September 9\, 1972\, thousands of volunteers remov
- ed approximately 10\,000 tons of debris from the Blackstone River during a
-  community cleanup event known as Project ZAP! 55 years later\, several or
- ganizations continue to work on undoing centuries of industrial pollution.
-  The panelists for this program\, who work across the Blackstone River Wat
- ershed\, will discuss the current ecological state of the river\, plans fo
- r rehabilitation\, and hopes for the future. The panel will feature Donna 
- Williams\, a Watershed Advocate with the Blackstone River Coalition\, who 
- serves on the board of the Blackstone Heritage Corridor\; Kevin Rice\, the
-  Finance and Program Manager at the Blackstone Watershed Collaborative\; M
- elanie Fernandes\, the Director of Environmental Education at the Blacksto
- ne Valley Tourism Council\; Althea Gagne\, a student at Bridgewater State 
- University and former Fish and Feathers Intern at Blackstone River Valley 
- National Historical Park\; and Mark Mello (moderator)\, a Park Ranger at B
- lackstone River Valley National Historical Park. Valley Talks are sponsore
- d by the Museum of Work and Culture Preservation Foundation and presented 
- in partnership with the Blackstone River Valley National Historical Park. 
- Guests can register for free here.\n\nSource: https://www.visitrhodeisland
- .com/event/hybrid-valley-talks%3a-ecology-of-the-blackstone-river-panel-di
- scussion/113263/
-LOCATION:Museum of Work & Culture\, 42 South Main Street\, Woonsocket\, RI
-  02895 Time: 1:30 PM to 3:30 PM
-URL:https://www.visitrhodeisland.com/event/hybrid-valley-talks%3a-ecology-
- of-the-blackstone-river-panel-discussion/113263/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:HYBRID VALLEY TALKS: The Sentinellist Movement in Woonsocket (1924
- –1929) with Paul Bourget
-DTSTART;VALUE=DATE:20260221
-DTEND;VALUE=DATE:20260222
-DTSTAMP:20261228T210624Z
-UID:8250c6125bae1731e96181d0e3d2@visitri-calendar
-DESCRIPTION:The Museum of Work &amp\; Culture\, a Rhode Island Historical 
- Society Museum\, will host its annual Valley Talks series\, featuring six 
- free lectures on the essentials of the Blackstone Valley’s history\, con
- tinuing Sunday\, February 21st at 1:30pm . This year’s series is inspire
- d by the RIHS’s 2027 theme Old School RI\, a yearlong exploration of get
- ting schooled in the Ocean State. All Valley Talks will be presented in a 
- hybrid format\, allowing guests to join the speaker in person at the museu
- m or online via Zoom. The Sentinellist Movement was a significant chapter 
- in Woonsocket’s history\, reflecting the struggle of the French-Canadian
-  community to preserve its language\, culture\, and religious traditions. 
- Led by local attorney Elphège Daignault\, the movement challenged the Iri
- sh-American leadership of the Roman Catholic Diocese of Providence\, parti
- cularly Bishop William Hickey. Join local author Paul Bourget to learn mor
- e about the controversy\, which centered on concerns that French-language 
- education and parish autonomy were being threatened\, especially by plans 
- for Mount St. Charles Academy and diocesan financial policies. Paul Bourge
- t\, CPA is the owner and president of Bourget &amp\; Associates\, with mor
- e than fifty years of public accounting and consulting experience. He was 
- the editor\, researcher\, and co-writer of Towers of Faith and Family\, a 
- history of Woonsocket’s St. Ann’s parish\, and was the founding presid
- ent of St. Ann Arts and Cultural Center. He currently serves as a member o
- f the Museum of Work &amp\; Culture’s Preservation Foundation\, Trustee 
- of the RIC Foundation\, District Deputy and Past Grand Knight of the Woons
- ocket Council 113 of the Knights of Columbus\, and Chairman of the Woonsoc
- ket School Committee. Paul and his wife Denise live in Woonsocket\, RI. Va
- lley Talks are sponsored by the Museum of Work and Culture Preservation Fo
- undation and presented in partnership with the Blackstone River Valley Nat
- ional Historical Park. Guests can register for free here.\n\nSource: https
- ://www.visitrhodeisland.com/event/hybrid-valley-talks%3a-the-sentinellist-
- movement-in-woonsocket-(1924%26%238211%3b1929)-with-paul-bourget/113264/
-LOCATION:Museum of Work & Culture\, 42 South Main Street\, Woonsocket\, RI
-  02895 Time: 1:30 PM to 3:30 PM
-URL:https://www.visitrhodeisland.com/event/hybrid-valley-talks%3a-the-sent
- inellist-movement-in-woonsocket-(1924%26%238211%3b1929)-with-paul-bourget/
- 113264/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:HYBRID VALLEY TALKS: The Blackstone Valley in Recent History and M
- emory with Allison Horrocks
-DTSTART;VALUE=DATE:20260321
-DTEND;VALUE=DATE:20260322
-DTSTAMP:20261228T210624Z
-UID:eb32b2d81e5eeffaf0440091fd29@visitri-calendar
-DESCRIPTION:The Museum of Work &amp\; Culture\, a Rhode Island Historical 
- Society Museum\, will host its annual Valley Talks series\, featuring six 
- free lectures on the essentials of the Blackstone Valley’s history\, cul
- minating Sunday\, March 21st at 1:30pm . This year’s series is inspired 
- by the RIHS’s 2027 theme Old School RI\, a yearlong exploration of getti
- ng schooled in the Ocean State. All Valley Talks will be presented in a hy
- brid format\, allowing guests to join the speaker in person at the museum 
- or online via Zoom. In the Blackstone Valley\, industrial history is part 
- of the fabric of more than two dozen communities. For more than two centur
- ies\, people living along the Blackstone have grown up alongside textile f
- actories and mill villages. During this talk\, Park Ranger Allison Horrock
- s will discuss the more recent history of the Blackstone Valley\, with a f
- ocus on industrial communities after 1950. Allison Horrocks is a park rang
- er at the Blackstone River Valley National Historical Park. Valley Talks a
- re sponsored by the Museum of Work and Culture Preservation Foundation and
-  presented in partnership with the Blackstone River Valley National Histor
- ical Park. Guests can register for free here.\n\nSource: https://www.visit
- rhodeisland.com/event/hybrid-valley-talks%3a-the-blackstone-valley-in-rece
- nt-history-and-memory-with-allison-horrocks/113266/
-LOCATION:Museum of Work & Culture\, 42 South Main Street\, Woonsocket\, RI
-  02895 Time: 1:30 PM to 3:30 PM
-URL:https://www.visitrhodeisland.com/event/hybrid-valley-talks%3a-the-blac
- kstone-valley-in-recent-history-and-memory-with-allison-horrocks/113266/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Beyond the Brewhouse Tour
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260516
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:acc9d8e1d1bdab34c6766b602473@visitri-calendar
 DESCRIPTION:Beyond the Brewhouse Where: Newport Craft Brewing and Distilli
  ng\, 293 JT Connell Road\, Newport 45 minutes: $20 per person Did you know
@@ -472,10 +415,72 @@ URL:https://www.visitrhodeisland.com/event/beyond-the-brewhouse-tour/11015
  3/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Blithewold Homeschool Days
+DTSTART;VALUE=DATE:20260629
+DTEND;VALUE=DATE:20260630
+DTSTAMP:20261229T181700Z
+UID:2d7c1782c92278d18720700e79bc@visitri-calendar
+DESCRIPTION:Homeschool Days at Blithewold Last Tuesday of each month Octob
+ er 27\, 2026 &#8211\; June 29\, 2027 10:00 AM &#8211\; 12:00 PM Location: 
+ Education Room in Visitor’s Center and Grounds Join us on the last Tuesd
+ ay of each month\, from October through June\, for fun (and educational) h
+ ands-on learning at Blithewold! Each month\, we explore intriguing topics 
+ in the arts\, history\, horticulture\, environmental science\, and climate
+  change. Indoor and outdoor learning experiences complete our curriculum\,
+  which aligns with RI\, MA\, and CT state standards. Check our website for
+  more information on our monthly themes and activities. This drop-off prog
+ ram is designed for ages 8 &#8211\; 13. Students check in at the Welcome C
+ enter. Please bring a refillable water bottle and dress for the weather\, 
+ as we often take our lessons outside! Monthly Program Topics: October 27: 
+ Blithewold’s Champion Trees &#8211\; What makes them Champions? November
+  24: Rising Seas and Climate Change &#8211\; Learn about our new berm and 
+ how climate change affects plant\, insect\, and bird breeding cycles. Marc
+ h 30: What Are Textiles? History and Methods of Creation &#8211\; Make a t
+ extile project to enjoy! April 27: Archives Tour with the Curator &#8211\;
+  Learn about the collection items stored behind the scenes and how they’
+ re handled and cataloged with our new curator\, Kristen Costa. May 25: Nat
+ ure Journaling &#8211\; Learn to capture your time in nature by drawing an
+ d writing in a book or journal for future enjoyment. June 29: Pollinators 
+ and Native Plants &#8211\; Find out why pollinators are so important to th
+ e world and how to provide the food and habitat they need to survive. Cost
+ : Nonmember Student $15 | Additional Nonmember Student $12 Member Student 
+ $5 | Additional Member Student $4 The programs are designed for ages 8 &#8
+ 211\; 13 Class size is limited to 15. Reservations are required. Register 
+ Here\n\nSource: https://www.visitrhodeisland.com/event/blithewold-homescho
+ ol-days/109483/
+LOCATION:Education Room in Visitor’s Center and Grounds Join us on the l
+ ast Tuesday of each month\, from October through June\, for fun (and educa
+ tional) hands-on learning at Blithewold! Each month\, we explore intriguin
+ g topics in the arts\, history\, horticulture\, environmental science\, an
+ d climate change. Indoor and outdoor learning experiences complete our cur
+ riculum\, which aligns with RI\, MA\, and CT state standards. Check our we
+ bsite for more information on our monthly themes and activities. This drop
+ -off program is designed for ages 8 – 13. Students check in at the Welco
+ me Center. Please bring a refillable water bottle and dress for the weathe
+ r\, as we often take our lessons outside! Monthly Program Topics: October 
+ 27: Blithewold’s Champion Trees – What makes them Champions? November 
+ 24: Rising Seas and Climate Change – Learn about our new berm and how cl
+ imate change affects plant\, insect\, and bird breeding cycles. March 30: 
+ What Are Textiles? History and Methods of Creation – Make a textile proj
+ ect to enjoy! April 27: Archives Tour with the Curator – Learn about the
+  collection items stored behind the scenes and how they’re handled and c
+ ataloged with our new curator\, Kristen Costa. May 25: Nature Journaling 
+ – Learn to capture your time in nature by drawing and writing in a book 
+ or journal for future enjoyment. June 29: Pollinators and Native Plants 
+ – Find out why pollinators are so important to the world and how to prov
+ ide the food and habitat they need to survive. Cost: Nonmember Student $15
+  | Additional Nonmember Student $12 Member Student $5 | Additional Member 
+ Student $4 The programs are designed for ages 8 – 13 Class size is limit
+ ed to 15. Reservations are required. Register Here Show More View Website 
+ | Email 1 / 1 Additional Information\, 101 Ferry Road\, Bristol\, RI 02809
+URL:https://www.visitrhodeisland.com/event/blithewold-homeschool-days/1094
+ 83/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:$15 Moonshine Flights & Moonshine Tasting
 DTSTART;VALUE=DATE:20260721
 DTEND;VALUE=DATE:20260722
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:6ac059c408c431eceb1c3c855c19@visitri-calendar
 DESCRIPTION:Try a Moonshine Flight tasting at Moonshine Alley! Moonshine F
  lights are available daily for just $15! We have over 13 flavors to choose
@@ -488,10 +493,72 @@ URL:https://www.visitrhodeisland.com/event/%2415-moonshine-flights-%26-moo
  nshine-tasting/105663/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Blithewold Homeschool Days
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+DTSTAMP:20261229T181700Z
+UID:7d56adf2287b7b2d41b16c882b6a@visitri-calendar
+DESCRIPTION:Homeschool Days at Blithewold Last Tuesday of each month Octob
+ er 27\, 2026 &#8211\; June 29\, 2027 10:00 AM &#8211\; 12:00 PM Location: 
+ Education Room in Visitor’s Center and Grounds Join us on the last Tuesd
+ ay of each month\, from October through June\, for fun (and educational) h
+ ands-on learning at Blithewold! Each month\, we explore intriguing topics 
+ in the arts\, history\, horticulture\, environmental science\, and climate
+  change. Indoor and outdoor learning experiences complete our curriculum\,
+  which aligns with RI\, MA\, and CT state standards. Check our website for
+  more information on our monthly themes and activities. This drop-off prog
+ ram is designed for ages 8 &#8211\; 13. Students check in at the Welcome C
+ enter. Please bring a refillable water bottle and dress for the weather\, 
+ as we often take our lessons outside! Monthly Program Topics: October 27: 
+ Blithewold’s Champion Trees &#8211\; What makes them Champions? November
+  24: Rising Seas and Climate Change &#8211\; Learn about our new berm and 
+ how climate change affects plant\, insect\, and bird breeding cycles. Marc
+ h 30: What Are Textiles? History and Methods of Creation &#8211\; Make a t
+ extile project to enjoy! April 27: Archives Tour with the Curator &#8211\;
+  Learn about the collection items stored behind the scenes and how they’
+ re handled and cataloged with our new curator\, Kristen Costa. May 25: Nat
+ ure Journaling &#8211\; Learn to capture your time in nature by drawing an
+ d writing in a book or journal for future enjoyment. June 29: Pollinators 
+ and Native Plants &#8211\; Find out why pollinators are so important to th
+ e world and how to provide the food and habitat they need to survive. Cost
+ : Nonmember Student $15 | Additional Nonmember Student $12 Member Student 
+ $5 | Additional Member Student $4 The programs are designed for ages 8 &#8
+ 211\; 13 Class size is limited to 15. Reservations are required. Register 
+ Here\n\nSource: https://www.visitrhodeisland.com/event/blithewold-homescho
+ ol-days/109483/
+LOCATION:Education Room in Visitor’s Center and Grounds Join us on the l
+ ast Tuesday of each month\, from October through June\, for fun (and educa
+ tional) hands-on learning at Blithewold! Each month\, we explore intriguin
+ g topics in the arts\, history\, horticulture\, environmental science\, an
+ d climate change. Indoor and outdoor learning experiences complete our cur
+ riculum\, which aligns with RI\, MA\, and CT state standards. Check our we
+ bsite for more information on our monthly themes and activities. This drop
+ -off program is designed for ages 8 – 13. Students check in at the Welco
+ me Center. Please bring a refillable water bottle and dress for the weathe
+ r\, as we often take our lessons outside! Monthly Program Topics: October 
+ 27: Blithewold’s Champion Trees – What makes them Champions? November 
+ 24: Rising Seas and Climate Change – Learn about our new berm and how cl
+ imate change affects plant\, insect\, and bird breeding cycles. March 30: 
+ What Are Textiles? History and Methods of Creation – Make a textile proj
+ ect to enjoy! April 27: Archives Tour with the Curator – Learn about the
+  collection items stored behind the scenes and how they’re handled and c
+ ataloged with our new curator\, Kristen Costa. May 25: Nature Journaling 
+ – Learn to capture your time in nature by drawing and writing in a book 
+ or journal for future enjoyment. June 29: Pollinators and Native Plants 
+ – Find out why pollinators are so important to the world and how to prov
+ ide the food and habitat they need to survive. Cost: Nonmember Student $15
+  | Additional Nonmember Student $12 Member Student $5 | Additional Member 
+ Student $4 The programs are designed for ages 8 – 13 Class size is limit
+ ed to 15. Reservations are required. Register Here Show More View Website 
+ | Email 1 / 1 Additional Information\, 101 Ferry Road\, Bristol\, RI 02809
+URL:https://www.visitrhodeisland.com/event/blithewold-homeschool-days/1094
+ 83/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:A Christmas Carol
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:a214778016481db972ef3f095096@visitri-calendar
 DESCRIPTION:By Charles Dickens Original Music by Richard Cumming Directed 
  by Taavon Gamble November 5 &#8211\; December 31\, 2026 Dowling Theater Ce
@@ -513,7 +580,7 @@ BEGIN:VEVENT
 SUMMARY:RI Small Business Village
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:824aa84a98d92dcdf1a07686f974@visitri-calendar
 DESCRIPTION:Building on the success of our summer small business marketpla
  ce\, RI Small Business Village is back for the holiday season. Explore gif
@@ -547,7 +614,7 @@ BEGIN:VEVENT
 SUMMARY:Après-Ski Holiday Pop-Up at Newport Vineyards
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:6abc4263da955f9d8ac946d8e69d@visitri-calendar
 DESCRIPTION:Newport Vineyards Après-Ski Holiday Pop-Up When: November 20 
  &#8211\; January 3 | Farm &amp\; Barrel Bistro Lodge Dining &amp\; Holiday
@@ -599,7 +666,7 @@ BEGIN:VEVENT
 SUMMARY:Christmas at Blithewold
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:ae7c2f64948229997d8e54c8dfd5@visitri-calendar
 DESCRIPTION:Christmas at Blithewold is currently scheduled for November 24
  \, 2026 &#8211\; January 3\, 2027. Come and enjoy the elaborate holiday de
@@ -617,7 +684,7 @@ BEGIN:VEVENT
 SUMMARY:Holiday Lights Spectacular at Roger Williams Park Zoo
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:1a483302c1650a0748a651476fff@visitri-calendar
 DESCRIPTION:Bring family and friends to experience Holiday Lights Spectacu
  lar &#8211\; an annual walk-through experience just in time for the holida
@@ -644,7 +711,7 @@ BEGIN:VEVENT
 SUMMARY:Merry On Main
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:f1b06ccb29558584c0909d0ce95b@visitri-calendar
 DESCRIPTION:Merry on Main at Woonsocket Holiday Shopping Village For six f
  estive weeks\, vacant storefronts along Woonsocket’s Main Street become 
@@ -676,116 +743,49 @@ LOCATION:Main Street\, Woonsocket\, RI 02895 Time: 10:00 AM to 7:00 PM Mai
 URL:https://www.visitrhodeisland.com/event/merry-on-main/113056/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:DISNEY ON ICE PRESENTS MAGIC IN THE STARS!
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-DTSTAMP:20261228T210624Z
-UID:cfffc70670c2be7e868054c1fe98@visitri-calendar
-DESCRIPTION:Chart a course through the night sky to Disney On Ice presents
-  Magic in the Stars where every story begins with a wish! This production 
- brings the brightest Disney stars to life through cutting-edge figure skat
- ing\, high-flying acrobatics\, unexpected stunts\, innovative lighting\, t
- hrilling special effects\, eye-catching costumes\, and stunning set design
- s. Experience the dynamic moments that take place on the ice and in the ai
- r when Disney On Ice presents Magic in the Stars visits Amica Mutual Pavil
- ion from December 23-28\, 2026.\n\nSource: https://www.visitrhodeisland.co
- m/event/disney-on-ice-presents-magic-in-the-stars!/112847/
-LOCATION:Amica Mutual Pavillion\, 1 LaSalle Sq.\, Providence\, 02903 Time:
-  3:00 PM to 6:00 PM
-URL:https://www.visitrhodeisland.com/event/disney-on-ice-presents-magic-in
- -the-stars!/112847/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DISNEY ON ICE PRESENTS MAGIC IN THE STARS!
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-DTSTAMP:20261228T210624Z
-UID:7906665288d019a8dcf6e222d05c@visitri-calendar
-DESCRIPTION:Chart a course through the night sky to Disney On Ice presents
-  Magic in the Stars where every story begins with a wish! This production 
- brings the brightest Disney stars to life through cutting-edge figure skat
- ing\, high-flying acrobatics\, unexpected stunts\, innovative lighting\, t
- hrilling special effects\, eye-catching costumes\, and stunning set design
- s. Experience the dynamic moments that take place on the ice and in the ai
- r when Disney On Ice presents Magic in the Stars visits Amica Mutual Pavil
- ion from December 23-28\, 2026.\n\nSource: https://www.visitrhodeisland.co
- m/event/disney-on-ice-presents-magic-in-the-stars!/112847/
-LOCATION:Amica Mutual Pavillion\, 1 LaSalle Sq.\, Providence\, 02903 Time:
-  3:00 PM to 6:00 PM
-URL:https://www.visitrhodeisland.com/event/disney-on-ice-presents-magic-in
- -the-stars!/112847/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DISNEY ON ICE PRESENTS MAGIC IN THE STARS!
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-DTSTAMP:20261228T210624Z
-UID:2acc5081dcf64c2c660966bd2b05@visitri-calendar
-DESCRIPTION:Chart a course through the night sky to Disney On Ice presents
-  Magic in the Stars where every story begins with a wish! This production 
- brings the brightest Disney stars to life through cutting-edge figure skat
- ing\, high-flying acrobatics\, unexpected stunts\, innovative lighting\, t
- hrilling special effects\, eye-catching costumes\, and stunning set design
- s. Experience the dynamic moments that take place on the ice and in the ai
- r when Disney On Ice presents Magic in the Stars visits Amica Mutual Pavil
- ion from December 23-28\, 2026.\n\nSource: https://www.visitrhodeisland.co
- m/event/disney-on-ice-presents-magic-in-the-stars!/112847/
-LOCATION:Amica Mutual Pavillion\, 1 LaSalle Sq.\, Providence\, 02903 Time:
-  3:00 PM to 6:00 PM
-URL:https://www.visitrhodeisland.com/event/disney-on-ice-presents-magic-in
- -the-stars!/112847/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DISNEY ON ICE PRESENTS MAGIC IN THE STARS!
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-DTSTAMP:20261228T210624Z
-UID:54cdfae69a1177e1cd6e9bcce6db@visitri-calendar
-DESCRIPTION:Chart a course through the night sky to Disney On Ice presents
-  Magic in the Stars where every story begins with a wish! This production 
- brings the brightest Disney stars to life through cutting-edge figure skat
- ing\, high-flying acrobatics\, unexpected stunts\, innovative lighting\, t
- hrilling special effects\, eye-catching costumes\, and stunning set design
- s. Experience the dynamic moments that take place on the ice and in the ai
- r when Disney On Ice presents Magic in the Stars visits Amica Mutual Pavil
- ion from December 23-28\, 2026.\n\nSource: https://www.visitrhodeisland.co
- m/event/disney-on-ice-presents-magic-in-the-stars!/112847/
-LOCATION:Amica Mutual Pavillion\, 1 LaSalle Sq.\, Providence\, 02903 Time:
-  3:00 PM to 6:00 PM
-URL:https://www.visitrhodeisland.com/event/disney-on-ice-presents-magic-in
- -the-stars!/112847/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hot Chocolate Bar at The Chanler
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-DTSTAMP:20261228T210624Z
-UID:cb173ac84bf8a0748570a76e9b37@visitri-calendar
-DESCRIPTION:Hot Chocolate Bar at The Chanler Open Dates: 12:00 - 4:00 PM S
- aturdays and Sundays: November 7 - December 19\, 2026 Open Daily: December
-  19 - 29\, 2026 *12:00 - 3:00 PM Christmas Eve and Closed on Christmas Day
-  Click Here for Menu. Prepared in the French tradition\, our hot chocolate
-  begins with gently warmed cream from Wright’s Dairy Farm\, into which V
- alrhona chocolate is melted for a deep\, rich flavor. Choose milk or dark 
- chocolate\, with the option to add a liqueur or spirit. Join us outdoors f
- or a winter outing by the sea. Hot chocolate is served on the terrace and 
- may be enjoyed on the terrace or lawn. Dress warmly\, gather friends or fa
- mily\, and settle in by the fire pit or make it part of an afternoon along
-  the Cliff Walk. No reservations necessary. Complimentary parking is avail
- able. Service is weather dependent\; please check our social media stories
-  for the latest updates. Alcoholic beverages must be enjoyed on the premis
- es.\n\nSource: https://www.visitrhodeisland.com/event/hot-chocolate-bar-at
- -the-chanler/112987/
-LOCATION:The Chanler at Cliff Walk\, 117 Memorial Boulevard\, Newport\, RI
-  02840
-URL:https://www.visitrhodeisland.com/event/hot-chocolate-bar-at-the-chanle
- r/112987/
+SUMMARY:5th Annual Feast of the Fishes
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+DTSTAMP:20261229T181700Z
+UID:0aab6e82cf1865f7854d6b8880da@visitri-calendar
+DESCRIPTION:5th Annual Feast of the Fishes at Yagi Noodles When: Now throu
+ gh January 2\, 2027 from 5:00 - 9:00 PM (Open Tuesdays through Saturdays) 
+ Where: Yagi Noodles\, 20 Long Wharf Mall\, Newport Cost: $90 per person Ya
+ gi welcomes back the Annual Feast of the Fishes! The Fishes Menu highlight
+ s regional seafood\, underutilized species\, whole-fish utilization with o
+ ur interpretations of familiar western preparations. This is a Hong Kong-s
+ tyle western cuisine reinterpreted through New England seafood and an Amer
+ ica-Chinese perspective. Reserve online here. *Subject to change based on 
+ availability. Course I Lobster &amp\; Uni: Andrew's lobster\, maine diver-
+ harvested uni\, sugar kelp shell\, moromi corn soy Ikejime Black Sea Bass:
+  kelp-cured black sea bass sahimi\, scalded skin\, house verjus\, scallion
+  and ginger. Course II Fish Floss Shokupan: warm pull-apart japanese milk 
+ bread\, monk fish floss\, kewpie\, whipped lobster butter\, newport sea sa
+ lt Littleneck &amp\; Whelk Chowder: smoked bonito cream dashi\, baby potat
+ oes\, charred leeks\, shaved celery\, dill\, green oil\, shaved bonito Ska
+ te Cheek Isobe-Age: seaweed tempura-fried skate cheeks\, karashi mustard g
+ ribiche\, lemon Course III Hong Kong Black Pepper Monkfish Steak: osso buc
+ o monkfish\, roasted seafood black pepper jus\, caramelized onions\, crisp
+ y garlic Charred Dew Drop Cabbage: slipper limpet and scallop XO\, black v
+ inegar\, crispy shallots\, scallions Sizzling Atlantic Red Crab Rice: shel
+ lfish-infused rice\, newport-landed atlantic red crab\, singapore chili cr
+ ab sauce\, silky egg\, crispy guoba\, sizzling shellfish broth Razor Clam 
+ Mazemen: Razor clam ribbons\, glass vermicelli\, granny smith apple \,scal
+ lop garum\, lime\, scallion oil\, red shiso Course IV Tide Pool: Black ses
+ ame cremeux\, puffed fish skin and almond praline\, yuzu sake\, gelee from
+  house-extracted fish gelatin\, sugar kelp\, brown butter\, phytoplankton 
+ sponge.\n\nSource: https://www.visitrhodeisland.com/event/5th-annual-feast
+ -of-the-fishes/113253/
+LOCATION:Yagi Noodles\, 20 Long Wharf Mall\, Newport\, RI 02840 Time: 5:00
+  PM to 9:00 PM
+URL:https://www.visitrhodeisland.com/event/5th-annual-feast-of-the-fishes/
+ 113253/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Rhode Island Holiday Light Show
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:8728088c423b7496273543e7450a@visitri-calendar
 DESCRIPTION:The Rhode Island Holiday Light Show™ is Rhode Island’s pre
  mier holiday tradition — now celebrating its 6th spectacular season! Ret
@@ -811,7 +811,7 @@ BEGIN:VEVENT
 SUMMARY:Rhode Island Lights Festival
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:e577321b35406eb3d33b26dafa4f@visitri-calendar
 DESCRIPTION:This holiday season\, Centreville Bank Stadium will be transfo
  rmed into a spectacular winter wonderland as the Rhode Island Lights Festi
@@ -837,7 +837,7 @@ SUMMARY:"Brenton Believes" : A Week of Wellness\, Restoration\, and Commun
  ity Giving
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:e034adbeb561fb690b95b2a43fde@visitri-calendar
 DESCRIPTION:"Brenton Believes": A Week of Wellness\, Restoration\, and Com
  munity Giving in Newport\, RI To ring in the new year\, The Brenton Hotel
@@ -904,56 +904,10 @@ URL:https://www.visitrhodeisland.com/event/brenton-believes-%3a-a-week-of-
  wellness-restoration-and-community-giving/112932/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:DISNEY ON ICE PRESENTS MAGIC IN THE STARS!
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-DTSTAMP:20261228T210624Z
-UID:247cb48bc8b880ea95eb44b635ef@visitri-calendar
-DESCRIPTION:Chart a course through the night sky to Disney On Ice presents
-  Magic in the Stars where every story begins with a wish! This production 
- brings the brightest Disney stars to life through cutting-edge figure skat
- ing\, high-flying acrobatics\, unexpected stunts\, innovative lighting\, t
- hrilling special effects\, eye-catching costumes\, and stunning set design
- s. Experience the dynamic moments that take place on the ice and in the ai
- r when Disney On Ice presents Magic in the Stars visits Amica Mutual Pavil
- ion from December 23-28\, 2026.\n\nSource: https://www.visitrhodeisland.co
- m/event/disney-on-ice-presents-magic-in-the-stars!/112847/
-LOCATION:Amica Mutual Pavillion\, 1 LaSalle Sq.\, Providence\, 02903 Time:
-  3:00 PM to 6:00 PM
-URL:https://www.visitrhodeisland.com/event/disney-on-ice-presents-magic-in
- -the-stars!/112847/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hot Chocolate Bar at The Chanler
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-DTSTAMP:20261228T210624Z
-UID:659c8e6eabf39986a610db644dff@visitri-calendar
-DESCRIPTION:Hot Chocolate Bar at The Chanler Open Dates: 12:00 - 4:00 PM S
- aturdays and Sundays: November 7 - December 19\, 2026 Open Daily: December
-  19 - 29\, 2026 *12:00 - 3:00 PM Christmas Eve and Closed on Christmas Day
-  Click Here for Menu. Prepared in the French tradition\, our hot chocolate
-  begins with gently warmed cream from Wright’s Dairy Farm\, into which V
- alrhona chocolate is melted for a deep\, rich flavor. Choose milk or dark 
- chocolate\, with the option to add a liqueur or spirit. Join us outdoors f
- or a winter outing by the sea. Hot chocolate is served on the terrace and 
- may be enjoyed on the terrace or lawn. Dress warmly\, gather friends or fa
- mily\, and settle in by the fire pit or make it part of an afternoon along
-  the Cliff Walk. No reservations necessary. Complimentary parking is avail
- able. Service is weather dependent\; please check our social media stories
-  for the latest updates. Alcoholic beverages must be enjoyed on the premis
- es.\n\nSource: https://www.visitrhodeisland.com/event/hot-chocolate-bar-at
- -the-chanler/112987/
-LOCATION:The Chanler at Cliff Walk\, 117 Memorial Boulevard\, Newport\, RI
-  02840
-URL:https://www.visitrhodeisland.com/event/hot-chocolate-bar-at-the-chanle
- r/112987/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Rhode Island Holiday Light Show
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:624c12c9d12141ff581b10a9b918@visitri-calendar
 DESCRIPTION:The Rhode Island Holiday Light Show™ is Rhode Island’s pre
  mier holiday tradition — now celebrating its 6th spectacular season! Ret
@@ -979,7 +933,7 @@ BEGIN:VEVENT
 SUMMARY:Rhode Island Lights Festival
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:5d265915a4c912fce87079d1ade1@visitri-calendar
 DESCRIPTION:This holiday season\, Centreville Bank Stadium will be transfo
  rmed into a spectacular winter wonderland as the Rhode Island Lights Festi
@@ -1001,11 +955,62 @@ URL:https://www.visitrhodeisland.com/event/rhode-island-lights-festival/11
  2530/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:90's vs Y2K New Years Eve
+SUMMARY:Rhode Island Holiday Light Show
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-DTSTAMP:20261228T210624Z
-UID:d668ff7f366856d8c5128419fc99@visitri-calendar
+DTSTAMP:20261229T181700Z
+UID:0e2df4157ad96b4038e891dc3f8a@visitri-calendar
+DESCRIPTION:The Rhode Island Holiday Light Show™ is Rhode Island’s pre
+ mier holiday tradition — now celebrating its 6th spectacular season! Ret
+ urning bigger and brighter than ever\, this one-of-a-kind drive-thru event
+  features hundreds of dazzling\, never-before-seen light displays that bri
+ ng the magic of the season to life. Families from across Rhode Island and 
+ beyond flock to experience the show’s mile-long route\, which transforms
+  the grounds of Confreda Farms into a glowing holiday wonderland. As you d
+ rive through at your own pace\, you’ll be surrounded by towering display
+ s\, shimmering tunnels of light\, and festive holiday scenes synced perfec
+ tly to holiday music broadcast over your car radio. It’s the largest hol
+ iday light show in Rhode Island and a must-do event for creating lasting h
+ oliday memories. So grab your favorite snacks\, cozy up in the warmth of y
+ our car\, and get ready to be amazed by the sights and sounds of the 6th a
+ nnual Rhode Island Holiday Light Show™!\n\nSource: https://www.visitrhod
+ eisland.com/event/rhode-island-holiday-light-show/112799/
+LOCATION:Confreda Greenhouses and Farms\, 2150 Scituate Ave.\, Hope\, 0283
+ 1 Time: 5:00 PM to 11:00 PM
+URL:https://www.visitrhodeisland.com/event/rhode-island-holiday-light-show
+ /112799/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rhode Island Lights Festival
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+DTSTAMP:20261229T181700Z
+UID:dd38d26392219c393d21b0877ee3@visitri-calendar
+DESCRIPTION:This holiday season\, Centreville Bank Stadium will be transfo
+ rmed into a spectacular winter wonderland as the Rhode Island Lights Festi
+ val brings together dazzling light displays\, festive entertainment\, holi
+ day shopping\, seasonal food and beverages\, and unforgettable experiences
+  for guests of all ages. Whether you're beginning a new family tradition\,
+  planning a magical date night\, gathering with friends\, or celebrating w
+ ith coworkers\, the Rhode Island Lights Festival is designed to capture th
+ e joy\, warmth\, and wonder of the holiday season. From strolling through 
+ thousands of sparkling lights and discovering unique gifts in the Holiday 
+ Market to enjoying festive treats\, meeting Santa\, and creating memories 
+ that will last a lifetime\, every visit offers something special. No matte
+ r how you choose to celebrate\, the Rhode Island Lights Festival has an ex
+ perience designed just for you.\n\nSource: https://www.visitrhodeisland.co
+ m/event/rhode-island-lights-festival/112530/
+LOCATION:Centreville Bank Stadium\, 11 Tidewater Street\, Pawtucket\, 0268
+ 0 Time: 5:00 PM to 10:00 PM
+URL:https://www.visitrhodeisland.com/event/rhode-island-lights-festival/11
+ 2530/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:90's vs Y2K New Years Eve
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+DTSTAMP:20261229T181700Z
+UID:0ef45cf4ac5e8cfe6aa823217542@visitri-calendar
 DESCRIPTION:Get ready to step into a time warp this New Year's Eve at Ball
  y's 90s vs. Y2K Party! As you walk through the doors\, you're instantly tr
  ansported back to the iconic decade\, where glitter and neon rule the nigh
@@ -1043,10 +1048,10 @@ URL:https://www.visitrhodeisland.com/event/90s-vs-y2k-new-years-eve/110031
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Anti-Midnight Club New Year's Eve Celebration
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-DTSTAMP:20261228T210624Z
-UID:29c86776e104d0721127ec38dd3b@visitri-calendar
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+DTSTAMP:20261229T181700Z
+UID:9f5a2beaf4e27356f95a0abdb4fa@visitri-calendar
 DESCRIPTION:On New Year’s Eve from 4 to 9:30 p.m.\, Track 15 is throwing
   its second annual “Anti-Midnight Club\,” a disco chrome-and-sparkles 
  celebration geared toward guests who want to celebrate early. At 7:00 p.m.
@@ -1076,95 +1081,78 @@ URL:https://www.visitrhodeisland.com/event/anti-midnight-club-new-years-ev
  e-celebration/113270/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:DISNEY ON ICE PRESENTS MAGIC IN THE STARS!
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-DTSTAMP:20261228T210624Z
-UID:842f117788cd5438d30d932a3c03@visitri-calendar
-DESCRIPTION:Chart a course through the night sky to Disney On Ice presents
-  Magic in the Stars where every story begins with a wish! This production 
- brings the brightest Disney stars to life through cutting-edge figure skat
- ing\, high-flying acrobatics\, unexpected stunts\, innovative lighting\, t
- hrilling special effects\, eye-catching costumes\, and stunning set design
- s. Experience the dynamic moments that take place on the ice and in the ai
- r when Disney On Ice presents Magic in the Stars visits Amica Mutual Pavil
- ion from December 23-28\, 2026.\n\nSource: https://www.visitrhodeisland.co
- m/event/disney-on-ice-presents-magic-in-the-stars!/112847/
-LOCATION:Amica Mutual Pavillion\, 1 LaSalle Sq.\, Providence\, 02903 Time:
-  3:00 PM to 6:00 PM
-URL:https://www.visitrhodeisland.com/event/disney-on-ice-presents-magic-in
- -the-stars!/112847/
+SUMMARY:Christmas at Blithewold
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+DTSTAMP:20261229T181700Z
+UID:49dc60b601e94bf898ba2561fc59@visitri-calendar
+DESCRIPTION:Christmas at Blithewold is currently scheduled for November 24
+ \, 2026 &#8211\; January 3\, 2027. Come and enjoy the elaborate holiday de
+ corations around every corner of Blithewold Manor. Hours for the Manor: No
+ vember 24\, 2026 &#8211\; January 3\, 2027. Monday: Closed Tuesday &#8211
+ \; Sunday: 11:00 AM &#8211\; 7:00 PM The Manor will occasionally close ear
+ ly for special events. Schedule subject to change\, see Blithewold website
+  for more details.\n\nSource: https://www.visitrhodeisland.com/event/chris
+ tmas-at-blithewold/109477/
+LOCATION:Blithewold Manor\, Gardens & Arboretum\, 101 Ferry Road\, Bristol
+ \, RI 02809
+URL:https://www.visitrhodeisland.com/event/christmas-at-blithewold/109477/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Disney On Ice - Magic in the Stars
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-DTSTAMP:20261228T210624Z
-UID:8e8ec29fda5e8ac0408f598b2b8f@visitri-calendar
-DESCRIPTION:Disney On Ice: Magic in the Stars brings Disney stories to the
-  ice through skating\, choreography\, costumes and set design. Inspired by
-  the night sky and Disney’s centennial celebration\, the production feat
- ures 56 Disney characters and invites audiences to sing along to familiar 
- songs. A featured segment offers an extended preview of Wish\, featuring A
- sha and the song “This Wish.” The show combines storytelling and ice s
- kating with elements shaped by its starry inspiration.\n\nSource: https://
- www.visitrhodeisland.com/event/disney-on-ice-magic-in-the-stars/112870/
-LOCATION:Amica Mutual Pavilion\, One Lasalle Square\, Providence\, RI 0290
- 3 Time: 11:00 AM to 2:00 PM
-URL:https://www.visitrhodeisland.com/event/disney-on-ice-magic-in-the-star
- s/112870/
+SUMMARY:Harvard Crimson at Bryant Bulldogs Mens Basketball
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+DTSTAMP:20261229T181700Z
+UID:a6e9cc8e32d5c6066b2263d72eb6@visitri-calendar
+DESCRIPTION:Harvard Crimson visits Bryant Bulldogs for a Division I men’
+ s basketball matchup between two New England programs. Harvard has won sev
+ en Ivy League men’s basketball titles\, including five consecutive champ
+ ionships from 2011 through 2015. Bryant reached the NCAA Division I tourna
+ ment for the first time in program history after a 22&#8211\;10 season in 
+ 2022&#8211\;23. These milestones offer context for a meeting between two p
+ rograms with distinct postseason histories.\n\nSource: https://www.visitrh
+ odeisland.com/event/harvard-crimson-at-bryant-bulldogs-mens-basketball/112
+ 896/
+LOCATION:Chace Athletic Center\, Bryant University\, 1150 Douglas Pike\, S
+ mithfield\, RI 02917 Time: 2:00 PM to 5:00 PM
+URL:https://www.visitrhodeisland.com/event/harvard-crimson-at-bryant-bulld
+ ogs-mens-basketball/112896/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Disney On Ice - Magic in the Stars
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-DTSTAMP:20261228T210624Z
-UID:35817417e844d0e63721f81dbfd9@visitri-calendar
-DESCRIPTION:Disney On Ice presents Magic in the Stars\, a skating spectacu
- lar that brings Disney stories and characters to the ice under a starry-sk
- y theme. The show centers on the idea that every story begins with a wish
- \, with Disney princesses including Moana and Rapunzel among the featured 
- characters. Skating and live movement on the rink shape this production\, 
- bringing its stories to life through the Disney On Ice format.\n\nSource: 
- https://www.visitrhodeisland.com/event/disney-on-ice-magic-in-the-stars/11
- 2871/
-LOCATION:Amica Mutual Pavilion\, One Lasalle Square\, Providence\, RI 0290
- 3 Time: 3:00 PM to 6:00 PM
-URL:https://www.visitrhodeisland.com/event/disney-on-ice-magic-in-the-star
- s/112871/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hot Chocolate Bar at The Chanler
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-DTSTAMP:20261228T210624Z
-UID:3fff37308aee31f354e865f496f4@visitri-calendar
-DESCRIPTION:Hot Chocolate Bar at The Chanler Open Dates: 12:00 - 4:00 PM S
- aturdays and Sundays: November 7 - December 19\, 2026 Open Daily: December
-  19 - 29\, 2026 *12:00 - 3:00 PM Christmas Eve and Closed on Christmas Day
-  Click Here for Menu. Prepared in the French tradition\, our hot chocolate
-  begins with gently warmed cream from Wright’s Dairy Farm\, into which V
- alrhona chocolate is melted for a deep\, rich flavor. Choose milk or dark 
- chocolate\, with the option to add a liqueur or spirit. Join us outdoors f
- or a winter outing by the sea. Hot chocolate is served on the terrace and 
- may be enjoyed on the terrace or lawn. Dress warmly\, gather friends or fa
- mily\, and settle in by the fire pit or make it part of an afternoon along
-  the Cliff Walk. No reservations necessary. Complimentary parking is avail
- able. Service is weather dependent\; please check our social media stories
-  for the latest updates. Alcoholic beverages must be enjoyed on the premis
- es.\n\nSource: https://www.visitrhodeisland.com/event/hot-chocolate-bar-at
- -the-chanler/112987/
-LOCATION:The Chanler at Cliff Walk\, 117 Memorial Boulevard\, Newport\, RI
-  02840
-URL:https://www.visitrhodeisland.com/event/hot-chocolate-bar-at-the-chanle
- r/112987/
+SUMMARY:Home for the Holidays
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+DTSTAMP:20261229T181700Z
+UID:fc4fd76aaaafb140840b2630ad90@visitri-calendar
+DESCRIPTION:After the Christmas rush\, Hearthside House Museum offers two 
+ more opportunities to visit while the decorations are still up. “Home fo
+ r the Holidays” is a fully-guided evening tour event done in low light. 
+ While the elaborate decorations dominate each room throughout the three fl
+ oors of this stone mansion built in 1810\, the feature is the history of H
+ earthside and the families who called it home up until 1996. It is ideal f
+ or history buffs\, residents\, or for a special night out for guests visit
+ ing for the holidays. Space is limited on the 90-minute tours taking place
+  at staggered times starting at 4:00 and concluding at 7:30 p.m. It is not
+  recommended for children under age 12 due to the length of the tour. Be a
+ dvised that there are extended periods of standing and climbing stairs. Ad
+ vance reservations only. Hearthside is an award-winning house museum locat
+ ed at 677 Great Road\, Lincoln. It is run entirely by volunteers who handl
+ e programming and restoration. Also included are the other 3 historic site
+ s at the Great Road Heritage Campus at Chase Farm Park: Hannaway Blacksmit
+ h Shop\, Pullen’s Corner Schoolhouse\, and the Moffett Mill. All proceed
+ s benefit the continued programming and restoration of the Campus sites. F
+ or questions\, contact info@hearthsidehouse.org.\n\nSource: https://www.vi
+ sitrhodeisland.com/event/home-for-the-holidays/113004/
+LOCATION:Friends of Hearthside\, Inc.\, 757 Great Road\, Lincoln\, RI 0286
+ 5
+URL:https://www.visitrhodeisland.com/event/home-for-the-holidays/113004/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:No Holds Barred: New Year's Eve Soirée
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-DTSTAMP:20261228T210624Z
-UID:41a48546c70c00852a70599db05b@visitri-calendar
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+DTSTAMP:20261229T181700Z
+UID:02f773207cf23cbf80ad3dc08267@visitri-calendar
 DESCRIPTION:Imbibe with endless Champagne\, handcrafted cocktails and indu
  lgent culinary delights as you listen to live music at The Vanderbilt’s 
  New Year’s Eve Soirée. Enjoy passed bites\, sumptuous stationed food an
@@ -1182,10 +1170,10 @@ URL:https://www.visitrhodeisland.com/event/no-holds-barred%3a-new-years-ev
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Providence New Year's Eve Celebration
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-DTSTAMP:20261228T210624Z
-UID:4a2a045b8e24cad28b385f595a4e@visitri-calendar
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+DTSTAMP:20261229T181700Z
+UID:2e52b3d03836950ff92a2e214b49@visitri-calendar
 DESCRIPTION:As 2026 comes to a close\, Providence will host the 4th Annual
   New Year’s Eve Celebration and Illuminate PVD: Fireworks Display\, a fr
  ee\, all-ages-friendly offering featuring music\, food\, and fireworks. Ex
@@ -1224,104 +1212,9 @@ URL:https://www.visitrhodeisland.com/event/providence-new-years-eve-celebr
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Rhode Island Holiday Light Show
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-DTSTAMP:20261228T210624Z
-UID:0e2df4157ad96b4038e891dc3f8a@visitri-calendar
-DESCRIPTION:The Rhode Island Holiday Light Show™ is Rhode Island’s pre
- mier holiday tradition — now celebrating its 6th spectacular season! Ret
- urning bigger and brighter than ever\, this one-of-a-kind drive-thru event
-  features hundreds of dazzling\, never-before-seen light displays that bri
- ng the magic of the season to life. Families from across Rhode Island and 
- beyond flock to experience the show’s mile-long route\, which transforms
-  the grounds of Confreda Farms into a glowing holiday wonderland. As you d
- rive through at your own pace\, you’ll be surrounded by towering display
- s\, shimmering tunnels of light\, and festive holiday scenes synced perfec
- tly to holiday music broadcast over your car radio. It’s the largest hol
- iday light show in Rhode Island and a must-do event for creating lasting h
- oliday memories. So grab your favorite snacks\, cozy up in the warmth of y
- our car\, and get ready to be amazed by the sights and sounds of the 6th a
- nnual Rhode Island Holiday Light Show™!\n\nSource: https://www.visitrhod
- eisland.com/event/rhode-island-holiday-light-show/112799/
-LOCATION:Confreda Greenhouses and Farms\, 2150 Scituate Ave.\, Hope\, 0283
- 1 Time: 5:00 PM to 11:00 PM
-URL:https://www.visitrhodeisland.com/event/rhode-island-holiday-light-show
- /112799/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Rhode Island Lights Festival
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-DTSTAMP:20261228T210624Z
-UID:dd38d26392219c393d21b0877ee3@visitri-calendar
-DESCRIPTION:This holiday season\, Centreville Bank Stadium will be transfo
- rmed into a spectacular winter wonderland as the Rhode Island Lights Festi
- val brings together dazzling light displays\, festive entertainment\, holi
- day shopping\, seasonal food and beverages\, and unforgettable experiences
-  for guests of all ages. Whether you're beginning a new family tradition\,
-  planning a magical date night\, gathering with friends\, or celebrating w
- ith coworkers\, the Rhode Island Lights Festival is designed to capture th
- e joy\, warmth\, and wonder of the holiday season. From strolling through 
- thousands of sparkling lights and discovering unique gifts in the Holiday 
- Market to enjoying festive treats\, meeting Santa\, and creating memories 
- that will last a lifetime\, every visit offers something special. No matte
- r how you choose to celebrate\, the Rhode Island Lights Festival has an ex
- perience designed just for you.\n\nSource: https://www.visitrhodeisland.co
- m/event/rhode-island-lights-festival/112530/
-LOCATION:Centreville Bank Stadium\, 11 Tidewater Street\, Pawtucket\, 0268
- 0 Time: 5:00 PM to 10:00 PM
-URL:https://www.visitrhodeisland.com/event/rhode-island-lights-festival/11
- 2530/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Christmas at Blithewold
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-DTSTAMP:20261228T210624Z
-UID:49dc60b601e94bf898ba2561fc59@visitri-calendar
-DESCRIPTION:Christmas at Blithewold is currently scheduled for November 24
- \, 2026 &#8211\; January 3\, 2027. Come and enjoy the elaborate holiday de
- corations around every corner of Blithewold Manor. Hours for the Manor: No
- vember 24\, 2026 &#8211\; January 3\, 2027. Monday: Closed Tuesday &#8211
- \; Sunday: 11:00 AM &#8211\; 7:00 PM The Manor will occasionally close ear
- ly for special events. Schedule subject to change\, see Blithewold website
-  for more details.\n\nSource: https://www.visitrhodeisland.com/event/chris
- tmas-at-blithewold/109477/
-LOCATION:Blithewold Manor\, Gardens & Arboretum\, 101 Ferry Road\, Bristol
- \, RI 02809
-URL:https://www.visitrhodeisland.com/event/christmas-at-blithewold/109477/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hot Chocolate Bar at The Chanler
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-DTSTAMP:20261228T210624Z
-UID:0972246d249eaceebadbe83c3492@visitri-calendar
-DESCRIPTION:Hot Chocolate Bar at The Chanler Open Dates: 12:00 - 4:00 PM S
- aturdays and Sundays: November 7 - December 19\, 2026 Open Daily: December
-  19 - 29\, 2026 *12:00 - 3:00 PM Christmas Eve and Closed on Christmas Day
-  Click Here for Menu. Prepared in the French tradition\, our hot chocolate
-  begins with gently warmed cream from Wright’s Dairy Farm\, into which V
- alrhona chocolate is melted for a deep\, rich flavor. Choose milk or dark 
- chocolate\, with the option to add a liqueur or spirit. Join us outdoors f
- or a winter outing by the sea. Hot chocolate is served on the terrace and 
- may be enjoyed on the terrace or lawn. Dress warmly\, gather friends or fa
- mily\, and settle in by the fire pit or make it part of an afternoon along
-  the Cliff Walk. No reservations necessary. Complimentary parking is avail
- able. Service is weather dependent\; please check our social media stories
-  for the latest updates. Alcoholic beverages must be enjoyed on the premis
- es.\n\nSource: https://www.visitrhodeisland.com/event/hot-chocolate-bar-at
- -the-chanler/112987/
-LOCATION:The Chanler at Cliff Walk\, 117 Memorial Boulevard\, Newport\, RI
-  02840
-URL:https://www.visitrhodeisland.com/event/hot-chocolate-bar-at-the-chanle
- r/112987/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Rhode Island Holiday Light Show
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:162e8407e79ac7cca311e397d4ac@visitri-calendar
 DESCRIPTION:The Rhode Island Holiday Light Show™ is Rhode Island’s pre
  mier holiday tradition — now celebrating its 6th spectacular season! Ret
@@ -1347,7 +1240,7 @@ BEGIN:VEVENT
 SUMMARY:Rhode Island Lights Festival
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:ab58713cfcc5bc2a0eec1d869e90@visitri-calendar
 DESCRIPTION:This holiday season\, Centreville Bank Stadium will be transfo
  rmed into a spectacular winter wonderland as the Rhode Island Lights Festi
@@ -1369,10 +1262,49 @@ URL:https://www.visitrhodeisland.com/event/rhode-island-lights-festival/11
  2530/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:5th Annual Feast of the Fishes
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+DTSTAMP:20261229T181700Z
+UID:421f388fbd4cf7462d17548a5dee@visitri-calendar
+DESCRIPTION:5th Annual Feast of the Fishes at Yagi Noodles When: Now throu
+ gh January 2\, 2027 from 5:00 - 9:00 PM (Open Tuesdays through Saturdays) 
+ Where: Yagi Noodles\, 20 Long Wharf Mall\, Newport Cost: $90 per person Ya
+ gi welcomes back the Annual Feast of the Fishes! The Fishes Menu highlight
+ s regional seafood\, underutilized species\, whole-fish utilization with o
+ ur interpretations of familiar western preparations. This is a Hong Kong-s
+ tyle western cuisine reinterpreted through New England seafood and an Amer
+ ica-Chinese perspective. Reserve online here. *Subject to change based on 
+ availability. Course I Lobster &amp\; Uni: Andrew's lobster\, maine diver-
+ harvested uni\, sugar kelp shell\, moromi corn soy Ikejime Black Sea Bass:
+  kelp-cured black sea bass sahimi\, scalded skin\, house verjus\, scallion
+  and ginger. Course II Fish Floss Shokupan: warm pull-apart japanese milk 
+ bread\, monk fish floss\, kewpie\, whipped lobster butter\, newport sea sa
+ lt Littleneck &amp\; Whelk Chowder: smoked bonito cream dashi\, baby potat
+ oes\, charred leeks\, shaved celery\, dill\, green oil\, shaved bonito Ska
+ te Cheek Isobe-Age: seaweed tempura-fried skate cheeks\, karashi mustard g
+ ribiche\, lemon Course III Hong Kong Black Pepper Monkfish Steak: osso buc
+ o monkfish\, roasted seafood black pepper jus\, caramelized onions\, crisp
+ y garlic Charred Dew Drop Cabbage: slipper limpet and scallop XO\, black v
+ inegar\, crispy shallots\, scallions Sizzling Atlantic Red Crab Rice: shel
+ lfish-infused rice\, newport-landed atlantic red crab\, singapore chili cr
+ ab sauce\, silky egg\, crispy guoba\, sizzling shellfish broth Razor Clam 
+ Mazemen: Razor clam ribbons\, glass vermicelli\, granny smith apple \,scal
+ lop garum\, lime\, scallion oil\, red shiso Course IV Tide Pool: Black ses
+ ame cremeux\, puffed fish skin and almond praline\, yuzu sake\, gelee from
+  house-extracted fish gelatin\, sugar kelp\, brown butter\, phytoplankton 
+ sponge.\n\nSource: https://www.visitrhodeisland.com/event/5th-annual-feast
+ -of-the-fishes/113253/
+LOCATION:Yagi Noodles\, 20 Long Wharf Mall\, Newport\, RI 02840 Time: 5:00
+  PM to 9:00 PM
+URL:https://www.visitrhodeisland.com/event/5th-annual-feast-of-the-fishes/
+ 113253/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Christmas at Blithewold
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:201674659311bc86dae859928f5c@visitri-calendar
 DESCRIPTION:Christmas at Blithewold is currently scheduled for November 24
  \, 2026 &#8211\; January 3\, 2027. Come and enjoy the elaborate holiday de
@@ -1390,7 +1322,7 @@ BEGIN:VEVENT
 SUMMARY:Rhode Island Holiday Light Show
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:cd78583f8c9361af86c7ced5cd4e@visitri-calendar
 DESCRIPTION:The Rhode Island Holiday Light Show™ is Rhode Island’s pre
  mier holiday tradition — now celebrating its 6th spectacular season! Ret
@@ -1416,7 +1348,7 @@ BEGIN:VEVENT
 SUMMARY:Rhode Island Lights Festival
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:c1bc28e07573a8201d91ec765b38@visitri-calendar
 DESCRIPTION:This holiday season\, Centreville Bank Stadium will be transfo
  rmed into a spectacular winter wonderland as the Rhode Island Lights Festi
@@ -1438,10 +1370,49 @@ URL:https://www.visitrhodeisland.com/event/rhode-island-lights-festival/11
  2530/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:5th Annual Feast of the Fishes
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+DTSTAMP:20261229T181700Z
+UID:8325d7626e0902ec09dadac87d63@visitri-calendar
+DESCRIPTION:5th Annual Feast of the Fishes at Yagi Noodles When: Now throu
+ gh January 2\, 2027 from 5:00 - 9:00 PM (Open Tuesdays through Saturdays) 
+ Where: Yagi Noodles\, 20 Long Wharf Mall\, Newport Cost: $90 per person Ya
+ gi welcomes back the Annual Feast of the Fishes! The Fishes Menu highlight
+ s regional seafood\, underutilized species\, whole-fish utilization with o
+ ur interpretations of familiar western preparations. This is a Hong Kong-s
+ tyle western cuisine reinterpreted through New England seafood and an Amer
+ ica-Chinese perspective. Reserve online here. *Subject to change based on 
+ availability. Course I Lobster &amp\; Uni: Andrew's lobster\, maine diver-
+ harvested uni\, sugar kelp shell\, moromi corn soy Ikejime Black Sea Bass:
+  kelp-cured black sea bass sahimi\, scalded skin\, house verjus\, scallion
+  and ginger. Course II Fish Floss Shokupan: warm pull-apart japanese milk 
+ bread\, monk fish floss\, kewpie\, whipped lobster butter\, newport sea sa
+ lt Littleneck &amp\; Whelk Chowder: smoked bonito cream dashi\, baby potat
+ oes\, charred leeks\, shaved celery\, dill\, green oil\, shaved bonito Ska
+ te Cheek Isobe-Age: seaweed tempura-fried skate cheeks\, karashi mustard g
+ ribiche\, lemon Course III Hong Kong Black Pepper Monkfish Steak: osso buc
+ o monkfish\, roasted seafood black pepper jus\, caramelized onions\, crisp
+ y garlic Charred Dew Drop Cabbage: slipper limpet and scallop XO\, black v
+ inegar\, crispy shallots\, scallions Sizzling Atlantic Red Crab Rice: shel
+ lfish-infused rice\, newport-landed atlantic red crab\, singapore chili cr
+ ab sauce\, silky egg\, crispy guoba\, sizzling shellfish broth Razor Clam 
+ Mazemen: Razor clam ribbons\, glass vermicelli\, granny smith apple \,scal
+ lop garum\, lime\, scallion oil\, red shiso Course IV Tide Pool: Black ses
+ ame cremeux\, puffed fish skin and almond praline\, yuzu sake\, gelee from
+  house-extracted fish gelatin\, sugar kelp\, brown butter\, phytoplankton 
+ sponge.\n\nSource: https://www.visitrhodeisland.com/event/5th-annual-feast
+ -of-the-fishes/113253/
+LOCATION:Yagi Noodles\, 20 Long Wharf Mall\, Newport\, RI 02840 Time: 5:00
+  PM to 9:00 PM
+URL:https://www.visitrhodeisland.com/event/5th-annual-feast-of-the-fishes/
+ 113253/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:90's vs Y2K New Years Eve
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:cd9739dc5ca20722a765f80113db@visitri-calendar
 DESCRIPTION:Get ready to step into a time warp this New Year's Eve at Ball
  y's 90s vs. Y2K Party! As you walk through the doors\, you're instantly tr
@@ -1482,7 +1453,7 @@ BEGIN:VEVENT
 SUMMARY:A Christmas Carol
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:7974b08503c8ecfb69cc65bc6b84@visitri-calendar
 DESCRIPTION:By Charles Dickens Original Music by Richard Cumming Directed 
  by Taavon Gamble November 5 &#8211\; December 31\, 2026 Dowling Theater Ce
@@ -1504,7 +1475,7 @@ BEGIN:VEVENT
 SUMMARY:Anti-Midnight Club New Year's Eve Celebration
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:73d5a109a171bcebcf9ceec50ac6@visitri-calendar
 DESCRIPTION:On New Year’s Eve from 4 to 9:30 p.m.\, Track 15 is throwing
   its second annual “Anti-Midnight Club\,” a disco chrome-and-sparkles 
@@ -1538,7 +1509,7 @@ BEGIN:VEVENT
 SUMMARY:Beyond the Brewhouse Tour
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:c7b48636db9ede5f5acbbb263d31@visitri-calendar
 DESCRIPTION:Beyond the Brewhouse Where: Newport Craft Brewing and Distilli
  ng\, 293 JT Connell Road\, Newport 45 minutes: $20 per person Did you know
@@ -1557,7 +1528,7 @@ BEGIN:VEVENT
 SUMMARY:Christmas at Blithewold
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:9b71b18f977aa5a9d0cca6366b2f@visitri-calendar
 DESCRIPTION:Christmas at Blithewold is currently scheduled for November 24
  \, 2026 &#8211\; January 3\, 2027. Come and enjoy the elaborate holiday de
@@ -1575,7 +1546,7 @@ BEGIN:VEVENT
 SUMMARY:No Holds Barred: New Year's Eve Soirée
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:ea8226b17ae15d63a31d0f4ca882@visitri-calendar
 DESCRIPTION:Imbibe with endless Champagne\, handcrafted cocktails and indu
  lgent culinary delights as you listen to live music at The Vanderbilt’s 
@@ -1596,7 +1567,7 @@ BEGIN:VEVENT
 SUMMARY:Providence New Year's Eve Celebration
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:52ee410bd2baa33ed70de82a9425@visitri-calendar
 DESCRIPTION:As 2026 comes to a close\, Providence will host the 4th Annual
   New Year’s Eve Celebration and Illuminate PVD: Fireworks Display\, a fr
@@ -1638,7 +1609,7 @@ BEGIN:VEVENT
 SUMMARY:Rhode Island Holiday Light Show
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:52b11c100612ccabbbeb16dee61b@visitri-calendar
 DESCRIPTION:The Rhode Island Holiday Light Show™ is Rhode Island’s pre
  mier holiday tradition — now celebrating its 6th spectacular season! Ret
@@ -1664,7 +1635,7 @@ BEGIN:VEVENT
 SUMMARY:Rhode Island Lights Festival
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:ec30f72a908269517452d537b506@visitri-calendar
 DESCRIPTION:This holiday season\, Centreville Bank Stadium will be transfo
  rmed into a spectacular winter wonderland as the Rhode Island Lights Festi
@@ -1686,10 +1657,49 @@ URL:https://www.visitrhodeisland.com/event/rhode-island-lights-festival/11
  2530/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:5th Annual Feast of the Fishes
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+DTSTAMP:20261229T181700Z
+UID:ccee6db4496b113a71658da36d17@visitri-calendar
+DESCRIPTION:5th Annual Feast of the Fishes at Yagi Noodles When: Now throu
+ gh January 2\, 2027 from 5:00 - 9:00 PM (Open Tuesdays through Saturdays) 
+ Where: Yagi Noodles\, 20 Long Wharf Mall\, Newport Cost: $90 per person Ya
+ gi welcomes back the Annual Feast of the Fishes! The Fishes Menu highlight
+ s regional seafood\, underutilized species\, whole-fish utilization with o
+ ur interpretations of familiar western preparations. This is a Hong Kong-s
+ tyle western cuisine reinterpreted through New England seafood and an Amer
+ ica-Chinese perspective. Reserve online here. *Subject to change based on 
+ availability. Course I Lobster &amp\; Uni: Andrew's lobster\, maine diver-
+ harvested uni\, sugar kelp shell\, moromi corn soy Ikejime Black Sea Bass:
+  kelp-cured black sea bass sahimi\, scalded skin\, house verjus\, scallion
+  and ginger. Course II Fish Floss Shokupan: warm pull-apart japanese milk 
+ bread\, monk fish floss\, kewpie\, whipped lobster butter\, newport sea sa
+ lt Littleneck &amp\; Whelk Chowder: smoked bonito cream dashi\, baby potat
+ oes\, charred leeks\, shaved celery\, dill\, green oil\, shaved bonito Ska
+ te Cheek Isobe-Age: seaweed tempura-fried skate cheeks\, karashi mustard g
+ ribiche\, lemon Course III Hong Kong Black Pepper Monkfish Steak: osso buc
+ o monkfish\, roasted seafood black pepper jus\, caramelized onions\, crisp
+ y garlic Charred Dew Drop Cabbage: slipper limpet and scallop XO\, black v
+ inegar\, crispy shallots\, scallions Sizzling Atlantic Red Crab Rice: shel
+ lfish-infused rice\, newport-landed atlantic red crab\, singapore chili cr
+ ab sauce\, silky egg\, crispy guoba\, sizzling shellfish broth Razor Clam 
+ Mazemen: Razor clam ribbons\, glass vermicelli\, granny smith apple \,scal
+ lop garum\, lime\, scallion oil\, red shiso Course IV Tide Pool: Black ses
+ ame cremeux\, puffed fish skin and almond praline\, yuzu sake\, gelee from
+  house-extracted fish gelatin\, sugar kelp\, brown butter\, phytoplankton 
+ sponge.\n\nSource: https://www.visitrhodeisland.com/event/5th-annual-feast
+ -of-the-fishes/113253/
+LOCATION:Yagi Noodles\, 20 Long Wharf Mall\, Newport\, RI 02840 Time: 5:00
+  PM to 9:00 PM
+URL:https://www.visitrhodeisland.com/event/5th-annual-feast-of-the-fishes/
+ 113253/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Christmas at Blithewold
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:56f6c16ac70693babfb719bcf88c@visitri-calendar
 DESCRIPTION:Christmas at Blithewold is currently scheduled for November 24
  \, 2026 &#8211\; January 3\, 2027. Come and enjoy the elaborate holiday de
@@ -1707,7 +1717,7 @@ BEGIN:VEVENT
 SUMMARY:Rhode Island Lights Festival
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:188895ba7b1da1615da9700cf13c@visitri-calendar
 DESCRIPTION:This holiday season\, Centreville Bank Stadium will be transfo
  rmed into a spectacular winter wonderland as the Rhode Island Lights Festi
@@ -1729,10 +1739,49 @@ URL:https://www.visitrhodeisland.com/event/rhode-island-lights-festival/11
  2530/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:5th Annual Feast of the Fishes
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+DTSTAMP:20261229T181700Z
+UID:78f7e3ec7e21184dcdde57107929@visitri-calendar
+DESCRIPTION:5th Annual Feast of the Fishes at Yagi Noodles When: Now throu
+ gh January 2\, 2027 from 5:00 - 9:00 PM (Open Tuesdays through Saturdays) 
+ Where: Yagi Noodles\, 20 Long Wharf Mall\, Newport Cost: $90 per person Ya
+ gi welcomes back the Annual Feast of the Fishes! The Fishes Menu highlight
+ s regional seafood\, underutilized species\, whole-fish utilization with o
+ ur interpretations of familiar western preparations. This is a Hong Kong-s
+ tyle western cuisine reinterpreted through New England seafood and an Amer
+ ica-Chinese perspective. Reserve online here. *Subject to change based on 
+ availability. Course I Lobster &amp\; Uni: Andrew's lobster\, maine diver-
+ harvested uni\, sugar kelp shell\, moromi corn soy Ikejime Black Sea Bass:
+  kelp-cured black sea bass sahimi\, scalded skin\, house verjus\, scallion
+  and ginger. Course II Fish Floss Shokupan: warm pull-apart japanese milk 
+ bread\, monk fish floss\, kewpie\, whipped lobster butter\, newport sea sa
+ lt Littleneck &amp\; Whelk Chowder: smoked bonito cream dashi\, baby potat
+ oes\, charred leeks\, shaved celery\, dill\, green oil\, shaved bonito Ska
+ te Cheek Isobe-Age: seaweed tempura-fried skate cheeks\, karashi mustard g
+ ribiche\, lemon Course III Hong Kong Black Pepper Monkfish Steak: osso buc
+ o monkfish\, roasted seafood black pepper jus\, caramelized onions\, crisp
+ y garlic Charred Dew Drop Cabbage: slipper limpet and scallop XO\, black v
+ inegar\, crispy shallots\, scallions Sizzling Atlantic Red Crab Rice: shel
+ lfish-infused rice\, newport-landed atlantic red crab\, singapore chili cr
+ ab sauce\, silky egg\, crispy guoba\, sizzling shellfish broth Razor Clam 
+ Mazemen: Razor clam ribbons\, glass vermicelli\, granny smith apple \,scal
+ lop garum\, lime\, scallion oil\, red shiso Course IV Tide Pool: Black ses
+ ame cremeux\, puffed fish skin and almond praline\, yuzu sake\, gelee from
+  house-extracted fish gelatin\, sugar kelp\, brown butter\, phytoplankton 
+ sponge.\n\nSource: https://www.visitrhodeisland.com/event/5th-annual-feast
+ -of-the-fishes/113253/
+LOCATION:Yagi Noodles\, 20 Long Wharf Mall\, Newport\, RI 02840 Time: 5:00
+  PM to 9:00 PM
+URL:https://www.visitrhodeisland.com/event/5th-annual-feast-of-the-fishes/
+ 113253/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Christmas at Blithewold
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:899d78c4cb417b0d9bbd3c7e35b6@visitri-calendar
 DESCRIPTION:Christmas at Blithewold is currently scheduled for November 24
  \, 2026 &#8211\; January 3\, 2027. Come and enjoy the elaborate holiday de
@@ -1750,7 +1799,7 @@ BEGIN:VEVENT
 SUMMARY:Rhode Island Lights Festival
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:4f7b42e72a975c8bb36b0e58e233@visitri-calendar
 DESCRIPTION:This holiday season\, Centreville Bank Stadium will be transfo
  rmed into a spectacular winter wonderland as the Rhode Island Lights Festi
@@ -1775,7 +1824,7 @@ BEGIN:VEVENT
 SUMMARY:Rhode Island Lights Festival
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-DTSTAMP:20261228T210624Z
+DTSTAMP:20261229T181700Z
 UID:0b4416631f88abc452bc98265bd2@visitri-calendar
 DESCRIPTION:This holiday season\, Centreville Bank Stadium will be transfo
  rmed into a spectacular winter wonderland as the Rhode Island Lights Festi
@@ -1797,154 +1846,112 @@ URL:https://www.visitrhodeisland.com/event/rhode-island-lights-festival/11
  2530/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:HYBRID VALLEY TALKS: Blackstone Valley 101 with Kevin Klyberg
-DTSTART;VALUE=DATE:20271228
-DTEND;VALUE=DATE:20271229
-DTSTAMP:20261228T210624Z
-UID:3c3e8656e5eb7c0a2a4c61266367@visitri-calendar
-DESCRIPTION:The Museum of Work &amp\; Culture\, a Rhode Island Historical 
- Society Museum\, will host its annual Valley Talks series\, featuring six 
- free lectures on the essentials of the Blackstone Valley’s history\, beg
- inning Sunday\, January 10th at 1:30pm . This year’s series is inspired 
- by the RIHS’s 2027 theme Old School RI\, a yearlong exploration of getti
- ng schooled in the Ocean State. All Valley Talks will be presented in a hy
- brid format\, allowing guests to join the speaker in person at the museum 
- or online via Zoom. Join Park Ranger Kevin Klyberg for an in-depth overvie
- w of the Blackstone River Valley. This program will explore the people\, p
- laces\, and events that made the Blackstone Valley’s part in the Industr
- ial Revolution a critical piece of American history. This presentation wil
- l also serve as an introduction for the rest of this year’s Valley Talks
-  series presentations. Kevin Klyberg is the Director of Interpretation and
-  Education at the Blackstone River Valley National Historical Park and Rog
- er Williams National Memorial. Valley Talks are sponsored by the Museum of
-  Work and Culture Preservation Foundation and presented in partnership wit
- h the Blackstone River Valley National Historical Park. Guests can registe
- r for free here.\n\nSource: https://www.visitrhodeisland.com/event/hybrid-
- valley-talks%3a-blackstone-valley-101-with-kevin-klyberg/113260/
-LOCATION:Museum of Work & Culture\, 42 South Main Street\, Woonsocket\, RI
-  02895 Time: 1:30 PM to 3:30 PM
-URL:https://www.visitrhodeisland.com/event/hybrid-valley-talks%3a-blacksto
- ne-valley-101-with-kevin-klyberg/113260/
+SUMMARY:2027 Rhode Island's Finest Real Ale Festival at The Guild
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+DTSTAMP:20261229T181700Z
+UID:8edfae27ec894197656bf7515de7@visitri-calendar
+DESCRIPTION:RIFRAF is back! Rhode Island's Finest Real Ale Festival is ret
+ urning for the THIRD year. Start your new year with some RIFRAF. Rhode Isl
+ and's Finest Real Ale Festival is returning for the third year. This will 
+ be another unique beer (and cider) drinking experience featuring over 20 b
+ reweries from across New England. This will be a private event hosted in T
+ he Barn at The Guild Brewing Company in Pawtucket\, RI. Expect approximate
+ ly 25-30 different offerings that will ALL BE SERVED OUT OF CASKS!! Your t
+ icket purchase will include a commemorative pint glass and drink tickets e
+ quivalent to your first two pints** free. Merch\, food\, and additional dr
+ ink tickets will be available for purchase during the event.\n\nSource: ht
+ tps://www.visitrhodeisland.com/event/2027-rhode-islands-finest-real-ale-fe
+ stival-at-the-guild/112690/
+LOCATION:The Guild\, 461 Main Street\, Pawtucket\, RI 02860
+URL:https://www.visitrhodeisland.com/event/2027-rhode-islands-finest-real-
+ ale-festival-at-the-guild/112690/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:HYBRID VALLEY TALKS: Ecology of the Blackstone River Panel Discuss
- ion
-DTSTART;VALUE=DATE:20271228
-DTEND;VALUE=DATE:20271229
-DTSTAMP:20261228T210624Z
-UID:82f88f8b85b6c76f9d0c9985a3d4@visitri-calendar
-DESCRIPTION:The Museum of Work &amp\; Culture\, a Rhode Island Historical 
- Society Museum\, will host its annual Valley Talks series\, featuring six 
- free lectures on the essentials of the Blackstone Valley’s history\, con
- tinuing Sunday\, February 7th at 1:30pm . This year’s series is inspired
-  by the RIHS’s 2027 theme Old School RI\, a yearlong exploration of gett
- ing schooled in the Ocean State. All Valley Talks will be presented in a h
- ybrid format\, allowing guests to join the speaker in person at the museum
-  or online via Zoom. On September 9\, 1972\, thousands of volunteers remov
- ed approximately 10\,000 tons of debris from the Blackstone River during a
-  community cleanup event known as Project ZAP! 55 years later\, several or
- ganizations continue to work on undoing centuries of industrial pollution.
-  The panelists for this program\, who work across the Blackstone River Wat
- ershed\, will discuss the current ecological state of the river\, plans fo
- r rehabilitation\, and hopes for the future. The panel will feature Donna 
- Williams\, a Watershed Advocate with the Blackstone River Coalition\, who 
- serves on the board of the Blackstone Heritage Corridor\; Kevin Rice\, the
-  Finance and Program Manager at the Blackstone Watershed Collaborative\; M
- elanie Fernandes\, the Director of Environmental Education at the Blacksto
- ne Valley Tourism Council\; Althea Gagne\, a student at Bridgewater State 
- University and former Fish and Feathers Intern at Blackstone River Valley 
- National Historical Park\; and Mark Mello (moderator)\, a Park Ranger at B
- lackstone River Valley National Historical Park. Valley Talks are sponsore
- d by the Museum of Work and Culture Preservation Foundation and presented 
- in partnership with the Blackstone River Valley National Historical Park. 
- Guests can register for free here.\n\nSource: https://www.visitrhodeisland
- .com/event/hybrid-valley-talks%3a-ecology-of-the-blackstone-river-panel-di
- scussion/113263/
-LOCATION:Museum of Work & Culture\, 42 South Main Street\, Woonsocket\, RI
-  02895 Time: 1:30 PM to 3:30 PM
-URL:https://www.visitrhodeisland.com/event/hybrid-valley-talks%3a-ecology-
- of-the-blackstone-river-panel-discussion/113263/
+SUMMARY:Beatles Tribute - 1964 The Tribute
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+DTSTAMP:20261229T181700Z
+UID:3050d828918728e232632812c3df@visitri-calendar
+DESCRIPTION:RSVP on Facebook and Get Reminders Since the early 80's\, “1
+ 964”…The Tribute has been thrilling audiences all over the globe with 
+ what Rolling Stone Magazine has called the “Best Beatles tribute on Eart
+ h ”. “1964” …The Tribute takes their audiences on a musical journe
+ y to an era in rock history that will live in all of our hearts forever. T
+ hey are hailed by critics and fans alike as the most authentic and endeari
+ ng Beatles tribute in the world. Choosing songs from the pre-Sgt. Pepper e
+ ra\, “1964” astonishingly recreates an early 60’s live Beatles conce
+ rt\, with period instruments\, clothing\, hairstyles\, and onstage banter.
+  Over 25 years of researching and performing have made “1964” masters 
+ of their craft. Come see why “1964”…The Tribute is the definitive Be
+ atle show! --- ("1964" is not affiliated with or endorsed by Apple Corps L
+ td.) Tickets: $28\, $33\, $38 The Stadium Theatre is not responsible for f
+ ulfillment or refund for any purchases made from a third party website.\n
+ \nSource: https://www.visitrhodeisland.com/event/beatles-tribute-1964-the-
+ tribute/112838/
+LOCATION:Stadium Theatre\, 28 Monument Square\, Woonsocket\, 02895 Time: 8
+ :00 PM to 10:00 PM
+URL:https://www.visitrhodeisland.com/event/beatles-tribute-1964-the-tribut
+ e/112838/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:HYBRID VALLEY TALKS: The Blackstone Valley in Recent History and M
- emory with Allison Horrocks
-DTSTART;VALUE=DATE:20271228
-DTEND;VALUE=DATE:20271229
-DTSTAMP:20261228T210624Z
-UID:ca0ecfdd09e1aad941715a09a65d@visitri-calendar
-DESCRIPTION:The Museum of Work &amp\; Culture\, a Rhode Island Historical 
- Society Museum\, will host its annual Valley Talks series\, featuring six 
- free lectures on the essentials of the Blackstone Valley’s history\, cul
- minating Sunday\, March 21st at 1:30pm . This year’s series is inspired 
- by the RIHS’s 2027 theme Old School RI\, a yearlong exploration of getti
- ng schooled in the Ocean State. All Valley Talks will be presented in a hy
- brid format\, allowing guests to join the speaker in person at the museum 
- or online via Zoom. In the Blackstone Valley\, industrial history is part 
- of the fabric of more than two dozen communities. For more than two centur
- ies\, people living along the Blackstone have grown up alongside textile f
- actories and mill villages. During this talk\, Park Ranger Allison Horrock
- s will discuss the more recent history of the Blackstone Valley\, with a f
- ocus on industrial communities after 1950. Allison Horrocks is a park rang
- er at the Blackstone River Valley National Historical Park. Valley Talks a
- re sponsored by the Museum of Work and Culture Preservation Foundation and
-  presented in partnership with the Blackstone River Valley National Histor
- ical Park. Guests can register for free here.\n\nSource: https://www.visit
- rhodeisland.com/event/hybrid-valley-talks%3a-the-blackstone-valley-in-rece
- nt-history-and-memory-with-allison-horrocks/113266/
-LOCATION:Museum of Work & Culture\, 42 South Main Street\, Woonsocket\, RI
-  02895 Time: 1:30 PM to 3:30 PM
-URL:https://www.visitrhodeisland.com/event/hybrid-valley-talks%3a-the-blac
- kstone-valley-in-recent-history-and-memory-with-allison-horrocks/113266/
+SUMMARY:Beatles Tribute - 1964 The Tribute
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+DTSTAMP:20261229T181700Z
+UID:bef8455d356012a6f96d04f3399b@visitri-calendar
+DESCRIPTION:RSVP on Facebook and Get Reminders Since the early 80's\, “1
+ 964”…The Tribute has been thrilling audiences all over the globe with 
+ what Rolling Stone Magazine has called the “Best Beatles tribute on Eart
+ h ”. “1964” …The Tribute takes their audiences on a musical journe
+ y to an era in rock history that will live in all of our hearts forever. T
+ hey are hailed by critics and fans alike as the most authentic and endeari
+ ng Beatles tribute in the world. Choosing songs from the pre-Sgt. Pepper e
+ ra\, “1964” astonishingly recreates an early 60’s live Beatles conce
+ rt\, with period instruments\, clothing\, hairstyles\, and onstage banter.
+  Over 25 years of researching and performing have made “1964” masters 
+ of their craft. Come see why “1964”…The Tribute is the definitive Be
+ atle show! --- ("1964" is not affiliated with or endorsed by Apple Corps L
+ td.) Tickets: $28\, $33\, $38 The Stadium Theatre is not responsible for f
+ ulfillment or refund for any purchases made from a third party website.\n
+ \nSource: https://www.visitrhodeisland.com/event/beatles-tribute-1964-the-
+ tribute/112838/
+LOCATION:Stadium Theatre\, 28 Monument Square\, Woonsocket\, 02895 Time: 8
+ :00 PM to 10:00 PM
+URL:https://www.visitrhodeisland.com/event/beatles-tribute-1964-the-tribut
+ e/112838/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:HYBRID VALLEY TALKS: The Sentinellist Movement in Woonsocket (1924
- –1929) with Paul Bourget
-DTSTART;VALUE=DATE:20271228
-DTEND;VALUE=DATE:20271229
-DTSTAMP:20261228T210624Z
-UID:14b4da2a0c3391e56bd53fcf0701@visitri-calendar
-DESCRIPTION:The Museum of Work &amp\; Culture\, a Rhode Island Historical 
- Society Museum\, will host its annual Valley Talks series\, featuring six 
- free lectures on the essentials of the Blackstone Valley’s history\, con
- tinuing Sunday\, February 21st at 1:30pm . This year’s series is inspire
- d by the RIHS’s 2027 theme Old School RI\, a yearlong exploration of get
- ting schooled in the Ocean State. All Valley Talks will be presented in a 
- hybrid format\, allowing guests to join the speaker in person at the museu
- m or online via Zoom. The Sentinellist Movement was a significant chapter 
- in Woonsocket’s history\, reflecting the struggle of the French-Canadian
-  community to preserve its language\, culture\, and religious traditions. 
- Led by local attorney Elphège Daignault\, the movement challenged the Iri
- sh-American leadership of the Roman Catholic Diocese of Providence\, parti
- cularly Bishop William Hickey. Join local author Paul Bourget to learn mor
- e about the controversy\, which centered on concerns that French-language 
- education and parish autonomy were being threatened\, especially by plans 
- for Mount St. Charles Academy and diocesan financial policies. Paul Bourge
- t\, CPA is the owner and president of Bourget &amp\; Associates\, with mor
- e than fifty years of public accounting and consulting experience. He was 
- the editor\, researcher\, and co-writer of Towers of Faith and Family\, a 
- history of Woonsocket’s St. Ann’s parish\, and was the founding presid
- ent of St. Ann Arts and Cultural Center. He currently serves as a member o
- f the Museum of Work &amp\; Culture’s Preservation Foundation\, Trustee 
- of the RIC Foundation\, District Deputy and Past Grand Knight of the Woons
- ocket Council 113 of the Knights of Columbus\, and Chairman of the Woonsoc
- ket School Committee. Paul and his wife Denise live in Woonsocket\, RI. Va
- lley Talks are sponsored by the Museum of Work and Culture Preservation Fo
- undation and presented in partnership with the Blackstone River Valley Nat
- ional Historical Park. Guests can register for free here.\n\nSource: https
- ://www.visitrhodeisland.com/event/hybrid-valley-talks%3a-the-sentinellist-
- movement-in-woonsocket-(1924%26%238211%3b1929)-with-paul-bourget/113264/
-LOCATION:Museum of Work & Culture\, 42 South Main Street\, Woonsocket\, RI
-  02895 Time: 1:30 PM to 3:30 PM
-URL:https://www.visitrhodeisland.com/event/hybrid-valley-talks%3a-the-sent
- inellist-movement-in-woonsocket-(1924%26%238211%3b1929)-with-paul-bourget/
- 113264/
+SUMMARY:Martin Amini at the Comedy Connection
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+DTSTAMP:20261229T181700Z
+UID:27a69f84b47cc517a6a9c532e2f5@visitri-calendar
+DESCRIPTION:Martin Amini is a standup comic based in Los Angeles\, Califor
+ nia and born and raised in Silver Spring\, Maryland. Martin draws comedic 
+ inspiration from his diverse heritage\, crafting a unique blend of humor t
+ hat resonates universally. Growing up with an Iranian father and a Bolivia
+ n mother\, Martin's multicultural background provides rich material for hi
+ s stand-up routines\, creating an engaging comedic experience. In addition
+  to exploring his heritage\, Martin infuses his comedy with insights from 
+ his own experiences of marriage\, offering hilarious commentary on relatio
+ nships that audiences can personally relate to. Moreover\, Martin occasion
+ ally plays matchmaker on stage\, helping audience members find love amidst
+  the laughter. Beyond his work on stage\, Martin is also the Founder of Ro
+ om 808\, a vibrant comedian run comedy club located in Washington DC. Curr
+ ently\, he is embarking on a three-continent tour\, showcasing his distinc
+ tive brand of comedy to audiences worldwide.\n\nSource: https://www.visitr
+ hodeisland.com/event/martin-amini-at-the-comedy-connection/111899/
+LOCATION:Comedy Connection\, 39 Warren Avenue\, East Providence\, RI 02914
+URL:https://www.visitrhodeisland.com/event/martin-amini-at-the-comedy-conn
+ ection/111899/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Rhode Island Brew Fest 2027
-DTSTART;VALUE=DATE:20271228
-DTEND;VALUE=DATE:20271229
-DTSTAMP:20261228T210624Z
-UID:be6019cec056e7c57093bc62ae0b@visitri-calendar
+DTSTART;VALUE=DATE:20271229
+DTEND;VALUE=DATE:20271230
+DTSTAMP:20261229T181700Z
+UID:bf504e337735c4c95dfc240a3a0d@visitri-calendar
 DESCRIPTION:We are excited to host the eleventh annual Rhode Island Brew F
  est presented by Restaurent\, a celebration of American craft breweries fe
  aturing the best brews the Ocean State has to offer. Session One. 1:00 PM 
@@ -1963,10 +1970,10 @@ URL:https://www.visitrhodeisland.com/event/rhode-island-brew-fest-2027/113
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Timeless Tea Room Presents Murder Mystery Dinner
-DTSTART;VALUE=DATE:20271228
-DTEND;VALUE=DATE:20271229
-DTSTAMP:20261228T210624Z
-UID:25609eb4ce555a6106cfea7a6e19@visitri-calendar
+DTSTART;VALUE=DATE:20271229
+DTEND;VALUE=DATE:20271230
+DTSTAMP:20261229T181700Z
+UID:f75e9b8029d0a3a4a3753077f03a@visitri-calendar
 DESCRIPTION:Get ready for an unforgettable evening of elegance\, delicious
   food\, suspicious characters\, hidden secrets\, laughter\, and unexpected
   twists. Everyone has a secret. Everyone is a suspect. Reserve your seat
