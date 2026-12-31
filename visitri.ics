@@ -7,7 +7,7 @@ BEGIN:VEVENT
 SUMMARY:$15 Moonshine Flights & Moonshine Tasting
 DTSTART;VALUE=DATE:20250615
 DTEND;VALUE=DATE:20250616
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:b6432d870f2c0958f26453a40d59@visitri-calendar
 DESCRIPTION:Try a Moonshine Flight tasting at Moonshine Alley! Moonshine F
  lights are available daily for just $15! We have over 13 flavors to choose
@@ -20,34 +20,11 @@ URL:https://www.visitrhodeisland.com/event/%2415-moonshine-flights-%26-moo
  nshine-tasting/105663/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Crime and Cuisine on Federal Hill
-DTSTART;VALUE=DATE:20251231
-DTEND;VALUE=DATE:20260101
-DTSTAMP:20261230T175817Z
-UID:242f27ca2e431104e607ab5c8a2a@visitri-calendar
-DESCRIPTION:A food tour with a felonious twist! The Federal Hill neighborh
- ood of Providence is one of its hottest destinations\, home to some of the
-  best Italian food in the world. This tour will give you a smorgasbord of 
- its best bites and drinks\, from fine wines to housemade pasta. Come hungr
- y! ​The Hill was also home to some historic characters who dabbled on th
- e wrong side of the law. Follow the intrigue of State v. Patriarca\, when 
- a future mayor took on a mob boss\; learn about the corruption that brough
- t Rhode Island's banking system to its knees in the '90s\, and about a rai
- d on an illegal dice game that sent a Providence Police Officer through a 
- second-story window. Every guest will also get a memento from their time o
- n the Hill to take home with them. Spoiler alert: it's delicious! ​ Gues
- ts under 21 will not be served alcohol on this tour.\n\nSource: https://ww
- w.visitrhodeisland.com/event/crime-and-cuisine-on-federal-hill/112625/
-LOCATION:Providence Tour Company\, 99 Atwells Ave\, Providence\, RI 02909
-URL:https://www.visitrhodeisland.com/event/crime-and-cuisine-on-federal-hi
- ll/112625/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:"Brenton Believes" : A Week of Wellness\, Restoration\, and Commun
  ity Giving
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:7ea23f65df38b60c60d748e40e91@visitri-calendar
 DESCRIPTION:"Brenton Believes": A Week of Wellness\, Restoration\, and Com
  munity Giving in Newport\, RI To ring in the new year\, The Brenton Hotel
@@ -117,7 +94,7 @@ BEGIN:VEVENT
 SUMMARY:5th Annual Feast of the Fishes
 DTSTART;VALUE=DATE:20260102
 DTEND;VALUE=DATE:20260103
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:cdedca9e755266059f2ca35724b5@visitri-calendar
 DESCRIPTION:5th Annual Feast of the Fishes at Yagi Noodles When: Now throu
  gh January 2\, 2027 from 5:00 - 9:00 PM (Open Tuesdays through Saturdays) 
@@ -156,7 +133,7 @@ BEGIN:VEVENT
 SUMMARY:Merry On Main
 DTSTART;VALUE=DATE:20260102
 DTEND;VALUE=DATE:20260103
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:8343f0a1c955edda551f07956c66@visitri-calendar
 DESCRIPTION:Merry on Main at Woonsocket Holiday Shopping Village For six f
  estive weeks\, vacant storefronts along Woonsocket’s Main Street become 
@@ -191,7 +168,7 @@ BEGIN:VEVENT
 SUMMARY:Après-Ski Holiday Pop-Up at Newport Vineyards
 DTSTART;VALUE=DATE:20260103
 DTEND;VALUE=DATE:20260104
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:e84f2496144095219c7b5cf7b601@visitri-calendar
 DESCRIPTION:Newport Vineyards Après-Ski Holiday Pop-Up When: November 20 
  &#8211\; January 3 | Farm &amp\; Barrel Bistro Lodge Dining &amp\; Holiday
@@ -243,7 +220,7 @@ BEGIN:VEVENT
 SUMMARY:Christmas at Blithewold
 DTSTART;VALUE=DATE:20260103
 DTEND;VALUE=DATE:20260104
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:bf60ff7d6a5137c2224f29f97985@visitri-calendar
 DESCRIPTION:Christmas at Blithewold is currently scheduled for November 24
  \, 2026 &#8211\; January 3\, 2027. Come and enjoy the elaborate holiday de
@@ -261,7 +238,7 @@ BEGIN:VEVENT
 SUMMARY:Holiday Lights Spectacular at Roger Williams Park Zoo
 DTSTART;VALUE=DATE:20260103
 DTEND;VALUE=DATE:20260104
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:9d954c5bfbb94ce967fa8807d18a@visitri-calendar
 DESCRIPTION:Bring family and friends to experience Holiday Lights Spectacu
  lar &#8211\; an annual walk-through experience just in time for the holida
@@ -288,7 +265,7 @@ BEGIN:VEVENT
 SUMMARY:RI Small Business Village
 DTSTART;VALUE=DATE:20260103
 DTEND;VALUE=DATE:20260104
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:de13dc49b453e4c2dbb6ff983683@visitri-calendar
 DESCRIPTION:Building on the success of our summer small business marketpla
  ce\, RI Small Business Village is back for the holiday season. Explore gif
@@ -322,7 +299,7 @@ BEGIN:VEVENT
 SUMMARY:2027 Rhode Island's Finest Real Ale Festival at The Guild
 DTSTART;VALUE=DATE:20260115
 DTEND;VALUE=DATE:20260116
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:9f4cae71b182329e845a6b746933@visitri-calendar
 DESCRIPTION:RIFRAF is back! Rhode Island's Finest Real Ale Festival is ret
  urning for the THIRD year. Start your new year with some RIFRAF. Rhode Isl
@@ -344,7 +321,7 @@ BEGIN:VEVENT
 SUMMARY:Timeless Tea Room Presents Murder Mystery Dinner
 DTSTART;VALUE=DATE:20260116
 DTEND;VALUE=DATE:20260117
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:e487f5c68b9877ce218840aec985@visitri-calendar
 DESCRIPTION:Get ready for an unforgettable evening of elegance\, delicious
   food\, suspicious characters\, hidden secrets\, laughter\, and unexpected
@@ -375,7 +352,7 @@ BEGIN:VEVENT
 SUMMARY:Martin Amini at the Comedy Connection
 DTSTART;VALUE=DATE:20260121
 DTEND;VALUE=DATE:20260122
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:198e25121e87d859623e8255a3d7@visitri-calendar
 DESCRIPTION:Martin Amini is a standup comic based in Los Angeles\, Califor
  nia and born and raised in Silver Spring\, Maryland. Martin draws comedic 
@@ -400,7 +377,7 @@ BEGIN:VEVENT
 SUMMARY:Rhode Island Brew Fest 2027
 DTSTART;VALUE=DATE:20260130
 DTEND;VALUE=DATE:20260131
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:5da74e6aa3f9d4aee0f0973dca6d@visitri-calendar
 DESCRIPTION:We are excited to host the eleventh annual Rhode Island Brew F
  est presented by Restaurent\, a celebration of American craft breweries fe
@@ -419,33 +396,10 @@ URL:https://www.visitrhodeisland.com/event/rhode-island-brew-fest-2027/113
  272/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Crime and Cuisine on Federal Hill
-DTSTART;VALUE=DATE:20260301
-DTEND;VALUE=DATE:20260302
-DTSTAMP:20261230T175817Z
-UID:b2b5ec0867e1b807ccd6d0933ce3@visitri-calendar
-DESCRIPTION:A food tour with a felonious twist! The Federal Hill neighborh
- ood of Providence is one of its hottest destinations\, home to some of the
-  best Italian food in the world. This tour will give you a smorgasbord of 
- its best bites and drinks\, from fine wines to housemade pasta. Come hungr
- y! ​The Hill was also home to some historic characters who dabbled on th
- e wrong side of the law. Follow the intrigue of State v. Patriarca\, when 
- a future mayor took on a mob boss\; learn about the corruption that brough
- t Rhode Island's banking system to its knees in the '90s\, and about a rai
- d on an illegal dice game that sent a Providence Police Officer through a 
- second-story window. Every guest will also get a memento from their time o
- n the Hill to take home with them. Spoiler alert: it's delicious! ​ Gues
- ts under 21 will not be served alcohol on this tour.\n\nSource: https://ww
- w.visitrhodeisland.com/event/crime-and-cuisine-on-federal-hill/112625/
-LOCATION:Providence Tour Company\, 99 Atwells Ave\, Providence\, RI 02909
-URL:https://www.visitrhodeisland.com/event/crime-and-cuisine-on-federal-hi
- ll/112625/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Beyond the Brewhouse Tour
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260516
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:acc9d8e1d1bdab34c6766b602473@visitri-calendar
 DESCRIPTION:Beyond the Brewhouse Where: Newport Craft Brewing and Distilli
  ng\, 293 JT Connell Road\, Newport 45 minutes: $20 per person Did you know
@@ -464,7 +418,7 @@ BEGIN:VEVENT
 SUMMARY:$15 Moonshine Flights & Moonshine Tasting
 DTSTART;VALUE=DATE:20260721
 DTEND;VALUE=DATE:20260722
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:6ac059c408c431eceb1c3c855c19@visitri-calendar
 DESCRIPTION:Try a Moonshine Flight tasting at Moonshine Alley! Moonshine F
  lights are available daily for just $15! We have over 13 flavors to choose
@@ -480,7 +434,7 @@ BEGIN:VEVENT
 SUMMARY:A Christmas Carol
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:a214778016481db972ef3f095096@visitri-calendar
 DESCRIPTION:By Charles Dickens Original Music by Richard Cumming Directed 
  by Taavon Gamble November 5 &#8211\; December 31\, 2026 Dowling Theater Ce
@@ -502,7 +456,7 @@ BEGIN:VEVENT
 SUMMARY:RI Small Business Village
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:824aa84a98d92dcdf1a07686f974@visitri-calendar
 DESCRIPTION:Building on the success of our summer small business marketpla
  ce\, RI Small Business Village is back for the holiday season. Explore gif
@@ -536,7 +490,7 @@ BEGIN:VEVENT
 SUMMARY:Après-Ski Holiday Pop-Up at Newport Vineyards
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:6abc4263da955f9d8ac946d8e69d@visitri-calendar
 DESCRIPTION:Newport Vineyards Après-Ski Holiday Pop-Up When: November 20 
  &#8211\; January 3 | Farm &amp\; Barrel Bistro Lodge Dining &amp\; Holiday
@@ -588,7 +542,7 @@ BEGIN:VEVENT
 SUMMARY:Christmas at Blithewold
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:ae7c2f64948229997d8e54c8dfd5@visitri-calendar
 DESCRIPTION:Christmas at Blithewold is currently scheduled for November 24
  \, 2026 &#8211\; January 3\, 2027. Come and enjoy the elaborate holiday de
@@ -606,7 +560,7 @@ BEGIN:VEVENT
 SUMMARY:Holiday Lights Spectacular at Roger Williams Park Zoo
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:1a483302c1650a0748a651476fff@visitri-calendar
 DESCRIPTION:Bring family and friends to experience Holiday Lights Spectacu
  lar &#8211\; an annual walk-through experience just in time for the holida
@@ -633,7 +587,7 @@ BEGIN:VEVENT
 SUMMARY:Merry On Main
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:f1b06ccb29558584c0909d0ce95b@visitri-calendar
 DESCRIPTION:Merry on Main at Woonsocket Holiday Shopping Village For six f
  estive weeks\, vacant storefronts along Woonsocket’s Main Street become 
@@ -668,7 +622,7 @@ BEGIN:VEVENT
 SUMMARY:5th Annual Feast of the Fishes
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:0aab6e82cf1865f7854d6b8880da@visitri-calendar
 DESCRIPTION:5th Annual Feast of the Fishes at Yagi Noodles When: Now throu
  gh January 2\, 2027 from 5:00 - 9:00 PM (Open Tuesdays through Saturdays) 
@@ -707,7 +661,7 @@ BEGIN:VEVENT
 SUMMARY:Rhode Island Holiday Light Show
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:8728088c423b7496273543e7450a@visitri-calendar
 DESCRIPTION:The Rhode Island Holiday Light Show™ is Rhode Island’s pre
  mier holiday tradition — now celebrating its 6th spectacular season! Ret
@@ -733,7 +687,7 @@ BEGIN:VEVENT
 SUMMARY:Rhode Island Lights Festival
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:e577321b35406eb3d33b26dafa4f@visitri-calendar
 DESCRIPTION:This holiday season\, Centreville Bank Stadium will be transfo
  rmed into a spectacular winter wonderland as the Rhode Island Lights Festi
@@ -759,7 +713,7 @@ SUMMARY:"Brenton Believes" : A Week of Wellness\, Restoration\, and Commun
  ity Giving
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:e034adbeb561fb690b95b2a43fde@visitri-calendar
 DESCRIPTION:"Brenton Believes": A Week of Wellness\, Restoration\, and Com
  munity Giving in Newport\, RI To ring in the new year\, The Brenton Hotel
@@ -829,7 +783,7 @@ BEGIN:VEVENT
 SUMMARY:Rhode Island Holiday Light Show
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:624c12c9d12141ff581b10a9b918@visitri-calendar
 DESCRIPTION:The Rhode Island Holiday Light Show™ is Rhode Island’s pre
  mier holiday tradition — now celebrating its 6th spectacular season! Ret
@@ -855,7 +809,7 @@ BEGIN:VEVENT
 SUMMARY:Rhode Island Lights Festival
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:5d265915a4c912fce87079d1ade1@visitri-calendar
 DESCRIPTION:This holiday season\, Centreville Bank Stadium will be transfo
  rmed into a spectacular winter wonderland as the Rhode Island Lights Festi
@@ -880,7 +834,7 @@ BEGIN:VEVENT
 SUMMARY:Rhode Island Holiday Light Show
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:0e2df4157ad96b4038e891dc3f8a@visitri-calendar
 DESCRIPTION:The Rhode Island Holiday Light Show™ is Rhode Island’s pre
  mier holiday tradition — now celebrating its 6th spectacular season! Ret
@@ -906,7 +860,7 @@ BEGIN:VEVENT
 SUMMARY:Rhode Island Lights Festival
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:dd38d26392219c393d21b0877ee3@visitri-calendar
 DESCRIPTION:This holiday season\, Centreville Bank Stadium will be transfo
  rmed into a spectacular winter wonderland as the Rhode Island Lights Festi
@@ -931,7 +885,7 @@ BEGIN:VEVENT
 SUMMARY:Rhode Island Holiday Light Show
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:162e8407e79ac7cca311e397d4ac@visitri-calendar
 DESCRIPTION:The Rhode Island Holiday Light Show™ is Rhode Island’s pre
  mier holiday tradition — now celebrating its 6th spectacular season! Ret
@@ -957,7 +911,7 @@ BEGIN:VEVENT
 SUMMARY:Rhode Island Lights Festival
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:ab58713cfcc5bc2a0eec1d869e90@visitri-calendar
 DESCRIPTION:This holiday season\, Centreville Bank Stadium will be transfo
  rmed into a spectacular winter wonderland as the Rhode Island Lights Festi
@@ -979,11 +933,62 @@ URL:https://www.visitrhodeisland.com/event/rhode-island-lights-festival/11
  2530/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:21st Annual Holiday Show
+SUMMARY:Rhode Island Holiday Light Show
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-DTSTAMP:20261230T175817Z
-UID:80487db612e82f78c4a2e13779cf@visitri-calendar
+DTSTAMP:20261231T180541Z
+UID:cd78583f8c9361af86c7ced5cd4e@visitri-calendar
+DESCRIPTION:The Rhode Island Holiday Light Show™ is Rhode Island’s pre
+ mier holiday tradition — now celebrating its 6th spectacular season! Ret
+ urning bigger and brighter than ever\, this one-of-a-kind drive-thru event
+  features hundreds of dazzling\, never-before-seen light displays that bri
+ ng the magic of the season to life. Families from across Rhode Island and 
+ beyond flock to experience the show’s mile-long route\, which transforms
+  the grounds of Confreda Farms into a glowing holiday wonderland. As you d
+ rive through at your own pace\, you’ll be surrounded by towering display
+ s\, shimmering tunnels of light\, and festive holiday scenes synced perfec
+ tly to holiday music broadcast over your car radio. It’s the largest hol
+ iday light show in Rhode Island and a must-do event for creating lasting h
+ oliday memories. So grab your favorite snacks\, cozy up in the warmth of y
+ our car\, and get ready to be amazed by the sights and sounds of the 6th a
+ nnual Rhode Island Holiday Light Show™!\n\nSource: https://www.visitrhod
+ eisland.com/event/rhode-island-holiday-light-show/112799/
+LOCATION:Confreda Greenhouses and Farms\, 2150 Scituate Ave.\, Hope\, 0283
+ 1 Time: 5:00 PM to 11:00 PM
+URL:https://www.visitrhodeisland.com/event/rhode-island-holiday-light-show
+ /112799/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rhode Island Lights Festival
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+DTSTAMP:20261231T180541Z
+UID:c1bc28e07573a8201d91ec765b38@visitri-calendar
+DESCRIPTION:This holiday season\, Centreville Bank Stadium will be transfo
+ rmed into a spectacular winter wonderland as the Rhode Island Lights Festi
+ val brings together dazzling light displays\, festive entertainment\, holi
+ day shopping\, seasonal food and beverages\, and unforgettable experiences
+  for guests of all ages. Whether you're beginning a new family tradition\,
+  planning a magical date night\, gathering with friends\, or celebrating w
+ ith coworkers\, the Rhode Island Lights Festival is designed to capture th
+ e joy\, warmth\, and wonder of the holiday season. From strolling through 
+ thousands of sparkling lights and discovering unique gifts in the Holiday 
+ Market to enjoying festive treats\, meeting Santa\, and creating memories 
+ that will last a lifetime\, every visit offers something special. No matte
+ r how you choose to celebrate\, the Rhode Island Lights Festival has an ex
+ perience designed just for you.\n\nSource: https://www.visitrhodeisland.co
+ m/event/rhode-island-lights-festival/112530/
+LOCATION:Centreville Bank Stadium\, 11 Tidewater Street\, Pawtucket\, 0268
+ 0 Time: 5:00 PM to 10:00 PM
+URL:https://www.visitrhodeisland.com/event/rhode-island-lights-festival/11
+ 2530/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:21st Annual Holiday Show
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+DTSTAMP:20261231T180541Z
+UID:027a4f02d7d4c37d7f36462b0587@visitri-calendar
 DESCRIPTION:21st Annual Holiday Show - 2026 at Jessica Hagen Fine Art + De
  sign Exhibition Dates: November 21- December 31\, 2026 Opening Reception: 
  November 21\, 2026\, 5:00- 7:00 PM Location: 9A Bridge Street\, Newport\, 
@@ -1034,316 +1039,9 @@ URL:https://www.visitrhodeisland.com/event/21st-annual-holiday-show/112639
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:5th Annual Feast of the Fishes
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-DTSTAMP:20261230T175817Z
-UID:421f388fbd4cf7462d17548a5dee@visitri-calendar
-DESCRIPTION:5th Annual Feast of the Fishes at Yagi Noodles When: Now throu
- gh January 2\, 2027 from 5:00 - 9:00 PM (Open Tuesdays through Saturdays) 
- Where: Yagi Noodles\, 20 Long Wharf Mall\, Newport Cost: $90 per person Ya
- gi welcomes back the Annual Feast of the Fishes! The Fishes Menu highlight
- s regional seafood\, underutilized species\, whole-fish utilization with o
- ur interpretations of familiar western preparations. This is a Hong Kong-s
- tyle western cuisine reinterpreted through New England seafood and an Amer
- ica-Chinese perspective. Reserve online here. *Subject to change based on 
- availability. Course I Lobster &amp\; Uni: Andrew's lobster\, maine diver-
- harvested uni\, sugar kelp shell\, moromi corn soy Ikejime Black Sea Bass:
-  kelp-cured black sea bass sahimi\, scalded skin\, house verjus\, scallion
-  and ginger. Course II Fish Floss Shokupan: warm pull-apart japanese milk 
- bread\, monk fish floss\, kewpie\, whipped lobster butter\, newport sea sa
- lt Littleneck &amp\; Whelk Chowder: smoked bonito cream dashi\, baby potat
- oes\, charred leeks\, shaved celery\, dill\, green oil\, shaved bonito Ska
- te Cheek Isobe-Age: seaweed tempura-fried skate cheeks\, karashi mustard g
- ribiche\, lemon Course III Hong Kong Black Pepper Monkfish Steak: osso buc
- o monkfish\, roasted seafood black pepper jus\, caramelized onions\, crisp
- y garlic Charred Dew Drop Cabbage: slipper limpet and scallop XO\, black v
- inegar\, crispy shallots\, scallions Sizzling Atlantic Red Crab Rice: shel
- lfish-infused rice\, newport-landed atlantic red crab\, singapore chili cr
- ab sauce\, silky egg\, crispy guoba\, sizzling shellfish broth Razor Clam 
- Mazemen: Razor clam ribbons\, glass vermicelli\, granny smith apple \,scal
- lop garum\, lime\, scallion oil\, red shiso Course IV Tide Pool: Black ses
- ame cremeux\, puffed fish skin and almond praline\, yuzu sake\, gelee from
-  house-extracted fish gelatin\, sugar kelp\, brown butter\, phytoplankton 
- sponge.\n\nSource: https://www.visitrhodeisland.com/event/5th-annual-feast
- -of-the-fishes/113253/
-LOCATION:Yagi Noodles\, 20 Long Wharf Mall\, Newport\, RI 02840 Time: 5:00
-  PM to 9:00 PM
-URL:https://www.visitrhodeisland.com/event/5th-annual-feast-of-the-fishes/
- 113253/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:90's vs Y2K New Years Eve
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-DTSTAMP:20261230T175817Z
-UID:46b389617dcf5350ac7cefae1f9a@visitri-calendar
-DESCRIPTION:Get ready to step into a time warp this New Year's Eve at Ball
- y's 90s vs. Y2K Party! As you walk through the doors\, you're instantly tr
- ansported back to the iconic decade\, where glitter and neon rule the nigh
- t. A room shimmers with sequins and metallic streamers\, setting the scene
-  for a night that's equal parts nostalgia and pure 90s magic. Everywhere y
- ou look\, people are decked out in throwback fashion-baggy low-rise jeans
- \, crop tops\, chokers\, oversized blazers\, and bucket hats-transforming 
- the venue into a vibrant flashback of pop culture's greatest era. Feel the
-  familiar beat hit as a live DJ spins a playlist packed with the unforgett
- able anthems of the 90s. The air comes alive with Britney's iconic hooks\,
-  Mariah's soaring notes\, and the harmonies of Boyz II Men\, each song dra
- wing you deeper into the moment. Enjoy a musical performance by the Felix 
- Brown Band. Be amazed by a show by Mentalist David Hall and magician Peter
-  Boie and laugh amongst your friends and family as you are in awe of their
-  mentalist/ magic show. Get ready for the largest 90's dance party in Rhod
- e Island\, filled with all of these hits! As the midnight countdown approa
- ches\, the room dims\, anticipation buzzing through the crowd. Giant scree
- ns light up with retro graphics\, flashing 90s-inspired designs\, and ever
- yone joins in\, counting down in unison\, caught between past and future. 
- When the clock strikes twelve\, the lights dazzle\, and everyone raises th
- eir glasses to both the magic of the 90s and the promise of a brand new ye
- ar. This New Year's Eve\, you're not just celebrating-you're time-travelin
- g back to an unforgettable era filled with nostalgia and excitement. Don't
-  just watch the ball drop\; come relive the ultimate 90s experience and st
- art the new year with a blast from the past!Get tickets now before prices 
- rise! URL: Tickets: https://go.evvnt.com/3619726-0?pid=10404 Date and Time
- : Thursday\, 31 December 2026 at 19:00 - Friday\, 01 January 2027 at 02:00
-  Venue details: Bally's Lincoln\, 100 Twin River Rd\, Lincoln\, Rhode Isla
- nd\, 02865\, United States Category: Community | Local / Community Price: 
- General Admission: USD 52.00\n\nSource: https://www.visitrhodeisland.com/e
- vent/90s-vs-y2k-new-years-eve/110031/
-LOCATION:Bally's Lincoln\, 100 Twin River Rd\, Lincoln\, 02865
-URL:https://www.visitrhodeisland.com/event/90s-vs-y2k-new-years-eve/110031
- /
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Anti-Midnight Club New Year's Eve Celebration
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-DTSTAMP:20261230T175817Z
-UID:bb404044f48811f85c2f8b3bc6a4@visitri-calendar
-DESCRIPTION:On New Year’s Eve from 4 to 9:30 p.m.\, Track 15 is throwing
-  its second annual “Anti-Midnight Club\,” a disco chrome-and-sparkles 
- celebration geared toward guests who want to celebrate early. At 7:00 p.m.
- \, the hall will toast to London’s live midnight countdown on the big sc
- reens while Bar Romolo serves sparkling wine\, Champagne cocktails\, and n
- on-alcoholic sparkling cider alongside party hats\, noisemakers\, and a DI
- Y photo booth.\n\nSource: https://www.visitrhodeisland.com/event/anti-midn
- ight-club-new-years-eve-celebration/113270/
-LOCATION:Track 15\, 1 Union Station\, Providence\, RI 02903 Time: 4:00 PM 
- to 9:30 PM 1 Union Station\, Providence\, RI 02903 OFFICIAL RHODE ISLAND T
- RAVEL GUIDE Get Guide Get news from Visit Rhode Island in your inbox. Indu
- stry Partner Leisure Travel Sign Up Ratings Powered by Press Industry Trav
- el Trade Meetings & Conventions Contact Privacy Policy Sitemap Partner Por
- tal SMS Privacy Policy SMS Terms & Conditions UGC Terms and Conditions Wed
- ding Planning Press Photos Rhode Island in the News Free Travel Guide Cont
- act Visit Rhode Island Industry Travel Trade Ideas & Itineraries Downton A
- bbey Lifestyle Rhode Island Foodways Image Library Free Travel Guide Conta
- ct Visit Rhode Island Meetings & Conventions Contact Privacy Policy Sitema
- p Partner Portal SMS Privacy Policy SMS Terms & Conditions UGC Terms and C
- onditions Wedding Planning Weddings - Venues Wedding - Catering Wedding - 
- Cakes Wedding - Attire Wedding - Florists Wedding - Jewelers Wedding - Tra
- nsportation © 2026 Rhode Island Commerce Corporation Special Offers Offer
- s Here Looking to plan your next visit to Rhode Island\, check out some of
-  the current special offers and enjoy savings\, extra perks and more! Offe
- rs Here
-URL:https://www.visitrhodeisland.com/event/anti-midnight-club-new-years-ev
- e-celebration/113270/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Aperitivo! Wines of Tuscany
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-DTSTAMP:20261230T175817Z
-UID:165b7564133926232b58a57c99ed@visitri-calendar
-DESCRIPTION:Join us at the Center for Wine and Culinary Arts at Ocean Hous
- e for a delightful Aperitivo Class featuring red and white wine from Tusca
- ny. Each wine will be thoughtfully paired with small bites. The expertly c
- rafted pairings will perfectly complement the bold\, nuanced flavors of th
- e wines. Whether you’re looking to deepen your knowledge of Italian wine
- s or simply enjoy an evening of delicious pairings and conversation\, this
-  Aperitivo Class promises to be a memorable experience. Reservations are r
- ecommended\, as space is limited. Please note: Tickets purchased for this 
- event are non-refundable.\n\nSource: https://www.visitrhodeisland.com/even
- t/aperitivo!-wines-of-tuscany/112389/
-LOCATION:Ocean House\, 1 Bluff Avenue\, Westerly\, 02891 Time: 5:30 PM to 
- 10:30 PM
-URL:https://www.visitrhodeisland.com/event/aperitivo!-wines-of-tuscany/112
- 389/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Christmas at Blithewold
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-DTSTAMP:20261230T175817Z
-UID:201674659311bc86dae859928f5c@visitri-calendar
-DESCRIPTION:Christmas at Blithewold is currently scheduled for November 24
- \, 2026 &#8211\; January 3\, 2027. Come and enjoy the elaborate holiday de
- corations around every corner of Blithewold Manor. Hours for the Manor: No
- vember 24\, 2026 &#8211\; January 3\, 2027. Monday: Closed Tuesday &#8211
- \; Sunday: 11:00 AM &#8211\; 7:00 PM The Manor will occasionally close ear
- ly for special events. Schedule subject to change\, see Blithewold website
-  for more details.\n\nSource: https://www.visitrhodeisland.com/event/chris
- tmas-at-blithewold/109477/
-LOCATION:Blithewold Manor\, Gardens & Arboretum\, 101 Ferry Road\, Bristol
- \, RI 02809
-URL:https://www.visitrhodeisland.com/event/christmas-at-blithewold/109477/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Crime and Cuisine on Federal Hill
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-DTSTAMP:20261230T175817Z
-UID:da14b5dfc5f6aa893432aadd12e7@visitri-calendar
-DESCRIPTION:A food tour with a felonious twist! The Federal Hill neighborh
- ood of Providence is one of its hottest destinations\, home to some of the
-  best Italian food in the world. This tour will give you a smorgasbord of 
- its best bites and drinks\, from fine wines to housemade pasta. Come hungr
- y! ​The Hill was also home to some historic characters who dabbled on th
- e wrong side of the law. Follow the intrigue of State v. Patriarca\, when 
- a future mayor took on a mob boss\; learn about the corruption that brough
- t Rhode Island's banking system to its knees in the '90s\, and about a rai
- d on an illegal dice game that sent a Providence Police Officer through a 
- second-story window. Every guest will also get a memento from their time o
- n the Hill to take home with them. Spoiler alert: it's delicious! ​ Gues
- ts under 21 will not be served alcohol on this tour.\n\nSource: https://ww
- w.visitrhodeisland.com/event/crime-and-cuisine-on-federal-hill/112625/
-LOCATION:Providence Tour Company\, 99 Atwells Ave\, Providence\, RI 02909
-URL:https://www.visitrhodeisland.com/event/crime-and-cuisine-on-federal-hi
- ll/112625/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:New Year’s Eve Dance Party - Back to the 70s / 80s / 90s
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-DTSTAMP:20261230T175817Z
-UID:48b0d86406fc7f7dbd58f687a8a8@visitri-calendar
-DESCRIPTION:Say goodbye to 2026 and dance through the decades on New Year'
- s Eve\, Thursday Dec. 31st with good food\, drinks\, music and friends. Fe
- at. DJ Dyn-O-Mite plus special guests spinning 70s\, 80s &amp\; 90s classi
- cs on vinyl and vintage music videos. Free event\, 7 pm until. Amigos Taqu
- eria Y Tequila\, 2 Canal Street\, Westerly RI. Info at @amigosri on Instag
- ram.\n\nSource: https://www.visitrhodeisland.com/event/new-year%e2%80%99s-
- eve-dance-party-back-to-the-70s-80s-90s/113326/
-LOCATION:Amigos Taqueria Y Tequila\, 2 Canal St.\, Westerly\, 02891
-URL:https://www.visitrhodeisland.com/event/new-year%e2%80%99s-eve-dance-pa
- rty-back-to-the-70s-80s-90s/113326/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:No Holds Barred: New Year's Eve Soirée
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-DTSTAMP:20261230T175817Z
-UID:c35b6f5cb8795761e6afed178b4f@visitri-calendar
-DESCRIPTION:Imbibe with endless Champagne\, handcrafted cocktails and indu
- lgent culinary delights as you listen to live music at The Vanderbilt’s 
- New Year’s Eve Soirée. Enjoy passed bites\, sumptuous stationed food an
- d open bar and other festive surprises and delights. Dress in your finest 
- attire and usher in 2027 amongst the Gilded Age glamour of the East Coast
- ’s most iconic mansion. Thursday\, December 31 | 8 PM - 12:30 AM 21+ eve
- nt | Tickets include open bar\, passed hors d'oeuvres\, stationed food\, a
- ccess to all entertainment Non-refundable Dress Code: Black Tie\n\nSource:
-  https://www.visitrhodeisland.com/event/no-holds-barred%3a-new-years-eve-s
- oir%c3%a9e/112630/
-LOCATION:The Vanderbilt\, Auberge Collection\, 41 Mary Street\, Newport\, 
- 02840 Time: 8:00 PM to 12:30 AM
-URL:https://www.visitrhodeisland.com/event/no-holds-barred%3a-new-years-ev
- e-soir%c3%a9e/112630/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Providence New Year's Eve Celebration
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-DTSTAMP:20261230T175817Z
-UID:0cc65661f4c3f0d0ed37d1fa00a5@visitri-calendar
-DESCRIPTION:As 2026 comes to a close\, Providence will host the 4th Annual
-  New Year’s Eve Celebration and Illuminate PVD: Fireworks Display\, a fr
- ee\, all-ages-friendly offering featuring music\, food\, and fireworks. Ex
- plore the illuminated playground featuring glowing games\, swings\, and fr
- ee activities\, including face-painting and balloon twisting. All evening
- \, enjoy a DJ and pop-up dance performances on the main stage alongside lo
- cal food trucks and a heated beverage garden with beer\, wine\, and spirit
- s. Activities throughout the park will keep you entertained until the fire
- works countdown\, including a 360° photo booth\, roaming performers\, an 
- enchanted forest with NYE wishing trees\, inflatable sculptures\, and phot
- o displays. 5:00 PM- Food trucks\, After Dark Playground\, activities for 
- all ages\, and DJ 5:30 PM- Starts at Sunset WaterFire special onshore ligh
- ting and torch procession 6:00 PM- Live performances on the main stage 7:0
- 0 PM- Samba takeover on the main stage 8:00 PM- NYE Parade to the countdow
- n 8:30 PM- Illuminate PVD fireworks show\n\nSource: https://www.visitrhode
- island.com/event/providence-new-years-eve-celebration/113187/
-LOCATION:195 District Park\, 260 Dyer Street\, Providence\, RI 02903 Time:
-  5:00 PM to 9:00 PM 260 Dyer Street\, Providence\, RI 02903 OFFICIAL RHODE
-  ISLAND TRAVEL GUIDE Get Guide Get news from Visit Rhode Island in your in
- box. Industry Partner Leisure Travel Sign Up Ratings Powered by Press Indu
- stry Travel Trade Meetings & Conventions Contact Privacy Policy Sitemap Pa
- rtner Portal SMS Privacy Policy SMS Terms & Conditions UGC Terms and Condi
- tions Wedding Planning Press Photos Rhode Island in the News Free Travel G
- uide Contact Visit Rhode Island Industry Travel Trade Ideas & Itineraries 
- Downton Abbey Lifestyle Rhode Island Foodways Image Library Free Travel Gu
- ide Contact Visit Rhode Island Meetings & Conventions Contact Privacy Poli
- cy Sitemap Partner Portal SMS Privacy Policy SMS Terms & Conditions UGC Te
- rms and Conditions Wedding Planning Weddings - Venues Wedding - Catering W
- edding - Cakes Wedding - Attire Wedding - Florists Wedding - Jewelers Wedd
- ing - Transportation © 2026 Rhode Island Commerce Corporation Special Off
- ers Offers Here Looking to plan your next visit to Rhode Island\, check ou
- t some of the current special offers and enjoy savings\, extra perks and m
- ore! Offers Here
-URL:https://www.visitrhodeisland.com/event/providence-new-years-eve-celebr
- ation/113187/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Rhode Island Holiday Light Show
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-DTSTAMP:20261230T175817Z
-UID:cd78583f8c9361af86c7ced5cd4e@visitri-calendar
-DESCRIPTION:The Rhode Island Holiday Light Show™ is Rhode Island’s pre
- mier holiday tradition — now celebrating its 6th spectacular season! Ret
- urning bigger and brighter than ever\, this one-of-a-kind drive-thru event
-  features hundreds of dazzling\, never-before-seen light displays that bri
- ng the magic of the season to life. Families from across Rhode Island and 
- beyond flock to experience the show’s mile-long route\, which transforms
-  the grounds of Confreda Farms into a glowing holiday wonderland. As you d
- rive through at your own pace\, you’ll be surrounded by towering display
- s\, shimmering tunnels of light\, and festive holiday scenes synced perfec
- tly to holiday music broadcast over your car radio. It’s the largest hol
- iday light show in Rhode Island and a must-do event for creating lasting h
- oliday memories. So grab your favorite snacks\, cozy up in the warmth of y
- our car\, and get ready to be amazed by the sights and sounds of the 6th a
- nnual Rhode Island Holiday Light Show™!\n\nSource: https://www.visitrhod
- eisland.com/event/rhode-island-holiday-light-show/112799/
-LOCATION:Confreda Greenhouses and Farms\, 2150 Scituate Ave.\, Hope\, 0283
- 1 Time: 5:00 PM to 11:00 PM
-URL:https://www.visitrhodeisland.com/event/rhode-island-holiday-light-show
- /112799/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Rhode Island Lights Festival
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-DTSTAMP:20261230T175817Z
-UID:c1bc28e07573a8201d91ec765b38@visitri-calendar
-DESCRIPTION:This holiday season\, Centreville Bank Stadium will be transfo
- rmed into a spectacular winter wonderland as the Rhode Island Lights Festi
- val brings together dazzling light displays\, festive entertainment\, holi
- day shopping\, seasonal food and beverages\, and unforgettable experiences
-  for guests of all ages. Whether you're beginning a new family tradition\,
-  planning a magical date night\, gathering with friends\, or celebrating w
- ith coworkers\, the Rhode Island Lights Festival is designed to capture th
- e joy\, warmth\, and wonder of the holiday season. From strolling through 
- thousands of sparkling lights and discovering unique gifts in the Holiday 
- Market to enjoying festive treats\, meeting Santa\, and creating memories 
- that will last a lifetime\, every visit offers something special. No matte
- r how you choose to celebrate\, the Rhode Island Lights Festival has an ex
- perience designed just for you.\n\nSource: https://www.visitrhodeisland.co
- m/event/rhode-island-lights-festival/112530/
-LOCATION:Centreville Bank Stadium\, 11 Tidewater Street\, Pawtucket\, 0268
- 0 Time: 5:00 PM to 10:00 PM
-URL:https://www.visitrhodeisland.com/event/rhode-island-lights-festival/11
- 2530/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:5th Annual Feast of the Fishes
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:8325d7626e0902ec09dadac87d63@visitri-calendar
 DESCRIPTION:5th Annual Feast of the Fishes at Yagi Noodles When: Now throu
  gh January 2\, 2027 from 5:00 - 9:00 PM (Open Tuesdays through Saturdays) 
@@ -1382,7 +1080,7 @@ BEGIN:VEVENT
 SUMMARY:90's vs Y2K New Years Eve
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:cd9739dc5ca20722a765f80113db@visitri-calendar
 DESCRIPTION:Get ready to step into a time warp this New Year's Eve at Ball
  y's 90s vs. Y2K Party! As you walk through the doors\, you're instantly tr
@@ -1423,7 +1121,7 @@ BEGIN:VEVENT
 SUMMARY:A Christmas Carol
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:7974b08503c8ecfb69cc65bc6b84@visitri-calendar
 DESCRIPTION:By Charles Dickens Original Music by Richard Cumming Directed 
  by Taavon Gamble November 5 &#8211\; December 31\, 2026 Dowling Theater Ce
@@ -1445,7 +1143,7 @@ BEGIN:VEVENT
 SUMMARY:Anti-Midnight Club New Year's Eve Celebration
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:73d5a109a171bcebcf9ceec50ac6@visitri-calendar
 DESCRIPTION:On New Year’s Eve from 4 to 9:30 p.m.\, Track 15 is throwing
   its second annual “Anti-Midnight Club\,” a disco chrome-and-sparkles 
@@ -1479,7 +1177,7 @@ BEGIN:VEVENT
 SUMMARY:Beyond the Brewhouse Tour
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:c7b48636db9ede5f5acbbb263d31@visitri-calendar
 DESCRIPTION:Beyond the Brewhouse Where: Newport Craft Brewing and Distilli
  ng\, 293 JT Connell Road\, Newport 45 minutes: $20 per person Did you know
@@ -1498,7 +1196,7 @@ BEGIN:VEVENT
 SUMMARY:Christmas at Blithewold
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:9b71b18f977aa5a9d0cca6366b2f@visitri-calendar
 DESCRIPTION:Christmas at Blithewold is currently scheduled for November 24
  \, 2026 &#8211\; January 3\, 2027. Come and enjoy the elaborate holiday de
@@ -1513,33 +1211,10 @@ LOCATION:Blithewold Manor\, Gardens & Arboretum\, 101 Ferry Road\, Bristol
 URL:https://www.visitrhodeisland.com/event/christmas-at-blithewold/109477/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Crime and Cuisine on Federal Hill
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-DTSTAMP:20261230T175817Z
-UID:b9226d78811447388d0a13b7c93f@visitri-calendar
-DESCRIPTION:A food tour with a felonious twist! The Federal Hill neighborh
- ood of Providence is one of its hottest destinations\, home to some of the
-  best Italian food in the world. This tour will give you a smorgasbord of 
- its best bites and drinks\, from fine wines to housemade pasta. Come hungr
- y! ​The Hill was also home to some historic characters who dabbled on th
- e wrong side of the law. Follow the intrigue of State v. Patriarca\, when 
- a future mayor took on a mob boss\; learn about the corruption that brough
- t Rhode Island's banking system to its knees in the '90s\, and about a rai
- d on an illegal dice game that sent a Providence Police Officer through a 
- second-story window. Every guest will also get a memento from their time o
- n the Hill to take home with them. Spoiler alert: it's delicious! ​ Gues
- ts under 21 will not be served alcohol on this tour.\n\nSource: https://ww
- w.visitrhodeisland.com/event/crime-and-cuisine-on-federal-hill/112625/
-LOCATION:Providence Tour Company\, 99 Atwells Ave\, Providence\, RI 02909
-URL:https://www.visitrhodeisland.com/event/crime-and-cuisine-on-federal-hi
- ll/112625/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:New Year’s Eve Dance Party - Back to the 70s / 80s / 90s
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:de98e11fb7ec9b4a41ef818dcb93@visitri-calendar
 DESCRIPTION:Say goodbye to 2026 and dance through the decades on New Year'
  s Eve\, Thursday Dec. 31st with good food\, drinks\, music and friends. Fe
@@ -1556,7 +1231,7 @@ BEGIN:VEVENT
 SUMMARY:No Holds Barred: New Year's Eve Soirée
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:ea8226b17ae15d63a31d0f4ca882@visitri-calendar
 DESCRIPTION:Imbibe with endless Champagne\, handcrafted cocktails and indu
  lgent culinary delights as you listen to live music at The Vanderbilt’s 
@@ -1577,7 +1252,7 @@ BEGIN:VEVENT
 SUMMARY:Providence New Year's Eve Celebration
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:52ee410bd2baa33ed70de82a9425@visitri-calendar
 DESCRIPTION:As 2026 comes to a close\, Providence will host the 4th Annual
   New Year’s Eve Celebration and Illuminate PVD: Fireworks Display\, a fr
@@ -1619,7 +1294,7 @@ BEGIN:VEVENT
 SUMMARY:Rhode Island Holiday Light Show
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:52b11c100612ccabbbeb16dee61b@visitri-calendar
 DESCRIPTION:The Rhode Island Holiday Light Show™ is Rhode Island’s pre
  mier holiday tradition — now celebrating its 6th spectacular season! Ret
@@ -1645,7 +1320,7 @@ BEGIN:VEVENT
 SUMMARY:Rhode Island Lights Festival
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:ec30f72a908269517452d537b506@visitri-calendar
 DESCRIPTION:This holiday season\, Centreville Bank Stadium will be transfo
  rmed into a spectacular winter wonderland as the Rhode Island Lights Festi
@@ -1670,7 +1345,7 @@ BEGIN:VEVENT
 SUMMARY:5th Annual Feast of the Fishes
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:ccee6db4496b113a71658da36d17@visitri-calendar
 DESCRIPTION:5th Annual Feast of the Fishes at Yagi Noodles When: Now throu
  gh January 2\, 2027 from 5:00 - 9:00 PM (Open Tuesdays through Saturdays) 
@@ -1709,7 +1384,7 @@ BEGIN:VEVENT
 SUMMARY:Christmas at Blithewold
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:56f6c16ac70693babfb719bcf88c@visitri-calendar
 DESCRIPTION:Christmas at Blithewold is currently scheduled for November 24
  \, 2026 &#8211\; January 3\, 2027. Come and enjoy the elaborate holiday de
@@ -1724,33 +1399,10 @@ LOCATION:Blithewold Manor\, Gardens & Arboretum\, 101 Ferry Road\, Bristol
 URL:https://www.visitrhodeisland.com/event/christmas-at-blithewold/109477/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Crime and Cuisine on Federal Hill
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-DTSTAMP:20261230T175817Z
-UID:a6389cd1cacea9f6889b2c70c91b@visitri-calendar
-DESCRIPTION:A food tour with a felonious twist! The Federal Hill neighborh
- ood of Providence is one of its hottest destinations\, home to some of the
-  best Italian food in the world. This tour will give you a smorgasbord of 
- its best bites and drinks\, from fine wines to housemade pasta. Come hungr
- y! ​The Hill was also home to some historic characters who dabbled on th
- e wrong side of the law. Follow the intrigue of State v. Patriarca\, when 
- a future mayor took on a mob boss\; learn about the corruption that brough
- t Rhode Island's banking system to its knees in the '90s\, and about a rai
- d on an illegal dice game that sent a Providence Police Officer through a 
- second-story window. Every guest will also get a memento from their time o
- n the Hill to take home with them. Spoiler alert: it's delicious! ​ Gues
- ts under 21 will not be served alcohol on this tour.\n\nSource: https://ww
- w.visitrhodeisland.com/event/crime-and-cuisine-on-federal-hill/112625/
-LOCATION:Providence Tour Company\, 99 Atwells Ave\, Providence\, RI 02909
-URL:https://www.visitrhodeisland.com/event/crime-and-cuisine-on-federal-hi
- ll/112625/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Rhode Island Lights Festival
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:188895ba7b1da1615da9700cf13c@visitri-calendar
 DESCRIPTION:This holiday season\, Centreville Bank Stadium will be transfo
  rmed into a spectacular winter wonderland as the Rhode Island Lights Festi
@@ -1775,7 +1427,7 @@ BEGIN:VEVENT
 SUMMARY:5th Annual Feast of the Fishes
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:78f7e3ec7e21184dcdde57107929@visitri-calendar
 DESCRIPTION:5th Annual Feast of the Fishes at Yagi Noodles When: Now throu
  gh January 2\, 2027 from 5:00 - 9:00 PM (Open Tuesdays through Saturdays) 
@@ -1814,7 +1466,7 @@ BEGIN:VEVENT
 SUMMARY:Christmas at Blithewold
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:899d78c4cb417b0d9bbd3c7e35b6@visitri-calendar
 DESCRIPTION:Christmas at Blithewold is currently scheduled for November 24
  \, 2026 &#8211\; January 3\, 2027. Come and enjoy the elaborate holiday de
@@ -1829,33 +1481,10 @@ LOCATION:Blithewold Manor\, Gardens & Arboretum\, 101 Ferry Road\, Bristol
 URL:https://www.visitrhodeisland.com/event/christmas-at-blithewold/109477/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Crime and Cuisine on Federal Hill
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-DTSTAMP:20261230T175817Z
-UID:9ecafc8f809f23b5a128e736a123@visitri-calendar
-DESCRIPTION:A food tour with a felonious twist! The Federal Hill neighborh
- ood of Providence is one of its hottest destinations\, home to some of the
-  best Italian food in the world. This tour will give you a smorgasbord of 
- its best bites and drinks\, from fine wines to housemade pasta. Come hungr
- y! ​The Hill was also home to some historic characters who dabbled on th
- e wrong side of the law. Follow the intrigue of State v. Patriarca\, when 
- a future mayor took on a mob boss\; learn about the corruption that brough
- t Rhode Island's banking system to its knees in the '90s\, and about a rai
- d on an illegal dice game that sent a Providence Police Officer through a 
- second-story window. Every guest will also get a memento from their time o
- n the Hill to take home with them. Spoiler alert: it's delicious! ​ Gues
- ts under 21 will not be served alcohol on this tour.\n\nSource: https://ww
- w.visitrhodeisland.com/event/crime-and-cuisine-on-federal-hill/112625/
-LOCATION:Providence Tour Company\, 99 Atwells Ave\, Providence\, RI 02909
-URL:https://www.visitrhodeisland.com/event/crime-and-cuisine-on-federal-hi
- ll/112625/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Rhode Island Lights Festival
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:4f7b42e72a975c8bb36b0e58e233@visitri-calendar
 DESCRIPTION:This holiday season\, Centreville Bank Stadium will be transfo
  rmed into a spectacular winter wonderland as the Rhode Island Lights Festi
@@ -1880,7 +1509,7 @@ BEGIN:VEVENT
 SUMMARY:Rhode Island Lights Festival
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:0b4416631f88abc452bc98265bd2@visitri-calendar
 DESCRIPTION:This holiday season\, Centreville Bank Stadium will be transfo
  rmed into a spectacular winter wonderland as the Rhode Island Lights Festi
@@ -1905,8 +1534,65 @@ BEGIN:VEVENT
 SUMMARY:Christmas at Blithewold
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:c3c7195b73904be688874eb2e966@visitri-calendar
+DESCRIPTION:Christmas at Blithewold is currently scheduled for November 24
+ \, 2026 &#8211\; January 3\, 2027. Come and enjoy the elaborate holiday de
+ corations around every corner of Blithewold Manor. Hours for the Manor: No
+ vember 24\, 2026 &#8211\; January 3\, 2027. Monday: Closed Tuesday &#8211
+ \; Sunday: 11:00 AM &#8211\; 7:00 PM The Manor will occasionally close ear
+ ly for special events. Schedule subject to change\, see Blithewold website
+  for more details.\n\nSource: https://www.visitrhodeisland.com/event/chris
+ tmas-at-blithewold/109477/
+LOCATION:Blithewold Manor\, Gardens & Arboretum\, 101 Ferry Road\, Bristol
+ \, RI 02809
+URL:https://www.visitrhodeisland.com/event/christmas-at-blithewold/109477/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:5th Annual Feast of the Fishes
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+DTSTAMP:20261231T180541Z
+UID:649855b96071bb232d98035ee4e7@visitri-calendar
+DESCRIPTION:5th Annual Feast of the Fishes at Yagi Noodles When: Now throu
+ gh January 2\, 2027 from 5:00 - 9:00 PM (Open Tuesdays through Saturdays) 
+ Where: Yagi Noodles\, 20 Long Wharf Mall\, Newport Cost: $90 per person Ya
+ gi welcomes back the Annual Feast of the Fishes! The Fishes Menu highlight
+ s regional seafood\, underutilized species\, whole-fish utilization with o
+ ur interpretations of familiar western preparations. This is a Hong Kong-s
+ tyle western cuisine reinterpreted through New England seafood and an Amer
+ ica-Chinese perspective. Reserve online here. *Subject to change based on 
+ availability. Course I Lobster &amp\; Uni: Andrew's lobster\, maine diver-
+ harvested uni\, sugar kelp shell\, moromi corn soy Ikejime Black Sea Bass:
+  kelp-cured black sea bass sahimi\, scalded skin\, house verjus\, scallion
+  and ginger. Course II Fish Floss Shokupan: warm pull-apart japanese milk 
+ bread\, monk fish floss\, kewpie\, whipped lobster butter\, newport sea sa
+ lt Littleneck &amp\; Whelk Chowder: smoked bonito cream dashi\, baby potat
+ oes\, charred leeks\, shaved celery\, dill\, green oil\, shaved bonito Ska
+ te Cheek Isobe-Age: seaweed tempura-fried skate cheeks\, karashi mustard g
+ ribiche\, lemon Course III Hong Kong Black Pepper Monkfish Steak: osso buc
+ o monkfish\, roasted seafood black pepper jus\, caramelized onions\, crisp
+ y garlic Charred Dew Drop Cabbage: slipper limpet and scallop XO\, black v
+ inegar\, crispy shallots\, scallions Sizzling Atlantic Red Crab Rice: shel
+ lfish-infused rice\, newport-landed atlantic red crab\, singapore chili cr
+ ab sauce\, silky egg\, crispy guoba\, sizzling shellfish broth Razor Clam 
+ Mazemen: Razor clam ribbons\, glass vermicelli\, granny smith apple \,scal
+ lop garum\, lime\, scallion oil\, red shiso Course IV Tide Pool: Black ses
+ ame cremeux\, puffed fish skin and almond praline\, yuzu sake\, gelee from
+  house-extracted fish gelatin\, sugar kelp\, brown butter\, phytoplankton 
+ sponge.\n\nSource: https://www.visitrhodeisland.com/event/5th-annual-feast
+ -of-the-fishes/113253/
+LOCATION:Yagi Noodles\, 20 Long Wharf Mall\, Newport\, RI 02840 Time: 5:00
+  PM to 9:00 PM
+URL:https://www.visitrhodeisland.com/event/5th-annual-feast-of-the-fishes/
+ 113253/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Christmas at Blithewold
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+DTSTAMP:20261231T180541Z
+UID:1f25efb2434973f598df22baa291@visitri-calendar
 DESCRIPTION:Christmas at Blithewold is currently scheduled for November 24
  \, 2026 &#8211\; January 3\, 2027. Come and enjoy the elaborate holiday de
  corations around every corner of Blithewold Manor. Hours for the Manor: No
@@ -1923,7 +1609,7 @@ BEGIN:VEVENT
 SUMMARY:2027 Rhode Island's Finest Real Ale Festival at The Guild
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:8edfae27ec894197656bf7515de7@visitri-calendar
 DESCRIPTION:RIFRAF is back! Rhode Island's Finest Real Ale Festival is ret
  urning for the THIRD year. Start your new year with some RIFRAF. Rhode Isl
@@ -1945,7 +1631,7 @@ BEGIN:VEVENT
 SUMMARY:Beatles Tribute - 1964 The Tribute
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:3050d828918728e232632812c3df@visitri-calendar
 DESCRIPTION:RSVP on Facebook and Get Reminders Since the early 80's\, “1
  964”…The Tribute has been thrilling audiences all over the globe with 
@@ -1972,7 +1658,7 @@ BEGIN:VEVENT
 SUMMARY:Beatles Tribute - 1964 The Tribute
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:bef8455d356012a6f96d04f3399b@visitri-calendar
 DESCRIPTION:RSVP on Facebook and Get Reminders Since the early 80's\, “1
  964”…The Tribute has been thrilling audiences all over the globe with 
@@ -1999,7 +1685,7 @@ BEGIN:VEVENT
 SUMMARY:Martin Amini at the Comedy Connection
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-DTSTAMP:20261230T175817Z
+DTSTAMP:20261231T180541Z
 UID:27a69f84b47cc517a6a9c532e2f5@visitri-calendar
 DESCRIPTION:Martin Amini is a standup comic based in Los Angeles\, Califor
  nia and born and raised in Silver Spring\, Maryland. Martin draws comedic 
@@ -2022,10 +1708,10 @@ URL:https://www.visitrhodeisland.com/event/martin-amini-at-the-comedy-conn
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Rhode Island Brew Fest 2027
-DTSTART;VALUE=DATE:20271230
-DTEND;VALUE=DATE:20271231
-DTSTAMP:20261230T175817Z
-UID:aeabee296830e5ec84da7e4fe098@visitri-calendar
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+DTSTAMP:20261231T180541Z
+UID:55aadb6b036c1c0f4653ea7286b0@visitri-calendar
 DESCRIPTION:We are excited to host the eleventh annual Rhode Island Brew F
  est presented by Restaurent\, a celebration of American craft breweries fe
  aturing the best brews the Ocean State has to offer. Session One. 1:00 PM 
@@ -2044,10 +1730,10 @@ URL:https://www.visitrhodeisland.com/event/rhode-island-brew-fest-2027/113
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Timeless Tea Room Presents Murder Mystery Dinner
-DTSTART;VALUE=DATE:20271230
-DTEND;VALUE=DATE:20271231
-DTSTAMP:20261230T175817Z
-UID:2e5429c229f82a566ec29a552ca4@visitri-calendar
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+DTSTAMP:20261231T180541Z
+UID:043db02b16c05fa63e64a6199615@visitri-calendar
 DESCRIPTION:Get ready for an unforgettable evening of elegance\, delicious
   food\, suspicious characters\, hidden secrets\, laughter\, and unexpected
   twists. Everyone has a secret. Everyone is a suspect. Reserve your seat
